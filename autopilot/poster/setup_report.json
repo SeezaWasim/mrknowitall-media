@@ -1,0 +1,45 @@
+{
+  "buffer": {
+    "organizations": [
+      {
+        "id": "6b0ff2bdbc650a202f4fbb6a",
+        "name": "My organization"
+      }
+    ],
+    "channels": [
+      {
+        "id": "6b157dda5ead0a865d338808",
+        "name": "mr.knowitall_45",
+        "displayName": "mr.knowitall_45",
+        "service": "tiktok",
+        "isQueuePaused": false,
+        "organizationId": "6b0ff2bdbc650a202f4fbb6a"
+      },
+      {
+        "id": "6b101bce8541f09ecb1c6993",
+        "name": "KnowItAll",
+        "displayName": "KnowItAll",
+        "service": "youtube",
+        "isQueuePaused": false,
+        "organizationId": "6b0ff2bdbc650a202f4fbb6a"
+      },
+      {
+        "id": "6b101aa88541f09ecb1c5bb5",
+        "name": "mr.knowitall.j2x",
+        "displayName": "mr.knowitall.j2x",
+        "service": "instagram",
+        "isQueuePaused": false,
+        "organizationId": "6b0ff2bdbc650a202f4fbb6a"
+      }
+    ]
+  },
+  "github": {
+    "repo": "SeezaWasim/mrknowitall-media",
+    "repo_status": 200,
+    "private": false,
+    "can_push": true,
+    "default_branch": "main",
+    "pages_status": 200,
+    "pages_url": "https://seezawasim.github.io/mrknowitall-media/"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "booked": [
+    {
+      "slot": "2026-12-04T17:30:00.000Z",
+      "pack": "20261202-01-geminids",
+      "repo_path": "v/20261202-01-geminids.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261202-01-geminids.mp4",
+      "post_ids": {
+        "youtube": "6b12d018e4daf1cde2d4b327",
+        "instagram": "6b12d019e4daf1cde2d4b3a3"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-05T00:30:00.000Z",
+      "pack": "20261202-02-octopus",
+      "repo_path": "v/20261202-02-octopus.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261202-02-octopus.mp4",
+      "post_ids": {
+        "youtube": "6b12da35132f5bce213f74be",
+        "instagram": "6b12da36132f5bce213f7513"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-05T17:30:00.000Z",
+      "pack": "20261202-03-honey",
+      "repo_path": "v/20261202-03-honey.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261202-03-honey.mp4",
+      "post_ids": {
+        "youtube": "6b12de2141f94409ba0bfb45",
+        "instagram": "6b12de22aff190f1c3368821"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-06T00:30:00.000Z",
+      "pack": "20261203-00-roman-first-images",
+      "repo_path": "v/20261203-00-roman-first-images.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261203-00-roman-first-images.mp4",
+      "post_ids": {
+        "youtube": "6b130b27eeb274c85cfaf510",
+        "instagram": "6b130b276a4ff8487fa6d7a3"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-06T17:30:00.000Z",
+      "pack": "20261203-01-closest-black-hole",
+      "repo_path": "v/20261203-01-closest-black-hole.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261203-01-closest-black-hole.mp4",
+      "post_ids": {
+        "youtube": "6b142143d6128a66acb15546",
+        "instagram": "6b142144a0f36ef161e6b10b",
+        "tiktok": "6b1581ea9b3fd5a6bb2b762d"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-07T00:30:00.000Z",
+      "pack": "20261203-02-trees-vs-stars",
+      "repo_path": "v/20261203-02-trees-vs-stars.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261203-02-trees-vs-stars.mp4",
+      "post_ids": {
+        "youtube": "6b146c53b4760ec00e0e4bb9",
+        "instagram": "6b146c54917a597feb51f1ab",
+        "tiktok": "6b1581ebb623788d98b1d99b"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-07T17:30:00.000Z",
+      "pack": "20261205-00-ship-of-theseus",
+      "repo_path": "v/20261205-00-ship-of-theseus.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261205-00-ship-of-theseus.mp4",
+      "post_ids": {
+        "youtube": "6b157adbc6ec56036c7a6657",
+        "instagram": "6b157adcea578d0eb9a98f11",
+        "tiktok": "6b1581ecb623788d98b1d9ea"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-08T00:30:00.000Z",
+      "pack": "20261205-01-one-percent-better",
+      "repo_path": "v/20261205-01-one-percent-better.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261205-01-one-percent-better.mp4",
+      "post_ids": {
+        "tiktok": "6b15ae25584d9bf481eb9591",
+        "youtube": "6b15ae25d2f760b73395e3a8",
+        "instagram": "6b15ae2653f3e69d92df41cf"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-08T17:30:00.000Z",
+      "pack": "20261205-02-bepicolombo-mercury",
+      "repo_path": "v/20261205-02-bepicolombo-mercury.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261205-02-bepicolombo-mercury.mp4",
+      "post_ids": {
+        "tiktok": "6b16a57eee791b4b4fc95e57",
+        "youtube": "6b16a580754e8a696a3e70e2",
+        "instagram": "6b16a581ee791b4b4fc95faa"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-09T00:30:00.000Z",
+      "pack": "20261205-03-wombat-cube-poop",
+      "repo_path": "v/20261205-03-wombat-cube-poop.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261205-03-wombat-cube-poop.mp4",
+      "post_ids": {
+        "tiktok": "6b170469d83bc3d802dc60dc",
+        "youtube": "6b17046a9c330c6ae01ad28a",
+        "instagram": "6b17046ad83bc3d802dc617e"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-10T00:30:00.000Z",
+      "pack": "20261207-00-tardigrade-survival",
+      "repo_path": "v/20261207-00-tardigrade-survival.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261207-00-tardigrade-survival.mp4",
+      "post_ids": {
+        "tiktok": "6b19bf09533368ab73573797",
+        "youtube": "6b19bf0ab612582ec3210b0c",
+        "instagram": "6b19bf0bb612582ec3210b0e"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-10T17:30:00.000Z",
+      "pack": "20261207-01-winter-solstice-closest-sun",
+      "repo_path": "v/20261207-01-winter-solstice-closest-sun.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261207-01-winter-solstice-closest-sun.mp4",
+      "post_ids": {
+        "tiktok": "6b1ad2128ca816b7a62fa4af",
+        "youtube": "6b1ad213debf858b01a82ddf",
+        "instagram": "6b1ad214b5c6fd31b67315a5"
+      },
+      "cleaned": true
+    },
+    {
+      "slot": "2026-12-13T17:30:00.000Z",
+      "pack": "20261207-02-sharks-older-than-trees",
+      "repo_path": "v/20261207-02-sharks-older-than-trees.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261207-02-sharks-older-than-trees.mp4",
+      "post_ids": {
+        "tiktok": "6b1e8046bee0e9daaed7c0d2",
+        "youtube": "6b1e80474e5641fbccb9b511",
+        "instagram": "6b1e80472efac0defc117e1e"
+      }
+    },
+    {
+      "slot": "2026-12-14T00:30:00.000Z",
+      "pack": "20261207-03-bananas-are-berries",
+      "repo_path": "v/20261207-03-bananas-are-berries.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261207-03-bananas-are-berries.mp4",
+      "post_ids": {
+        "tiktok": "6b1e8332bee0e9daaed882cb",
+        "youtube": "6b1e83335764005428739d9f",
+        "instagram": "6b1e833374fb1334094b063b"
+      }
+    },
+    {
+      "slot": "2026-12-14T17:30:00.000Z",
+      "pack": "20261209-00-tianwen2-quasi-moon",
+      "repo_path": "v/20261209-00-tianwen2-quasi-moon.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261209-00-tianwen2-quasi-moon.mp4",
+      "post_ids": {
+        "tiktok": "6b1e8cc82efac0defc15bcf2",
+        "youtube": "6b1e8cc9cc218f1d97a23d82",
+        "instagram": "6b1e8cc94e5641fbccbdefb1"
+      }
+    },
+    {
+      "slot": "2026-12-15T00:30:00.000Z",
+      "pack": "20261209-01-venus-day-longer-than-year",
+      "repo_path": "v/20261209-01-venus-day-longer-than-year.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261209-01-venus-day-longer-than-year.mp4",
+      "post_ids": {
+        "tiktok": "6b1e8fc7cc218f1d97a37921",
+        "youtube": "6b1e8fc72efac0defc1705d1",
+        "instagram": "6b1e8fc8cc218f1d97a3794c"
+      }
+    },
+    {
+      "slot": "2026-12-15T17:30:00.000Z",
+      "pack": "20261211-00-europa-clipper-earth-slingshot",
+      "repo_path": "v/20261211-00-europa-clipper-earth-slingshot.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261211-00-europa-clipper-earth-slingshot.mp4",
+      "post_ids": {
+        "tiktok": "6b1e9227cc218f1d97a444ab",
+        "youtube": "6b1e9228cc218f1d97a444b7",
+        "instagram": "6b1e922874fb133409504bf4"
+      }
+    },
+    {
+      "slot": "2026-12-16T00:30:00.000Z",
+      "pack": "20261211-01-neutron-star-sugar-cube",
+      "repo_path": "v/20261211-01-neutron-star-sugar-cube.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261211-01-neutron-star-sugar-cube.mp4",
+      "post_ids": {
+        "tiktok": "6b1e94c574fb133409511e78",
+        "youtube": "6b1e94c6cc218f1d97a54c71",
+        "instagram": "6b1e94c6cc218f1d97a54d4b"
+      }
+    },
+    {
+      "slot": "2026-12-16T17:30:00.000Z",
+      "pack": "20261213-00-ursid-meteor-shower",
+      "repo_path": "v/20261213-00-ursid-meteor-shower.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261213-00-ursid-meteor-shower.mp4",
+      "post_ids": {
+        "tiktok": "6b1e973a2efac0defc19cabe",
+        "youtube": "6b1e973b57640054287b351d",
+        "instagram": "6b1e973c74fb133409522cc1"
+      }
+    },
+    {
+      "slot": "2026-12-17T00:30:00.000Z",
+      "pack": "20261213-01-cleopatra-moon-landing",
+      "repo_path": "v/20261213-01-cleopatra-moon-landing.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261213-01-cleopatra-moon-landing.mp4",
+      "post_ids": {
+        "tiktok": "6b1e99744e5641fbccc34588",
+        "youtube": "6b1e997474fb133409532baa",
+        "instagram": "6b1e9975bee0e9daaee1198f"
+      }
+    }
+  ],
+  "tries": {
+    "20261202-02-octopus": 1,
+    "20261203-02-trees-vs-stars": 1,
+    "20261207-02-sharks-older-than-trees": 2
+  },
+  "last_sync": "2026-12-13T17:11:31.032352+00:00"
+}

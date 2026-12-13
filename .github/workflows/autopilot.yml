@@ -1,0 +1,88 @@
+name: Mr. Know It All autopilot
+
+# Makes each video in the cloud and schedules it in Buffer, so posting never depends on the Mac.
+# Runs twice a day; each run fills any open slot up to 4 days ahead.
+on:
+  schedule:
+    - cron: "17 3,15 * * *"   # 3:17 and 15:17 UTC = 8:17 AM and 8:17 PM Pakistan
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show what it would do"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check keys
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          [ -n "$BUFFER_API_KEY" ] || { echo "::error::Add the BUFFER_API_KEY secret (Settings > Secrets and variables > Actions)"; exit 1; }
+          [ -n "$PIXABAY_API_KEY" ] || { echo "::error::Add the PIXABAY_API_KEY secret (Settings > Secrets and variables > Actions)"; exit 1; }
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.11"
+          enable-cache: true
+          cache-dependency-glob: autopilot/requirements.lock
+
+      - name: Get MoneyPrinterTurbo (same version as on the Mac)
+        run: |
+          git clone -q https://github.com/harry0703/MoneyPrinterTurbo.git autopilot/MoneyPrinterTurbo
+          cd autopilot/MoneyPrinterTurbo
+          git checkout -q 7248b48
+          sed -i 's/override-dependencies = \["pillow>=13.0.0,<14"\]/override-dependencies = ["pillow>=13.0.0,<14", "onnxruntime<1.24", "cryptography<49"]/' pyproject.toml
+          cp config.example.toml config.toml
+          uv sync --python 3.11
+
+      - name: Pixabay cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            autopilot/footage/cache
+            autopilot/footage/search_cache
+          key: pixabay-${{ github.run_id }}
+          restore-keys: pixabay-
+
+      - name: Run autopilot
+        working-directory: autopilot/MoneyPrinterTurbo
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          uv run python ../poster/autopilot.py ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Save queue and schedule state
+        if: always()
+        run: |
+          tail -n 3000 autopilot/poster/autopilot.log > /tmp/log 2>/dev/null && mv /tmp/log autopilot/poster/autopilot.log || true
+          git config user.name "Mr. Know It All autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add autopilot/poster autopilot/queue
+          git diff --cached --quiet && exit 0
+          git commit -q -m "autopilot: update state"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
