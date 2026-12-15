@@ -89,6 +89,13 @@ def is_seasonal(p):
     return any(w in tags for w in ("christmas", "nativity", "advent", "holy night", "bethlehem", "ornament"))
 
 
+FAITH_TAGS = {"christian-gift", "faith-inspired", "christian-lifestyle", "christian-christmas"}
+
+
+def is_faith(p):
+    return bool(FAITH_TAGS & {t.lower() for t in p.get("tags", [])})
+
+
 def pick(prods, state, day):
     recent = {h for h, d in state["posted"].items()
               if (day - dt.date.fromisoformat(d)).days < REPEAT_AFTER_DAYS}
@@ -99,6 +106,11 @@ def pick(prods, state, day):
     seasonal = [p for p in pool if is_seasonal(p)]
     if seasonal and day.toordinal() % 2 == 0:
         pool = seasonal
+    else:
+        # The store leads with Christian gifts: two days in three, post a faith product.
+        faith = [p for p in pool if is_faith(p)]
+        if faith and day.toordinal() % 3 != 0:
+            pool = faith
     # least recently posted first, then newest products first
     pool.sort(key=lambda p: (state["posted"].get(p["handle"], "0000"), p.get("published_at") or ""), reverse=False)
     never = [p for p in pool if p["handle"] not in state["posted"]]
