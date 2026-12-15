@@ -217,7 +217,8 @@ def build_music(mood, seed, out):
     sh("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-t", LENGTH,
        "-af", f"afade=t=in:d=2,afade=t=out:st={LENGTH - 4}:d=4", "-c:a", "aac", "-b:a", "192k", out)
     # Tracklist with timestamps (YouTube turns it into chapters).
-    lines = [f"{int(t['start']) // 60:02d}:{int(t['start']) % 60:02d} {t['title']}" for t in order]
+    lines = [f"{int(t['start']) // 60:02d}:{int(t['start']) % 60:02d} {t['title']}" for t in order
+             if t["start"] < LENGTH - 30]
     credits = sorted({t["credit"] for t in order if t["credit"]})
     return lines, credits
 
@@ -296,8 +297,8 @@ def render(clip_url, music_mood, seed, out):
        f"split[a][b];[a]trim=start={F}:end={L:.2f},setpts=PTS-STARTPTS[x];"
        f"[b]trim=start=0:end={F},setpts=PTS-STARTPTS[y];"
        f"[x][y]xfade=transition=fade:duration={F}:offset={L - 2 * F:.2f},format=yuv420p[v]",
-       "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "5M",
-       "-bufsize", "10M", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-profile:v", "high", unit)
+       "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", "4M",
+       "-bufsize", "8M", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-profile:v", "high", unit)
     ul = duration(unit)
     reps = int(LENGTH // ul) + 2
     lst = WORK / "unit.txt"
