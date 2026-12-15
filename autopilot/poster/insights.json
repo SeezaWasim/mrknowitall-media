@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-15T11:34:35.685936+00:00",
+  "updated": "2026-12-15T23:16:04.887259+00:00",
   "posts": [
+    {
+      "pack": "20261211-00-europa-clipper-earth-slingshot",
+      "service": "instagram",
+      "sentAt": "2026-12-15T17:34:44.075Z",
+      "link": "https://www.instagram.com/reel/Dg-kulxSmNG/",
+      "metrics": {},
+      "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed \ud83d\ude80 And i"
+    },
+    {
+      "pack": "20261211-00-europa-clipper-earth-slingshot",
+      "service": "tiktok",
+      "sentAt": "2026-12-15T17:33:25.328Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7719584960268602644",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed \ud83d\ude80 And i"
+    },
     {
       "pack": "20261209-01-venus-day-longer-than-year",
       "service": "instagram",
       "sentAt": "2026-12-15T00:32:19.047Z",
       "link": "https://www.instagram.com/reel/Dg8vxQKiD91/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 13,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 1.51,
+        "averageTimeWatched": 6.98,
+        "reach": 13
+      },
       "text_start": "On Venus, one day lasts longer than an entire year \ud83e\udd2f And the Sun rises in the we"
     },
     {
@@ -60,13 +95,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.35,
-        "views": 87,
+        "engagementRate": 0.94,
+        "views": 121,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 7.11,
-        "averageTimeWatched": 5.85,
-        "reach": 74
+        "totalTimeWatched": 12.25,
+        "averageTimeWatched": 6.93,
+        "reach": 106
       },
       "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy \ud83d\ude80 And it might"
     },
@@ -101,7 +136,7 @@
         "saves": 0,
         "totalTimeWatched": 14.73,
         "averageTimeWatched": 5.78,
-        "reach": 153
+        "reach": 154
       },
       "text_start": "Bananas are officially berries, and strawberries are not \ud83c\udf53 Science just ruined f"
     },
@@ -501,7 +536,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1
+        "views": 3
       },
       "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe"
     },
