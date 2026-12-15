@@ -1,1 +1,42 @@
-{"posted": {}, "slots": {}}
+{
+  "posted": {
+    "rooftop-guardian-original-comic-guardian-t-shirt": "2026-12-16",
+    "snack-break-sentinel-original-masked-adventurer-t-shirt": "2026-12-18",
+    "steadfast-rope-cross-christian-crewneck-sweatshirt": "2026-12-17",
+    "weekend-mode-sleeping-cat-pullover-hoodie": "2026-12-15"
+  },
+  "slots": {
+    "2026-12-15": {
+      "post_ids": {
+        "facebook": "6b2121be6e47835656cd3b6f",
+        "instagram": "6b2121bfcd457ad548a3d22b",
+        "tiktok": "6b2121bfe5b7d3c7aa63c3a0"
+      },
+      "product": "weekend-mode-sleeping-cat-pullover-hoodie"
+    },
+    "2026-12-16": {
+      "post_ids": {
+        "facebook": "6b2121bfcd457ad548a3d22c",
+        "instagram": "6b2121c1bc6befd01e353e05",
+        "tiktok": "6b2121c16e47835656cd422a"
+      },
+      "product": "rooftop-guardian-original-comic-guardian-t-shirt"
+    },
+    "2026-12-17": {
+      "post_ids": {
+        "facebook": "6b2121c19bb8b8b7a6aa8303",
+        "instagram": "6b2121c2bc6befd01e353e06",
+        "tiktok": "6b2121c29bb8b8b7a6aa8317"
+      },
+      "product": "steadfast-rope-cross-christian-crewneck-sweatshirt"
+    },
+    "2026-12-18": {
+      "post_ids": {
+        "facebook": "6b2121c39bb8b8b7a6aa831f",
+        "instagram": "6b2121c4bc6befd01e353e09",
+        "tiktok": "6b2121c4bc6befd01e353e08"
+      },
+      "product": "snack-break-sentinel-original-masked-adventurer-t-shirt"
+    }
+  }
+}
