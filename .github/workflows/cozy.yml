@@ -1,0 +1,65 @@
+name: Cozy Corners daily YouTube video
+
+# Makes one full-screen ambience video a day from Pixabay clips + copyright-safe music and schedules it
+# on the Cozy Corners Ambience YouTube channel through its Buffer account (6 PM US Central), up to 2 days ahead.
+# Runs entirely on GitHub, so the Mac can be off.
+on:
+  schedule:
+    - cron: "23 10 * * *"   # 10:23 UTC = 3:23 PM Pakistan
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run = schedule videos, dry_run = only show picks, probe = render one test video, post nothing"
+        type: choice
+        options: [run, dry_run, probe]
+        default: run
+  push:
+    branches: [main]
+    paths:
+      - cozy/poster.py
+      - .github/workflows/cozy.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cozy
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Make and schedule videos
+        env:
+          COZY_BUFFER_API_KEY: ${{ secrets.COZY_BUFFER_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MODE: ${{ github.event_name == 'push' && 'probe' || inputs.mode || 'run' }}
+        run: |
+          case "$MODE" in
+            probe) python cozy/poster.py --probe ;;
+            dry_run) python cozy/poster.py --dry-run ;;
+            *) python cozy/poster.py ;;
+          esac
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "Cozy Corners poster"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cozy/state.json cozy/run.log 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "cozy: update state"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

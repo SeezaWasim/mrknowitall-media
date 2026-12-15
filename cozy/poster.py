@@ -1,0 +1,498 @@
+"""Cozy Corners Ambience daily YouTube poster.
+
+Each run fills the next DAYS_AHEAD days with one landscape ambience video a day:
+  1. pick a theme for the day (Christmas / Christmas study / Christmas sleep in season, study / sleep / winter after)
+  2. find an unused full-screen 16:9 "cozy ambience" clip on Pixabay (API)
+  3. turn it into a seamless loop and lay copyright-safe music from cozy/music/<mood>/ under it (14.5 min)
+  4. host the file as a GitHub release asset (keeps the git history small)
+  5. schedule it on the Cozy Corners YouTube channel in Buffer at POST_TIME US Central
+
+Runs on GitHub Actions, so the Mac can be off. Secrets: COZY_BUFFER_API_KEY, PIXABAY_API_KEY.
+Flags:  --dry-run  only log what it would pick
+        --probe    render one video and upload it as the "cozy-probe" release, but post nothing
+"""
+import datetime as dt
+import json
+import os
+import pathlib
+import random
+import re
+import shutil
+import subprocess
+import sys
+import time
+from zoneinfo import ZoneInfo
+
+import requests
+
+HERE = pathlib.Path(__file__).resolve().parent
+STATE = HERE / "state.json"
+LOG = HERE / "run.log"
+WORK = pathlib.Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "cozy"
+TZ = ZoneInfo("America/Chicago")
+POST_TIME = (18, 0)          # 6:00 PM US Central = 5:00 AM Pakistan
+DAYS_AHEAD = 2               # free Buffer plan: 10 queued posts, 2 YouTube posts a day
+LENGTH = 870                 # 14.5 min: Buffer and unverified YouTube channels allow at most 15 min
+KEEP_RELEASE_DAYS = 3        # delete the hosted file this long after its post time
+API = "https://api.buffer.com"
+DRY = "--dry-run" in sys.argv
+PROBE = "--probe" in sys.argv
+
+CHRISTMAS_WORDS = {"christmas", "xmas", "santa", "ornament", "ornaments", "advent", "holiday", "holidays",
+                   "christmas tree", "gifts", "garland", "nativity"}
+COZY_WORDS = {"cozy", "cosy", "fireplace", "fire", "rain", "rainy", "snow", "snowy", "winter", "cafe", "coffee",
+              "window", "candle", "candles", "book", "books", "library", "room", "cabin", "night", "interior",
+              "lamp", "ambience", "ambient", "home", "bedroom", "living room", "fall", "autumn", "lofi"}
+# No people, nothing busy or off-mood.
+BANNED_WORDS = {"woman", "man", "girl", "boy", "people", "person", "child", "children", "kid", "kids", "baby",
+                "couple", "family", "dance", "dancing", "party", "face", "portrait", "model", "fashion", "sexy",
+                "halloween", "horror", "skull", "zombie", "war", "fight", "explosion", "logo", "text", "intro",
+                "countdown", "green screen", "chroma", "abstract", "particles", "background loop"}
+
+THEMES = {
+    "christmas": {
+        "queries": ["christmas fireplace", "cozy christmas", "christmas ambience", "christmas living room",
+                    "christmas window snow", "cozy ambience christmas"],
+        "need": CHRISTMAS_WORDS, "music": "christmas",
+        "titles": ["Cozy Christmas {scene} Ambience 🎄 Relaxing Christmas Music",
+                   "{scene} on Christmas Eve 🎄 Cozy Christmas Music & Ambience",
+                   "Christmas {scene} Ambience ✨ Soft Christmas Songs to Relax"],
+        "intro": "Settle into a cozy Christmas {scene_l} with soft Christmas music playing in the background. "
+                 "Perfect for wrapping gifts, relaxing with a warm drink, reading or unwinding after a long day. 🎄✨",
+        "tags": "#christmasambience #cozyambience #christmasmusic #cozychristmas #christmas",
+    },
+    "christmas-study": {
+        "queries": ["cozy ambience", "christmas cafe", "cozy christmas room", "christmas window",
+                    "christmas tree lights", "christmas books"],
+        "need": CHRISTMAS_WORDS, "music": "christmas",
+        "titles": ["Cozy Christmas Study Ambience 📚 {scene} with Christmas Music",
+                   "Study With Me at Christmas 🎄 Cozy {scene} Ambience",
+                   "Christmas {scene} for Studying & Focus 🎄 Cozy Ambience"],
+        "intro": "A cozy Christmas {scene_l} to keep you company while you study, work or read, with gentle "
+                 "Christmas music in the background. 📚🎄",
+        "tags": "#studyambience #christmasambience #studymusic #cozyambience #studywithme",
+    },
+    "christmas-sleep": {
+        "queries": ["christmas night", "christmas fireplace night", "snowy night window", "christmas tree lights",
+                    "christmas night snow"],
+        "need": CHRISTMAS_WORDS, "music": "christmas",
+        "titles": ["Christmas Night {scene} 🌙 Calm Christmas Music for Sleep",
+                   "Cozy Christmas Night Ambience 🌙 {scene} & Soft Christmas Music",
+                   "Fall Asleep by the {scene} 🎄 Peaceful Christmas Ambience"],
+        "intro": "Wind down on a quiet Christmas night: a cozy {scene_l} and calm Christmas music to help you "
+                 "relax and drift off to sleep. 🌙🎄",
+        "tags": "#sleepmusic #christmasambience #cozyambience #relaxingmusic #christmasnight",
+    },
+    "study": {
+        "queries": ["rain window", "cozy cafe", "cozy ambience", "library books", "cozy room rain", "coffee shop"],
+        "need": COZY_WORDS, "music": "calm",
+        "titles": ["Cozy {scene} Ambience 📚 Calm Music for Studying & Focus",
+                   "Study With Me ☕ Cozy {scene} Ambience",
+                   "Rainy Day {scene} ☔ Cozy Ambience for Study & Work"],
+        "intro": "A calm, cozy {scene_l} with gentle music to help you focus while you study, work or read. 📚☕",
+        "tags": "#studyambience #cozyambience #studymusic #focusmusic #studywithme",
+    },
+    "sleep": {
+        "queries": ["fireplace", "night window rain", "cozy bedroom", "snow night", "cozy ambience night",
+                    "candle night"],
+        "need": COZY_WORDS, "music": "calm",
+        "titles": ["Cozy {scene} at Night 🌙 Calm Music for Sleep & Relaxation",
+                   "Fall Asleep by the {scene} 🌙 Cozy Ambience",
+                   "Peaceful {scene} Ambience 🌙 Sleep, Relax & Unwind"],
+        "intro": "Unwind in a peaceful {scene_l} with calm music to help you relax and fall asleep. 🌙",
+        "tags": "#sleepmusic #cozyambience #relaxingmusic #sleepambience #calmmusic",
+    },
+    "winter": {
+        "queries": ["snow window", "winter cabin", "cozy fireplace snow", "snowfall window", "winter night"],
+        "need": COZY_WORDS, "music": "calm",
+        "titles": ["Cozy Winter {scene} ❄️ Calm Music & Snowy Ambience",
+                   "Snowy {scene} Ambience ❄️ Relax, Study & Sleep",
+                   "Winter {scene} ❄️ Cozy Ambience with Soft Music"],
+        "intro": "Stay warm in a cozy winter {scene_l} while the snow falls outside, with soft music to relax, "
+                 "study or sleep. ❄️",
+        "tags": "#winterambience #cozyambience #snowambience #relaxingmusic #cozywinter",
+    },
+}
+SCENES = [("fireplace", "Fireplace"), ("fire", "Fireplace"), ("cafe", "Café"), ("coffee", "Café"),
+          ("cabin", "Cabin"), ("library", "Library"), ("books", "Reading Nook"), ("book", "Reading Nook"),
+          ("christmas tree", "Christmas Tree"), ("bedroom", "Bedroom"), ("living room", "Living Room"),
+          ("rain", "Rainy Window"), ("snow", "Snowy Window"), ("window", "Window"), ("candle", "Candlelight"),
+          ("room", "Room")]
+
+
+def log(m):
+    line = f"{dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC  {m}"
+    print(line, flush=True)
+    with LOG.open("a") as f:
+        f.write(line + "\n")
+
+
+def load_state():
+    s = json.loads(STATE.read_text()) if STATE.exists() else {}
+    s.setdefault("used", {})
+    s.setdefault("slots", {})
+    return s
+
+
+def save_state(s):
+    STATE.write_text(json.dumps(s, indent=2, sort_keys=True))
+
+
+def sh(*args, timeout=1800):
+    r = subprocess.run([str(a) for a in args], capture_output=True, text=True, timeout=timeout)
+    if r.returncode:
+        raise RuntimeError(f"{args[0]} failed: {r.stderr[-800:]}")
+    return r.stdout
+
+
+def duration(path):
+    return float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path).strip())
+
+
+# ---------------------------------------------------------------- theme of the day
+def in_christmas_season(day):
+    return (day.month == 11 and day.day >= 15) or (day.month == 12 and day.day <= 26)
+
+
+def theme_for(day):
+    if in_christmas_season(day):
+        order = ["christmas", "christmas-study", "christmas-sleep"]
+    elif day.month in (12, 1, 2):
+        order = ["winter", "study", "sleep"]
+    else:
+        order = ["study", "sleep", "study"]
+    name = order[day.toordinal() % len(order)]
+    if not music_tracks(THEMES[name]["music"]):
+        # No calm music yet: keep posting Christmas videos while in season, otherwise stop clearly.
+        if in_christmas_season(day):
+            name = "christmas"
+        else:
+            raise RuntimeError(f"No songs in cozy/music/{THEMES[name]['music']}/ - add some (see the README there).")
+    return name
+
+
+# ---------------------------------------------------------------- music
+AUDIO = re.compile(r"\.(mp3|m4a|wav|aac|flac|ogg)$", re.I)
+
+
+def music_tracks(mood):
+    folder = HERE / "music" / mood
+    if not folder.is_dir():
+        return []
+    meta = {}
+    if (folder / "tracks.json").exists():
+        meta = {t["file"]: t for t in json.loads((folder / "tracks.json").read_text())}
+    out = []
+    for f in sorted(folder.iterdir()):
+        if AUDIO.search(f.name):
+            m = meta.get(f.name, {})
+            title = m.get("title") or re.sub(r"[-_]+", " ", AUDIO.sub("", f.name)).strip().title()
+            out.append({"path": f, "title": title, "artist": m.get("artist", ""), "credit": m.get("credit", "")})
+    return out
+
+
+def build_music(mood, seed, out):
+    tracks = music_tracks(mood)
+    rnd = random.Random(seed)
+    order, total = [], 0.0
+    norm_dir = WORK / "norm"
+    norm_dir.mkdir(parents=True, exist_ok=True)
+    for t in tracks:
+        t["norm"] = norm_dir / (t["path"].stem + ".wav")
+        if not t["norm"].exists():
+            sh("ffmpeg", "-y", "-loglevel", "error", "-i", t["path"], "-vn", "-ar", "44100", "-ac", "2", t["norm"])
+        t["len"] = duration(t["norm"])
+    while total < LENGTH:
+        rnd_round = tracks[:]
+        rnd.shuffle(rnd_round)
+        if order and len(rnd_round) > 1 and rnd_round[0]["path"] == order[-1]["path"]:
+            rnd_round.append(rnd_round.pop(0))
+        for t in rnd_round:
+            if total >= LENGTH:
+                break
+            order.append({**t, "start": total})
+            total += t["len"]
+    lst = WORK / "music.txt"
+    lst.write_text("".join(f"file '{t['norm']}'\n" for t in order))
+    sh("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-t", LENGTH,
+       "-af", f"afade=t=in:d=2,afade=t=out:st={LENGTH - 4}:d=4", "-c:a", "aac", "-b:a", "192k", out)
+    # Tracklist with timestamps (YouTube turns it into chapters).
+    lines = [f"{int(t['start']) // 60:02d}:{int(t['start']) % 60:02d} {t['title']}" for t in order]
+    credits = sorted({t["credit"] for t in order if t["credit"]})
+    return lines, credits
+
+
+# ---------------------------------------------------------------- Pixabay
+def pixabay_hits(key, query):
+    r = requests.get("https://pixabay.com/api/videos/", timeout=60, params={
+        "key": key, "q": query, "video_type": "all", "min_width": 1920, "min_height": 1080,
+        "safesearch": "true", "order": "popular", "per_page": 100})
+    r.raise_for_status()
+    return r.json().get("hits", [])
+
+
+def tagset(hit):
+    return {t.strip().lower() for t in hit.get("tags", "").split(",") if t.strip()}
+
+
+def words(tags):
+    return tags | {w for t in tags for w in t.split()}
+
+
+def pick_clip(key, theme, state, seed):
+    th = THEMES[theme]
+    rnd = random.Random(seed)
+    queries = th["queries"][:]
+    rnd.shuffle(queries)
+    for q in queries:
+        good = []
+        for h in pixabay_hits(key, q):
+            w = words(tagset(h))
+            v = best_file(h)
+            if (str(h["id"]) in state["used"] or not v or not (8 <= h.get("duration", 0) <= 120)
+                    or w & BANNED_WORDS or not (w | tagset(h)) & th["need"]):
+                continue
+            good.append((h, v))
+        if good:
+            good.sort(key=lambda x: x[0].get("downloads", 0), reverse=True)
+            h, v = rnd.choice(good[:12])
+            log(f"   Pixabay '{q}': {len(good)} usable, picked {h['id']} ({h.get('tags')}) by {h.get('user')}")
+            return h, v
+        log(f"   Pixabay '{q}': nothing usable")
+    return None, None
+
+
+def best_file(hit):
+    """Smallest rendition that is at least 1920x1080 and close to 16:9."""
+    vids = [v for v in (hit.get("videos") or {}).values() if v.get("url")]
+    ok = [v for v in vids if v["width"] >= 1920 and v["height"] >= 1080 and abs(v["width"] / v["height"] - 16 / 9) < 0.08]
+    return min(ok, key=lambda v: v["width"]) if ok else None
+
+
+def scene_name(hit):
+    tags = tagset(hit)
+    w = words(tags)
+    for key, name in SCENES:
+        if key in tags or (" " not in key and key in w):
+            return name
+    return "Corner"
+
+
+# ---------------------------------------------------------------- video
+def render(clip_url, music_mood, seed, out):
+    WORK.mkdir(parents=True, exist_ok=True)
+    src = WORK / "clip.mp4"
+    with requests.get(clip_url, stream=True, timeout=300) as r:
+        r.raise_for_status()
+        with src.open("wb") as f:
+            for chunk in r.iter_content(1 << 20):
+                f.write(chunk)
+    L = min(duration(src), 45.0) - 0.2
+    F = round(min(2.0, L / 4), 2)
+    unit = WORK / "unit.mp4"
+    # Seamless loop: play clip[F..L] and crossfade its last F seconds into clip[0..F], so the unit ends where it began.
+    sh("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-filter_complex",
+       f"[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,setsar=1,format=yuv420p,"
+       f"split[a][b];[a]trim=start={F}:end={L:.2f},setpts=PTS-STARTPTS[x];"
+       f"[b]trim=start=0:end={F},setpts=PTS-STARTPTS[y];"
+       f"[x][y]xfade=transition=fade:duration={F}:offset={L - 2 * F:.2f},format=yuv420p[v]",
+       "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "5M",
+       "-bufsize", "10M", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-profile:v", "high", unit)
+    ul = duration(unit)
+    reps = int(LENGTH // ul) + 2
+    lst = WORK / "unit.txt"
+    lst.write_text(f"file '{unit}'\n" * reps)
+    music = WORK / "music.m4a"
+    tracklist, credits = build_music(music_mood, seed, music)
+    sh("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", music,
+       "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "copy", "-t", LENGTH, "-movflags", "+faststart", out)
+    d = duration(out)
+    if abs(d - LENGTH) > 3:
+        raise RuntimeError(f"Rendered video is {d:.0f}s, expected {LENGTH}s")
+    log(f"   rendered {out.name}: {d / 60:.1f} min, {out.stat().st_size / 1e6:.0f} MB (loop {ul:.1f}s)")
+    return tracklist, credits
+
+
+def describe(theme, hit, scene, tracklist, credits):
+    th = THEMES[theme]
+    parts = [th["intro"].format(scene=scene, scene_l=scene.lower()),
+             "🎶 Tracklist\n" + "\n".join(tracklist),
+             "🔔 Subscribe to Cozy Corners Ambience for a new cozy scene every day.",
+             "Credits\nVideo: " + f"{hit.get('user', 'Pixabay')} on Pixabay" +
+             "\nMusic: YouTube Audio Library" + ("".join("\n" + c for c in credits)),
+             th["tags"]]
+    return "\n\n".join(parts)[:4900]
+
+
+def make_title(theme, scene, seed):
+    t = random.Random(seed).choice(THEMES[theme]["titles"]).format(scene=scene)
+    # "Christmas Christmas Tree" and similar doubles read badly.
+    t = re.sub(r"\b(Christmas) Christmas\b", r"\1", t)
+    return t[:100]
+
+
+# ---------------------------------------------------------------- GitHub releases (file hosting)
+class Releases:
+    def __init__(self):
+        self.repo = os.environ["GITHUB_REPOSITORY"]
+        self.h = {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Accept": "application/vnd.github+json"}
+        self.api = f"https://api.github.com/repos/{self.repo}"
+
+    def get(self, tag):
+        r = requests.get(f"{self.api}/releases/tags/{tag}", headers=self.h, timeout=60)
+        return r.json() if r.status_code == 200 else None
+
+    def delete(self, tag):
+        rel = self.get(tag)
+        if rel:
+            requests.delete(f"{self.api}/releases/{rel['id']}", headers=self.h, timeout=60)
+        requests.delete(f"{self.api}/git/refs/tags/{tag}", headers=self.h, timeout=60)
+
+    def publish(self, tag, path, title):
+        self.delete(tag)
+        r = requests.post(f"{self.api}/releases", headers=self.h, timeout=60, json={
+            "tag_name": tag, "name": f"Cozy Corners: {title}", "prerelease": True,
+            "body": "Hosted video for the Cozy Corners Ambience YouTube schedule. Deleted after it is posted."})
+        r.raise_for_status()
+        rel = r.json()
+        up = rel["upload_url"].split("{")[0]
+        with path.open("rb") as f:
+            r = requests.post(up, params={"name": path.name}, data=f, timeout=1800,
+                              headers={**self.h, "Content-Type": "video/mp4"})
+        r.raise_for_status()
+        url = r.json()["browser_download_url"]
+        # Make sure the public link really serves the file before handing it to Buffer.
+        for _ in range(20):
+            h = requests.head(url, allow_redirects=True, timeout=60)
+            if h.status_code == 200 and int(h.headers.get("content-length", 0)) == path.stat().st_size:
+                return url
+            time.sleep(15)
+        raise RuntimeError(f"Release file never became public at {url}")
+
+
+# ---------------------------------------------------------------- Buffer
+def gql(key, query, variables=None):
+    r = requests.post(API, json={"query": query, "variables": variables or {}},
+                      headers={"Authorization": f"Bearer {key}"}, timeout=120)
+    d = r.json()
+    if d.get("errors"):
+        raise RuntimeError(json.dumps(d["errors"])[:500])
+    return d["data"]
+
+
+def cozy_channel(key):
+    orgs = gql(key, "query { account { organizations { id name } } }")["account"]["organizations"]
+    seen = []
+    for o in orgs:
+        for c in gql(key, "query { channels(input: {organizationId: %s}) { id name displayName service } }"
+                     % json.dumps(o["id"]))["channels"]:
+            seen.append(f"{c['service']}:{c.get('displayName') or c['name']}")
+            if c["service"] == "youtube" and "cozy" in f"{c['name']} {c.get('displayName')}".lower():
+                return c
+    # Never post anywhere else (e.g. the KnowItAll channel) by mistake.
+    raise SystemExit("No YouTube channel with 'Cozy' in its name in this Buffer account. Channels found: "
+                     + (", ".join(seen) or "none"))
+
+
+CREATE = """mutation($input: CreatePostInput!) { createPost(input: $input) { __typename
+  ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"""
+
+
+def schedule(key, ch, title, text, url, when):
+    inp = {"channelId": ch["id"], "text": text, "schedulingType": "automatic", "mode": "customScheduled",
+           "dueAt": when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+           "assets": [{"video": {"url": url, "metadata": {"title": title}}}],
+           "metadata": {"youtube": {"title": title, "type": "regularVideo", "categoryId": "10",
+                                    "privacy": "public", "madeForKids": False, "notifySubscribers": True,
+                                    "embeddable": True, "license": "youtube"}}}
+    res = gql(key, CREATE, {"input": inp})["createPost"]
+    if res["__typename"] != "PostActionSuccess":
+        raise RuntimeError(f"{res['__typename']}: {res.get('message')}")
+    return res["post"]["id"]
+
+
+# ---------------------------------------------------------------- main
+def make_one(pix_key, state, day):
+    theme = theme_for(day)
+    seed = f"{day.isoformat()}-{theme}"
+    log(f"{day}: theme {theme}")
+    hit, vfile = pick_clip(pix_key, theme, state, seed)
+    if not hit:
+        raise RuntimeError(f"No unused Pixabay clip found for {theme}")
+    scene = scene_name(hit)
+    title = make_title(theme, scene, seed)
+    log(f"   title: {title}")
+    return theme, seed, hit, vfile, scene, title
+
+
+def main():
+    pix_key = os.environ.get("PIXABAY_API_KEY") or sys.exit("Add the PIXABAY_API_KEY secret.")
+    state = load_state()
+    now = dt.datetime.now(TZ)
+
+    if PROBE:
+        day = now.date()
+        theme, seed, hit, vfile, scene, title = make_one(pix_key, state, day)
+        out = WORK / f"cozy-probe-{day:%Y%m%d}.mp4"
+        tracklist, credits = render(vfile["url"], THEMES[theme]["music"], seed, out)
+        url = Releases().publish("cozy-probe", out, title)
+        log(f"   PROBE ok: {url}")
+        log("   description preview:\n" + describe(theme, hit, scene, tracklist, credits))
+        state["probe"] = {"url": url, "title": title, "at": now.isoformat(), "pixabay": hit["pageURL"]}
+        save_state(state)
+        return
+
+    key = os.environ.get("COZY_BUFFER_API_KEY")
+    if not key and not DRY:
+        sys.exit("Add the COZY_BUFFER_API_KEY secret (the Buffer account that has the Cozy Corners YouTube channel).")
+    ch = cozy_channel(key) if key else None
+    if ch:
+        log(f"Buffer channel: {ch.get('displayName') or ch['name']}")
+
+    # Clean up hosted files of videos that went out a while ago.
+    if not DRY:
+        rel = Releases()
+        for d, slot in state["slots"].items():
+            if slot.get("release") and dt.date.fromisoformat(d) < now.date() - dt.timedelta(days=KEEP_RELEASE_DAYS):
+                rel.delete(slot["release"])
+                slot.pop("release")
+                log(f"{d}: removed hosted file")
+        if state.get("probe") and now.date().isoformat() > state["probe"]["at"][:10]:
+            rel.delete("cozy-probe")
+            state.pop("probe")
+        save_state(state)
+
+    for n in range(DAYS_AHEAD + 1):
+        day = (now + dt.timedelta(days=n)).date()
+        when = dt.datetime(day.year, day.month, day.day, *POST_TIME, tzinfo=TZ)
+        if when - now < dt.timedelta(hours=2) or day.isoformat() in state["slots"]:
+            continue
+        try:
+            theme, seed, hit, vfile, scene, title = make_one(pix_key, state, day)
+            if DRY:
+                continue
+            out = WORK / f"cozy-{day:%Y%m%d}.mp4"
+            tracklist, credits = render(vfile["url"], THEMES[theme]["music"], seed, out)
+            tag = f"cozy-{day:%Y%m%d}"
+            url = Releases().publish(tag, out, title)
+            log(f"   hosted at {url}")
+            pid = schedule(key, ch, title, describe(theme, hit, scene, tracklist, credits), url, when)
+            log(f"   scheduled for {when:%a %b %d %I:%M %p} CT (Buffer post {pid})")
+            state["used"][str(hit["id"])] = day.isoformat()
+            state["slots"][day.isoformat()] = {"theme": theme, "title": title, "pixabay": hit["pageURL"],
+                                               "release": tag, "post_id": pid}
+            save_state(state)
+            out.unlink(missing_ok=True)
+        except Exception as e:
+            log(f"   FAILED: {e}")
+            if "limit" in str(e).lower():
+                break
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    finally:
+        shutil.rmtree(WORK, ignore_errors=True)
+        if LOG.exists():
+            LOG.write_text("\n".join(LOG.read_text().splitlines()[-1500:]) + "\n")
