@@ -134,8 +134,14 @@ def caption(p, service):
     url = f"{STORE}/products/{p['handle']}"
     line1 = f"{name} ✨" + (f"\n{detail}" if detail else "")
     shop = f"Shop it: {url}" if service == "facebook" else "Tap the link in our bio to shop."
+    ask = PROMPTS[sum(map(ord, p["handle"])) % len(PROMPTS)]
     return "\n\n".join([line1, f"Made to order, from ${price:.2f}. A thoughtful gift for someone you love 🤍",
-                        shop, hashtags(p)])
+                        "💬 " + ask, shop, hashtags(p)])
+
+
+# A question in every caption: comments are the signal the algorithms reward most.
+PROMPTS = ["Who would you gift this to? Tag them 👇", "Which color would you pick? 👇",
+           "Would you keep this or gift it? Comment below 👇", "Tag someone who needs this 🤍"]
 
 
 def metadata(service, p):

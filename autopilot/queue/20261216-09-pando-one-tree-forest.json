@@ -15,5 +15,7 @@
     "yellow leaves falling",
     "forest walk path",
     "mountain forest sunset"
-  ]
+  ],
+  "hook_text": "THIS FOREST IS ONE TREE",
+  "comment_prompt": "Would you visit it? 🌳"
 }

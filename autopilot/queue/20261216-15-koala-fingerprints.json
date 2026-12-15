@@ -15,5 +15,7 @@
     "eucalyptus leaves",
     "hand touching leaves",
     "koala sleeping"
-  ]
+  ],
+  "hook_text": "KOALAS HAVE FINGERPRINTS LIKE YOURS",
+  "comment_prompt": "Did you know this? 🐨"
 }
