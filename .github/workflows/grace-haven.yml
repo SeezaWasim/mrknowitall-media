@@ -1,0 +1,48 @@
+name: Grace Haven daily product posts
+
+# Schedules one product post a day (7 PM US Central) on Grace Haven's Instagram, Facebook and TikTok
+# through its own free Buffer account, up to 3 days ahead.
+on:
+  schedule:
+    - cron: "41 9 * * *"   # 9:41 UTC = 2:41 PM Pakistan
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show what it would do"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grace-haven
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Schedule posts
+        env:
+          GRACE_BUFFER_API_KEY: ${{ secrets.GRACE_BUFFER_API_KEY }}
+        run: python grace-haven/poster.py ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "Grace Haven poster"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add grace-haven/state.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "grace-haven: update state"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
