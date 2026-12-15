@@ -172,6 +172,33 @@ def schedule(key, ch, p, when):
     return res["post"]["id"]
 
 
+def delete_post(key, pid):
+    # The Buffer API's exact delete shape isn't documented where this repo can read it; try both forms.
+    for q in ('mutation { deletePost(input: {id: %s}) { __typename } }',
+              'mutation { deletePost(id: %s) { __typename } }'):
+        try:
+            gql(key, q % json.dumps(pid))
+            return True
+        except Exception as e:
+            err = e
+    log(f"   could not delete Buffer post {pid}: {err}")
+    return False
+
+
+def drop_removed(key, state, prods, now):
+    """Delete queued posts for products that are no longer on the storefront (drafted, unpublished or renamed)."""
+    live = {p["handle"] for p in prods if allowed(p)}
+    for day, slot in sorted(state["slots"].items()):
+        if dt.date.fromisoformat(day) < now.date() or slot["product"] in live:
+            continue
+        log(f"{day}: {slot['product']} is no longer in the store - removing its queued posts")
+        ok = all([delete_post(key, pid) for pid in slot.get("post_ids", {}).values()]) if not DRY else True
+        if ok:
+            state["slots"].pop(day)
+            state["posted"].pop(slot["product"], None)
+            STATE.write_text(json.dumps(state, indent=2, sort_keys=True))
+
+
 def main():
     key = os.environ.get("GRACE_BUFFER_API_KEY")
     if not key:
@@ -184,6 +211,7 @@ def main():
     prods = products()
     log(f"{len(prods)} products in the store")
     now = dt.datetime.now(TZ)
+    drop_removed(key, state, prods, now)
     for d in range(0, DAYS_AHEAD + 1):
         day = (now + dt.timedelta(days=d)).date()
         when = dt.datetime(day.year, day.month, day.day, *POST_TIME, tzinfo=TZ)
