@@ -11,7 +11,7 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 cd "$HERE/MoneyPrinterTurbo"
 ulimit -n 10240 || true
 
-RAW="${OUT%.mp4}.raw.mp4"
+RAW="${RAW_IN:-${OUT%.mp4}.raw.mp4}"   # RAW_IN: reuse another render's story video
 CLIPS="${OUT%.mp4}.clips.txt"
 
 if [ -f "$RAW" ]; then
@@ -79,10 +79,10 @@ fi
 
 # 3. Gameplay: a random clip from gameplay/ (or gameplay.mp4), starting at a random point.
 GP=""
-if [ -d "$HERE/gameplay" ]; then
+if [ -z "${NO_GAMEPLAY:-}" ] && [ -d "$HERE/gameplay" ]; then
   GP="$(ls "$HERE"/gameplay/*.mp4 2>/dev/null | awk 'BEGIN{srand()} {a[NR]=$0} END{if(NR) print a[int(rand()*NR)+1]}')"
 fi
-[ -z "$GP" ] && [ -f "$HERE/gameplay.mp4" ] && GP="$HERE/gameplay.mp4"
+[ -z "$GP" ] && [ -z "${NO_GAMEPLAY:-}" ] && [ -f "$HERE/gameplay.mp4" ] && GP="$HERE/gameplay.mp4"
 
 if [ -n "$GP" ]; then
   LAYOUT=split
@@ -115,5 +115,6 @@ if [ -f "$HERE/mascot/talking_mascot.py" ]; then
 else
   mv "$BASE" "$OUT"
 fi
-rm -f "$RAW" "$CLIPS" "$HOOKFILE"
+rm -f "$CLIPS" "$HOOKFILE"
+[ -n "${KEEP_RAW:-}" ] || rm -f "$RAW"
 echo "VIDEO_DONE $OUT"

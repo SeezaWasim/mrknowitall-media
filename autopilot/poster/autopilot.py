@@ -15,6 +15,7 @@ import argparse
 import base64
 import datetime as dt
 import json
+import os
 import pathlib
 import shutil
 import subprocess
@@ -199,6 +200,7 @@ def buffer_create(key, inp):
 
 TAGLINE = "🧠 Be the smart one in your group. Follow for a new one every day."
 PLATFORMS = ("instagram", "youtube", "tiktok")
+YT_SEPARATE = os.environ.get("YT_SEPARATE", "1") != "0"  # separate no-gameplay cut for YouTube
 
 
 def find_pack(name):
@@ -264,13 +266,13 @@ def create_one(key, ch, pack, video_url, slot):
     return post["id"]
 
 
-def schedule_posts(key, channels, pack, video_url, slot):
+def schedule_posts(key, channels, pack, video_url, slot, urls=None):
     out = {}
     for ch in channels:
         if ch["service"] not in PLATFORMS:
             continue
         try:
-            out[ch["service"]] = create_one(key, ch, pack, video_url, slot)
+            out[ch["service"]] = create_one(key, ch, pack, (urls or {}).get(ch["service"], video_url), slot)
         except BufferFull:
             raise
         except Exception as e:
@@ -420,9 +422,22 @@ def main():
             continue
         try:
             mp4 = (ROOT / pack["video"]) if pack.get("video") else (MADE / f"{name}.mp4")
+            raw = mp4.with_name(mp4.stem + ".raw.mp4")
             if not mp4.exists():
                 log("   making video (5-15 min)...")
-                subprocess.run(["bash", str(ROOT / "make_video.sh"), str(pack_path), str(mp4)], check=True)
+                subprocess.run(["bash", str(ROOT / "make_video.sh"), str(pack_path), str(mp4)], check=True,
+                               env={**os.environ, "KEEP_RAW": "1"})
+            # YouTube gets its own cut (full-screen story, no gameplay) so it isn't an exact
+            # copy of the TikTok/Instagram upload.
+            yt_mp4 = mp4.with_name(mp4.stem + ".yt.mp4")
+            if YT_SEPARATE and not yt_mp4.exists() and raw.exists():
+                log("   making the YouTube cut...")
+                try:
+                    subprocess.run(["bash", str(ROOT / "make_video.sh"), str(pack_path), str(yt_mp4)], check=True,
+                                   env={**os.environ, "NO_GAMEPLAY": "1", "RAW_IN": str(raw)})
+                except subprocess.CalledProcessError as e:
+                    log(f"   YouTube cut failed ({e}); YouTube gets the normal video")
+            raw.unlink(missing_ok=True)
             if not gh.exists(".nojekyll"):
                 gh.commit(add={".nojekyll": None}, message="serve files as-is")
             repo_path = f"v/{name}.mp4"
@@ -439,7 +454,13 @@ def main():
                     time.sleep(30 * (attempt + 1))
             url = gh.wait_public(repo_path)
             log(f"   public at {url}")
-            ids = schedule_posts(secrets["buffer_api_key"], channels, pack, url, slot)
+            urls = {}
+            if yt_mp4.exists():
+                yt_path = f"v/{name}.yt.mp4"
+                gh.commit(add={yt_path: shrink_for_upload(yt_mp4)}, message=f"add {name} (YouTube cut)")
+                urls["youtube"] = gh.wait_public(yt_path)
+                log(f"   YouTube cut public at {urls['youtube']}")
+            ids = schedule_posts(secrets["buffer_api_key"], channels, pack, url, slot, urls)
             state["booked"].append({"slot": iso(slot), "pack": name, "repo_path": repo_path,
                                     "url": url, "post_ids": ids})
             STATE.write_text(json.dumps(state, indent=2))
