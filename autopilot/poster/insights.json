@@ -1,12 +1,70 @@
 {
-  "updated": "2026-12-15T23:16:04.887259+00:00",
+  "updated": "2026-12-16T14:29:47.780601+00:00",
   "posts": [
+    {
+      "pack": "20261211-01-neutron-star-sugar-cube",
+      "service": "instagram",
+      "sentAt": "2026-12-16T00:32:56.099Z",
+      "link": "https://www.instagram.com/reel/Dg_UpzgJHR3/",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 1.83,
+        "views": 241,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 34.37,
+        "averageTimeWatched": 9.41,
+        "reach": 219
+      },
+      "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
+    },
+    {
+      "pack": "20261211-01-neutron-star-sugar-cube",
+      "service": "youtube",
+      "sentAt": "2026-12-16T00:31:08.954Z",
+      "link": "https://www.youtube.com/shorts/EHERHS36hpQ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      },
+      "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
+    },
+    {
+      "pack": "20261211-01-neutron-star-sugar-cube",
+      "service": "tiktok",
+      "sentAt": "2026-12-16T00:31:51.771Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7719692818972822804",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 4,
+        "views": 25,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 3.43,
+        "averageTimeWatched": 6.26
+      },
+      "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
+    },
     {
       "pack": "20261211-00-europa-clipper-earth-slingshot",
       "service": "instagram",
       "sentAt": "2026-12-15T17:34:44.075Z",
       "link": "https://www.instagram.com/reel/Dg-kulxSmNG/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.75,
+        "views": 122,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 17.5,
+        "averageTimeWatched": 9.21,
+        "reach": 114
+      },
       "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed \ud83d\ude80 And i"
     },
     {
@@ -15,14 +73,14 @@
       "sentAt": "2026-12-15T17:33:25.328Z",
       "link": "https://tiktok.com/@mr.knowitall_45/video/7719584960268602644",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 2.86,
+        "views": 35,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 2.37,
+        "averageTimeWatched": 3.66
       },
       "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed \ud83d\ude80 And i"
     },
@@ -35,12 +93,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 13,
+        "views": 21,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 1.51,
-        "averageTimeWatched": 6.98,
-        "reach": 13
+        "totalTimeWatched": 2.82,
+        "averageTimeWatched": 8.05,
+        "reach": 21
       },
       "text_start": "On Venus, one day lasts longer than an entire year \ud83e\udd2f And the Sun rises in the we"
     },
@@ -52,12 +110,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 7.69,
-        "views": 13,
+        "engagementRate": 4.55,
+        "views": 22,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 1.45,
-        "averageTimeWatched": 4.36
+        "totalTimeWatched": 2.8,
+        "averageTimeWatched": 4.22
       },
       "text_start": "On Venus, one day lasts longer than an entire year \ud83e\udd2f And the Sun rises in the we"
     },
@@ -83,7 +141,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       },
       "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy \ud83d\ude80 And it might"
     },
@@ -95,13 +153,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.94,
-        "views": 121,
+        "engagementRate": 0.93,
+        "views": 122,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 12.25,
-        "averageTimeWatched": 6.93,
-        "reach": 106
+        "totalTimeWatched": 12.36,
+        "averageTimeWatched": 6.87,
+        "reach": 107
       },
       "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy \ud83d\ude80 And it might"
     },
@@ -111,14 +169,14 @@
       "sentAt": "2026-12-14T17:34:12.157Z",
       "link": "https://tiktok.com/@mr.knowitall_45/video/7719213905314106642",
       "metrics": {
-        "reactions": 1,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 7.14,
-        "views": 14,
+        "engagementRate": 2.33,
+        "views": 86,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.88,
-        "averageTimeWatched": 3.57
+        "totalTimeWatched": 13,
+        "averageTimeWatched": 6.97
       },
       "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy \ud83d\ude80 And it might"
     },
@@ -179,7 +237,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       },
       "text_start": "Sharks were swimming in the ocean before the first tree ever grew \ud83e\udd88 That's not a"
     },
@@ -192,11 +250,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 550,
+        "views": 551,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 56.26,
-        "averageTimeWatched": 6.52,
+        "totalTimeWatched": 56.29,
+        "averageTimeWatched": 6.51,
         "reach": 509
       },
       "text_start": "Sharks were swimming in the ocean before the first tree ever grew \ud83e\udd88 That's not a"
@@ -212,9 +270,9 @@
         "engagementRate": 0,
         "views": 85,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 7.3,
-        "averageTimeWatched": 4.87
+        "reach": 11,
+        "totalTimeWatched": 7.37,
+        "averageTimeWatched": 4.86
       },
       "text_start": "Sharks were swimming in the ocean before the first tree ever grew \ud83e\udd88 That's not a"
     },
@@ -487,8 +545,8 @@
         "views": 35,
         "shares": 0,
         "reach": 35,
-        "totalTimeWatched": 4.93,
-        "averageTimeWatched": 6.05
+        "totalTimeWatched": 3.23,
+        "averageTimeWatched": 3.96
       },
       "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma"
     },
@@ -504,8 +562,8 @@
         "views": 70,
         "shares": 0,
         "reach": 70,
-        "totalTimeWatched": 7.7,
-        "averageTimeWatched": 4.32
+        "totalTimeWatched": 5.07,
+        "averageTimeWatched": 2.81
       },
       "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u"
     },
@@ -536,7 +594,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 3
+        "views": 4
       },
       "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe"
     },

@@ -161,7 +161,8 @@
         "tiktok": "6b1e8332bee0e9daaed882cb",
         "youtube": "6b1e83335764005428739d9f",
         "instagram": "6b1e833374fb1334094b063b"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-14T17:30:00.000Z",
@@ -228,6 +229,27 @@
         "youtube": "6b1e997474fb133409532baa",
         "instagram": "6b1e9975bee0e9daaee1198f"
       }
+    },
+    {
+      "slot": "2026-12-19T17:30:00.000Z",
+      "pack": "20261216-00-mammoths-and-pyramids",
+      "repo_path": "v/20261216-00-mammoths-and-pyramids.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-00-mammoths-and-pyramids.mp4",
+      "post_ids": {
+        "tiktok": "6b22a241c27ef10def9058f0",
+        "instagram": "6b22a24366e21c629ae9ae15"
+      }
+    },
+    {
+      "slot": "2026-12-20T00:30:00.000Z",
+      "pack": "20261216-01-nintendo-older-than-ford",
+      "repo_path": "v/20261216-01-nintendo-older-than-ford.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-01-nintendo-older-than-ford.mp4",
+      "post_ids": {
+        "tiktok": "6b22a45c35f6c95246e6b604",
+        "youtube": "6b22a45c35f6c95246e6b605",
+        "instagram": "6b22a45dfa20e540a03734b9"
+      }
     }
   ],
   "tries": {
@@ -235,5 +257,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-15T23:16:04.983840+00:00"
+  "last_sync": "2026-12-16T14:29:47.781652+00:00"
 }
