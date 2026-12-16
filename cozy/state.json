@@ -1,10 +1,30 @@
 {
-  "probe": {
-    "at": "2026-12-15T09:41:29.396124-06:00",
-    "pixabay": "https://pixabay.com/videos/id-31344/",
-    "title": "Christmas Fireplace Ambience \u2728 Soft Christmas Songs to Relax",
-    "url": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-probe/cozy-probe-20261215.mp4"
+  "slots": {
+    "2026-12-16": {
+      "pixabay": "https://pixabay.com/videos/id-3565/",
+      "post_id": "6b22ede5c1701d6494a2ff2f",
+      "release": "cozy-20261216",
+      "theme": "christmas-study",
+      "title": "Cozy Christmas Study Ambience \ud83d\udcda Fireplace with Christmas Music"
+    },
+    "2026-12-17": {
+      "pixabay": "https://pixabay.com/videos/id-31344/",
+      "post_id": "6b22ee1a3cd13139e9cb27b2",
+      "release": "cozy-20261217",
+      "theme": "christmas-sleep",
+      "title": "Cozy Christmas Night Ambience \ud83c\udf19 Fireplace & Soft Christmas Music"
+    },
+    "2026-12-18": {
+      "pixabay": "https://pixabay.com/videos/id-183485/",
+      "post_id": "6b22ee4773b7df8d0897553d",
+      "release": "cozy-20261218",
+      "theme": "christmas",
+      "title": "Cozy Christmas Tree Ambience \ud83c\udf84 Relaxing Christmas Music"
+    }
   },
-  "slots": {},
-  "used": {}
+  "used": {
+    "183485": "2026-12-18",
+    "31344": "2026-12-17",
+    "3565": "2026-12-16"
+  }
 }
