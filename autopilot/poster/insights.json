@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-16T14:29:47.780601+00:00",
+  "updated": "2026-12-16T22:40:08.318453+00:00",
   "posts": [
+    {
+      "pack": "20261213-00-ursid-meteor-shower",
+      "service": "instagram",
+      "sentAt": "2026-12-16T17:35:45.964Z",
+      "link": "https://www.instagram.com/reel/DhBJjcWu_Nk/",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 2.7,
+        "views": 116,
+        "shares": 1,
+        "saves": 1,
+        "totalTimeWatched": 9.17,
+        "averageTimeWatched": 4.91,
+        "reach": 111
+      },
+      "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
+    },
+    {
+      "pack": "20261213-00-ursid-meteor-shower",
+      "service": "tiktok",
+      "sentAt": "2026-12-16T17:34:09.893Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7719956217115757832",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
+    },
     {
       "pack": "20261211-01-neutron-star-sugar-cube",
       "service": "instagram",
@@ -9,13 +44,13 @@
       "metrics": {
         "reactions": 4,
         "comments": 0,
-        "engagementRate": 1.83,
-        "views": 241,
+        "engagementRate": 1.61,
+        "views": 271,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 34.37,
-        "averageTimeWatched": 9.41,
-        "reach": 219
+        "totalTimeWatched": 37.81,
+        "averageTimeWatched": 9.11,
+        "reach": 249
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
     },
