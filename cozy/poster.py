@@ -1,4 +1,4 @@
-"""Cozy Corners Ambience daily YouTube poster.
+"""Ember and Snowfall (formerly Cozy Corners Ambience) daily YouTube poster.
 
 Each run fills the next DAYS_AHEAD days with one landscape ambience video a day:
   1. pick a theme for the day (Christmas / Christmas study / Christmas sleep in season, study / sleep / winter after)
@@ -363,7 +363,7 @@ def describe(theme, hit, scene, tracklist, credits):
     th = THEMES[theme]
     parts = [th["intro"].format(scene=scene, scene_l=scene.lower()),
              "🎶 Tracklist (tap a time to jump to that song)\n" + "\n".join(tracklist),
-             "🔔 Subscribe to Cozy Corners Ambience for a new cozy scene every day.",
+             "🔔 Subscribe to Ember and Snowfall for a new cozy scene every day.",
              "Credits\nVideo: " + ", ".join(dict.fromkeys(h.get("user", "Pixabay") for h in
                                                     (hit if isinstance(hit, list) else [hit]))) + " on Pixabay" +
              "\nMusic: YouTube Audio Library" + ("".join("\n" + c for c in credits)),
@@ -398,7 +398,7 @@ class Releases:
     def publish(self, tag, path, title):
         self.delete(tag)
         r = requests.post(f"{self.api}/releases", headers=self.h, timeout=60, json={
-            "tag_name": tag, "name": f"Cozy Corners: {title}", "prerelease": True,
+            "tag_name": tag, "name": f"Ember and Snowfall: {title}", "prerelease": True,
             "body": "Hosted video for the Cozy Corners Ambience YouTube schedule. Deleted after it is posted."})
         r.raise_for_status()
         rel = r.json()
@@ -434,10 +434,11 @@ def cozy_channel(key):
         for c in gql(key, "query { channels(input: {organizationId: %s}) { id name displayName service } }"
                      % json.dumps(o["id"]))["channels"]:
             seen.append(f"{c['service']}:{c.get('displayName') or c['name']}")
-            if c["service"] == "youtube" and "cozy" in f"{c['name']} {c.get('displayName')}".lower():
+            names = f"{c['name']} {c.get('displayName')}".lower()
+            if c["service"] == "youtube" and ("ember" in names or "cozy" in names):
                 return c
     # Never post anywhere else (e.g. the KnowItAll channel) by mistake.
-    raise SystemExit("No YouTube channel with 'Cozy' in its name in this Buffer account. Channels found: "
+    raise SystemExit("No YouTube channel named Ember and Snowfall (or Cozy Corners) in this Buffer account. Channels found: "
                      + (", ".join(seen) or "none"))
 
 
