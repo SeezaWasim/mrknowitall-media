@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-17T09:57:34.032940+00:00",
+  "updated": "2026-12-17T19:47:19.533714+00:00",
   "posts": [
+    {
+      "pack": "?",
+      "service": "instagram",
+      "sentAt": "2026-12-17T17:36:03.589Z",
+      "link": "https://www.instagram.com/reel/DhDudYLz07H/",
+      "metrics": {},
+      "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
+    },
+    {
+      "pack": "?",
+      "service": "tiktok",
+      "sentAt": "2026-12-17T17:33:43.546Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7720327271730466054",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
+    },
     {
       "pack": "20261213-01-cleopatra-moon-landing",
       "service": "instagram",
       "sentAt": "2026-12-17T00:32:22.510Z",
       "link": "https://www.instagram.com/reel/DhB5bMYBpci/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.75,
+        "views": 150,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 19.09,
+        "averageTimeWatched": 8.55,
+        "reach": 133
+      },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
     },
     {
@@ -47,13 +82,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 2.7,
-        "views": 116,
+        "engagementRate": 2.65,
+        "views": 118,
         "shares": 1,
         "saves": 1,
-        "totalTimeWatched": 9.17,
-        "averageTimeWatched": 4.91,
-        "reach": 111
+        "totalTimeWatched": 9.28,
+        "averageTimeWatched": 4.89,
+        "reach": 113
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
     },
@@ -82,13 +117,13 @@
       "metrics": {
         "reactions": 4,
         "comments": 0,
-        "engagementRate": 1.61,
-        "views": 271,
+        "engagementRate": 1.56,
+        "views": 279,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 37.81,
-        "averageTimeWatched": 9.11,
-        "reach": 249
+        "totalTimeWatched": 38.22,
+        "averageTimeWatched": 8.92,
+        "reach": 257
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
     },
@@ -323,12 +358,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 551,
+        "views": 552,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 56.29,
-        "averageTimeWatched": 6.51,
-        "reach": 509
+        "totalTimeWatched": 56.48,
+        "averageTimeWatched": 6.5,
+        "reach": 511
       },
       "text_start": "Sharks were swimming in the ocean before the first tree ever grew \ud83e\udd88 That's not a"
     },
@@ -361,8 +396,8 @@
         "views": 121,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 8.71,
-        "averageTimeWatched": 4.93,
+        "totalTimeWatched": 8.73,
+        "averageTimeWatched": 4.89,
         "reach": 106
       },
       "text_start": "Winter begins on December 21st, but Earth is almost as close to the Sun as it ev"
@@ -376,7 +411,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 4
+        "views": 5
       },
       "text_start": "Winter begins on December 21st, but Earth is almost as close to the Sun as it ev"
     },
