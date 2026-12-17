@@ -51,7 +51,7 @@ BANNED_WORDS = {"woman", "man", "girl", "boy", "people", "person", "child", "chi
                 "santa", "santa claus", "reindeer", "beard", "costume", "elf", "cat", "dog", "pet", "animal", "cartoon",
                 "greeting", "merry christmas", "happy new year", "greeting card", "typography", "lettering",
                 "isolated", "black background", "black-background", "overlay", "motion-graphic", "motion graphics",
-                "typing", "computer", "keyboard", "reading", "newspaper", "hand", "hands", "match", "matchstick"}
+                "typing", "computer", "keyboard", "skater", "skating", "ice-skating", "crowd", "tourist", "shopping", "reading", "newspaper", "hand", "hands", "match", "matchstick"}
 
 THEMES = {
     "christmas": {
