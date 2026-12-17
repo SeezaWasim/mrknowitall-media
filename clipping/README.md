@@ -15,6 +15,9 @@ State (streams already clipped, queue, scheduled posts) lives in `state.json`.
 ## Adding or pausing a campaign
 Edit `campaigns.json`: add sources, the brief, caption template and the Buffer channel names, and set `enabled`. Only add channels you're allowed to clip.
 
+## Lauren Hamden campaign
+Clips go to Instagram (the only platform that counts for payouts) and also to the TikTok account, to grow it. Captions carry #LaurenHamden and @LaurenHamden; no logos, watermarks or end cards.
+
 ## Still manual
 - Submit each live link in Content Rewards (most campaigns want it within 30 minutes of posting).
 - Add Instagram's Paid partnership label in the Instagram app after each reel goes live.
