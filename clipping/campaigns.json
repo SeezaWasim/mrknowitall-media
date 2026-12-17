@@ -17,10 +17,10 @@
       "hook_style": "short, all caps, 3 to 6 words",
       "end_card": null,
       "watermark": null,
-      "buffer_channels": {"instagram": "laurden.gta.clips"},
+      "buffer_channels": {"instagram": "6b12def38541f09ecb44c501"},
       "instagram_mode": "automatic",
-      "post_times_utc": ["13:00", "17:00", "21:00", "01:00"],
-      "lookahead_hours": 48,
+      "post_times_utc": ["13:00", "15:00", "17:00"],
+      "lookahead_hours": 72,
       "notes": "Rules (reachclipping.com/Sisters): Instagram Reels only, dedicated Lauren Hamden account with https://lozzahamden.click/ in the bio, #LaurenHamden and tag @LaurenHamden, no logos, no AI-generated video, submit each link in Content Rewards within 30 minutes of posting, pays from 10K views."
     },
     {
