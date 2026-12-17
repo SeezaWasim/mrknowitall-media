@@ -1,4 +1,10 @@
 {
+  "probe": {
+    "at": "2026-12-17T12:59:53.829625-06:00",
+    "pixabay": "https://pixabay.com/videos/id-830/",
+    "title": "Cozy Christmas Night Ambience \ud83c\udf19 Christmas Tree & Soft Christmas Music",
+    "url": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-probe/cozy-probe-20261217.mp4"
+  },
   "slots": {
     "2026-12-16": {
       "pixabay": "https://pixabay.com/videos/id-3565/",
