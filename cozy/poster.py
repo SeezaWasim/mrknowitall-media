@@ -47,7 +47,11 @@ COZY_WORDS = {"cozy", "cosy", "fireplace", "fire", "rain", "rainy", "snow", "sno
 BANNED_WORDS = {"woman", "man", "girl", "boy", "people", "person", "child", "children", "kid", "kids", "baby",
                 "couple", "family", "dance", "dancing", "party", "face", "portrait", "model", "fashion", "sexy",
                 "halloween", "horror", "skull", "zombie", "war", "fight", "explosion", "logo", "text", "intro",
-                "countdown", "green screen", "chroma", "abstract", "particles", "background loop"}
+                "countdown", "green screen", "chroma", "abstract", "particles", "background loop",
+                "santa", "santa claus", "reindeer", "beard", "costume", "elf", "cat", "dog", "pet", "animal", "cartoon",
+                "greeting", "merry christmas", "happy new year", "greeting card", "typography", "lettering",
+                "isolated", "black background", "black-background", "overlay", "motion-graphic", "motion graphics",
+                "typing", "computer", "keyboard", "reading", "newspaper", "hand", "hands", "match", "matchstick"}
 
 THEMES = {
     "christmas": {
