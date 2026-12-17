@@ -4,7 +4,8 @@
     "leave-it-in-prayer-dusty-rose-printed-cover-journal": "2026-12-19",
     "steadfast-rope-cross-christian-crewneck-sweatshirt": "2026-12-17",
     "the-greatest-gift-bethlehem-star-christmas-ornament": "2026-12-16",
-    "weekend-mode-sleeping-cat-pullover-hoodie": "2026-12-15"
+    "weekend-mode-sleeping-cat-pullover-hoodie": "2026-12-15",
+    "winter-mittens-and-poinsettia-christmas-sweatshirt": "2026-12-20"
   },
   "slots": {
     "2026-12-15": {
@@ -46,6 +47,14 @@
         "tiktok": "6b22e9075ee1b74468d41fa4"
       },
       "product": "leave-it-in-prayer-dusty-rose-printed-cover-journal"
+    },
+    "2026-12-20": {
+      "post_ids": {
+        "facebook": "6b2407b74185d867b42d5287",
+        "instagram": "6b2407b93cc45767922e4332",
+        "tiktok": "6b2407b943faec031b7c4974"
+      },
+      "product": "winter-mittens-and-poinsettia-christmas-sweatshirt"
     }
   }
 }
