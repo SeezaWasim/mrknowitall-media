@@ -11,6 +11,10 @@ on:
         description: "Only this campaign id (blank = all enabled)"
         type: string
         default: ""
+      copy_to:
+        description: "Copy already-booked clips to these platforms (e.g. tiktok,youtube); blank = skip"
+        type: string
+        default: ""
       dry_run:
         description: "Make clips but don't schedule anything"
         type: boolean
@@ -60,6 +64,7 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.CLIPPING_BUFFER_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          if [ -n "${{ inputs.copy_to }}" ]; then python clipping/clipper.py copy --to "${{ inputs.copy_to }}" ${{ inputs.campaign && format('--campaign {0}', inputs.campaign) || '' }} ${{ inputs.dry_run && '--dry-run' || '' }}; fi
           python clipping/clipper.py post ${{ inputs.campaign && format('--campaign {0}', inputs.campaign) || '' }} ${{ inputs.dry_run && '--dry-run' || '' }}
           python clipping/clipper.py clean
 
