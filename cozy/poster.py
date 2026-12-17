@@ -217,8 +217,9 @@ def build_music(mood, seed, out):
     sh("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-t", LENGTH,
        "-af", f"afade=t=in:d=2,afade=t=out:st={LENGTH - 4}:d=4", "-c:a", "aac", "-b:a", "192k", out)
     # Tracklist with timestamps (YouTube turns it into chapters).
-    lines = [f"{int(t['start']) // 60:02d}:{int(t['start']) % 60:02d} {t['title']}" for t in order
-             if t["start"] < LENGTH - 30]
+    # YouTube chapters: first line 0:00, at least 3 lines, each at least 10 s long, in order.
+    lines = [f"{int(t['start']) // 60}:{int(t['start']) % 60:02d} {t['title']}"
+             + (f" – {t['artist']}" if t["artist"] else "") for t in order if t["start"] < LENGTH - 30]
     credits = sorted({t["credit"] for t in order if t["credit"]})
     return lines, credits
 
@@ -317,7 +318,7 @@ def render(clip_url, music_mood, seed, out):
 def describe(theme, hit, scene, tracklist, credits):
     th = THEMES[theme]
     parts = [th["intro"].format(scene=scene, scene_l=scene.lower()),
-             "🎶 Tracklist\n" + "\n".join(tracklist),
+             "🎶 Tracklist (tap a time to jump to that song)\n" + "\n".join(tracklist),
              "🔔 Subscribe to Cozy Corners Ambience for a new cozy scene every day.",
              "Credits\nVideo: " + f"{hit.get('user', 'Pixabay')} on Pixabay" +
              "\nMusic: YouTube Audio Library" + ("".join("\n" + c for c in credits)),
