@@ -1,0 +1,78 @@
+name: Clipping autopilot
+
+# Finds new streams for each enabled campaign in clipping/campaigns.json, cuts the best moments
+# into vertical clips, and schedules them in Buffer. Runs every 3 hours, so it never depends on the Mac.
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      campaign:
+        description: "Only this campaign id (blank = all enabled)"
+        type: string
+        default: ""
+      dry_run:
+        description: "Make clips but don't schedule anything"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clipping
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: clipping/requirements.txt
+
+      - run: pip install -q -U -r clipping/requirements.txt
+
+      - name: Whisper model cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-base-en
+
+      - name: Make clips
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          [ -n "$GEMINI_API_KEY" ] || { echo "::error::Add the GEMINI_API_KEY secret (Settings > Secrets and variables > Actions)"; exit 1; }
+          python clipping/clipper.py make ${{ inputs.campaign && format('--campaign {0}', inputs.campaign) || '' }}
+
+      - name: Schedule clips in Buffer
+        if: always()
+        env:
+          BUFFER_API_KEY: ${{ secrets.CLIPPING_BUFFER_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python clipping/clipper.py post ${{ inputs.campaign && format('--campaign {0}', inputs.campaign) || '' }} ${{ inputs.dry_run && '--dry-run' || '' }}
+          python clipping/clipper.py clean
+
+      - name: Save queue and state
+        if: always()
+        run: |
+          git config user.name "Clipping autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A clipping/state.json clipping/queue
+          git diff --cached --quiet && exit 0
+          git commit -q -m "clipping: update queue and state"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
