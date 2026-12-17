@@ -20,10 +20,18 @@
       "release": "cozy-20261218",
       "theme": "christmas",
       "title": "Cozy Christmas Tree Ambience \ud83c\udf84 Relaxing Christmas Music"
+    },
+    "2026-12-19": {
+      "pixabay": "https://pixabay.com/videos/id-191358/",
+      "post_id": "6b241118fc674e16fb8bdbc3",
+      "release": "cozy-20261219",
+      "theme": "christmas-study",
+      "title": "Study With Me at Christmas \ud83c\udf84 Cozy Christmas Tree Ambience"
     }
   },
   "used": {
     "183485": "2026-12-18",
+    "191358": "2026-12-19",
     "31344": "2026-12-17",
     "3565": "2026-12-16"
   }
