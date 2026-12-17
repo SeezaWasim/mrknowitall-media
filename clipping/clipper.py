@@ -548,6 +548,76 @@ def post(args):
             save_state(state)
 
 
+GET_POST = """query($input: PostInput!) { post(input: $input) { id text dueAt status channelService
+  assets { source type ... on VideoAsset { video { title } } } } }"""
+
+
+def copy(args):
+    """Copy clips already booked on one platform to other platforms (--to tiktok,youtube).
+    TikTok copies go out at the same time as the original; YouTube copies are spread one per day
+    (Buffer allows one YouTube post a day) at the campaign's last post time."""
+    state = load_state()
+    if not os.environ.get("BUFFER_API_KEY"):
+        log("BUFFER_API_KEY is not set: nothing copied")
+        return
+    want = [x.strip() for x in (args.to or "").split(",") if x.strip()]
+    chans = buffer_channels()
+    for c in campaigns(args.campaign):
+        targets = {}
+        for svc in want:
+            names = c.get("copy_channels", {}).get(svc) or c["buffer_channels"].get(svc)
+            names = [n.lower() for n in ([names] if isinstance(names, str) else (names or []))]
+            ch = next((x for x in chans if x["service"] == svc and (not names or x["name"].lower() in names or x["id"].lower() in names)), None)
+            if ch:
+                targets[svc] = ch
+            else:
+                log(f"[{c['id']}] no {svc} channel to copy to")
+        log(f"[{c['id']}] copying to: {', '.join(s + ':' + ch['name'] for s, ch in targets.items()) or 'nothing'}")
+        yt_time = c["post_times_utc"][-1]
+        yt_taken = {p.get("copies", {}).get("youtube") for p in state["posted"]}
+        for p in sorted([p for p in state["posted"] if p["campaign"] == c["id"]], key=lambda p: p["dueAt"]):
+            due = dt.datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00"))
+            if due < now() + dt.timedelta(minutes=20):
+                continue
+            src_svc, src_id = next(((k, v) for k, v in p["posts"].items() if not str(v).startswith("error")), (None, None))
+            if not src_id:
+                continue
+            orig = gql(GET_POST, {"input": {"id": src_id}})["post"]
+            video = next((a["source"] for a in orig["assets"] if a.get("type", "").lower() == "video"), None)
+            if not video:
+                log(f"   {p['name']}: original {src_svc} post has no video, skipping")
+                continue
+            for svc, ch in targets.items():
+                if svc in p["posts"]:
+                    continue
+                when = due
+                if svc == "youtube":
+                    day = due.date()
+                    h, mi = map(int, yt_time.split(":"))
+                    while iso(dt.datetime.combine(day, dt.time(h, mi), UTC)) in yt_taken:
+                        day += dt.timedelta(days=1)
+                    when = dt.datetime.combine(day, dt.time(h, mi), UTC)
+                    yt_taken.add(iso(when))
+                inp = {"channelId": ch["id"], "text": orig["text"][:2200], "schedulingType": "automatic",
+                       "mode": "customScheduled", "dueAt": iso(when), "assets": [{"video": {"url": video}}]}
+                if svc == "youtube":
+                    inp["metadata"] = {"youtube": {"title": p["title"][:100], "categoryId": "20", "privacy": "public",
+                                                   "madeForKids": False, "notifySubscribers": True, "type": "short"}}
+                if args.dry_run:
+                    log(f"   would copy {p['name']} -> {svc} at {iso(when)} ({video[:80]})")
+                    continue
+                try:
+                    res = gql(CREATE, {"input": inp})["createPost"]
+                    pid = res.get("post", {}).get("id") or f"error: {res.get('message')}"
+                except Exception as e:
+                    pid = f"error: {e}"
+                log(f"   {p['name']} -> {svc} {ch['name']} at {iso(when)}: {pid}")
+                if not str(pid).startswith("error"):
+                    p["posts"][svc] = pid
+                    p.setdefault("copies", {})[svc] = iso(when)
+                save_state(state)
+
+
 def clean(args):
     state = load_state()
     gone = [p for p in state["posted"] if p.get("hosted") and dt.datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")) < now() - dt.timedelta(hours=24)]
@@ -563,15 +633,16 @@ def clean(args):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["make", "post", "clean"])
+    ap.add_argument("cmd", choices=["make", "post", "clean", "copy"])
     ap.add_argument("--campaign", help="only this campaign id (also runs it when disabled)")
     ap.add_argument("--max-vods", type=int, default=2, help="streams to clip per campaign per run")
     ap.add_argument("--max-queue", type=int, default=16, help="skip new streams while this many clips wait")
     ap.add_argument("--review-dir", help="also copy finished clips here")
     ap.add_argument("--keep-work", action="store_true")
+    ap.add_argument("--to", help="copy: platforms to copy booked clips to, e.g. tiktok,youtube")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
-    {"make": make, "post": post, "clean": clean}[a.cmd](a)
+    {"make": make, "post": post, "clean": clean, "copy": copy}[a.cmd](a)
 
 
 if __name__ == "__main__":
