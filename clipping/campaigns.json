@@ -1,0 +1,49 @@
+{
+  "_help": "One entry per clipping campaign. The cloud clipper checks each enabled campaign's sources for new streams, cuts the best moments into vertical clips, and posts them through Buffer to the channels listed in buffer_channels. Set enabled to false to pause a campaign. Only add sources you are allowed to clip (an active campaign or written permission).",
+  "campaigns": [
+    {
+      "id": "lauren-hamden",
+      "name": "Lauren Hamden GTA 6 (Reach, $1.50/1K, Instagram only)",
+      "enabled": true,
+      "sources": [
+        {"type": "twitch", "channel": "laurenhamdenn", "title_must_match": "(?i)gta|grand theft|vi\\b|6"}
+      ],
+      "max_vod_age_days": 60,
+      "what_to_look_for": "Funny moments, memorable quotes and big reactions from Lauren Hamden's GTA 6 playthrough. Never anything that shows Lauren in a negative light.",
+      "clip_seconds": [20, 45],
+      "clips_per_stream": 8,
+      "min_score": 6,
+      "caption_template": "{hook_line} {question} #LaurenHamden @LaurenHamden #gta6 #gtavi #gaming #ad",
+      "hook_style": "short, all caps, 3 to 6 words",
+      "end_card": null,
+      "watermark": null,
+      "buffer_channels": {"instagram": "CHANGE_ME_lauren_instagram_channel_name"},
+      "instagram_mode": "automatic",
+      "post_times_utc": ["13:00", "17:00", "21:00", "01:00"],
+      "lookahead_hours": 48,
+      "notes": "Rules (reachclipping.com/Sisters): Instagram Reels only, dedicated Lauren Hamden account with https://lozzahamden.click/ in the bio, #LaurenHamden and tag @LaurenHamden, no logos, no AI-generated video, submit each link in Content Rewards within 30 minutes of posting, pays from 10K views."
+    },
+    {
+      "id": "autofeed-speed",
+      "name": "AutoFeed (IShowSpeed GTA 6)",
+      "enabled": false,
+      "sources": [
+        {"type": "youtube", "channel_id": "UCWsDFcIhY2DBi3GB5uykGXA", "title_must_match": "(?i)gta"}
+      ],
+      "max_vod_age_days": 21,
+      "what_to_look_for": "IShowSpeed raging, getting roasted by chat, police / most-wanted chaos, Speed vs ___ fights, quotable lines.",
+      "clip_seconds": [20, 40],
+      "clips_per_stream": 10,
+      "min_score": 6,
+      "caption_template": "{hook_line} {question} | Auto-post clips like this with autofeed.ai #ad #ishowspeed #gta6 #gtavi",
+      "hook_style": "short, all caps, 3 to 6 words, one CAPS payoff word",
+      "end_card": "AutoFeed assets/autofeed_promo_end.mp4",
+      "watermark": "AutoFeed assets/autofeed_watermark.png",
+      "buffer_channels": {"instagram": "luxdrop.gta.clips", "tiktok": "gta6clips.autofeed"},
+      "instagram_mode": "automatic",
+      "post_times_utc": ["13:00", "16:00", "19:00", "22:00"],
+      "lookahead_hours": 48,
+      "notes": "Paused 2026-12-17: AutoFeed no longer shows under Your Campaigns in Content Rewards, and its 19 submissions are still pending with $0 paid."
+    }
+  ]
+}
