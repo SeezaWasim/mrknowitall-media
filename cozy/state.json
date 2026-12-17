@@ -14,31 +14,94 @@
       "title": "Cozy Christmas Study Ambience \ud83d\udcda Fireplace with Christmas Music"
     },
     "2026-12-17": {
-      "pixabay": "https://pixabay.com/videos/id-31344/",
+      "clips": [
+        "https://pixabay.com/videos/id-98977/",
+        "https://pixabay.com/videos/id-99438/",
+        "https://pixabay.com/videos/id-58522/",
+        "https://pixabay.com/videos/id-56504/",
+        "https://pixabay.com/videos/id-830/",
+        "https://pixabay.com/videos/id-93089/",
+        "https://pixabay.com/videos/id-140476/",
+        "https://pixabay.com/videos/id-11798/",
+        "https://pixabay.com/videos/id-141512/",
+        "https://pixabay.com/videos/id-93090/"
+      ],
       "post_id": "6b22ee1a3cd13139e9cb27b2",
-      "release": "cozy-20261217",
+      "release": "cozy-20261217-s",
       "theme": "christmas-sleep",
-      "title": "Cozy Christmas Night Ambience \ud83c\udf19 Fireplace & Soft Christmas Music"
+      "title": "Cozy Christmas Night Ambience \ud83c\udf19 Snowy Window & Soft Christmas Music"
     },
     "2026-12-18": {
-      "pixabay": "https://pixabay.com/videos/id-183485/",
+      "clips": [
+        "https://pixabay.com/videos/id-183520/",
+        "https://pixabay.com/videos/id-100317/",
+        "https://pixabay.com/videos/id-143419/",
+        "https://pixabay.com/videos/id-93455/",
+        "https://pixabay.com/videos/id-141825/",
+        "https://pixabay.com/videos/id-142554/",
+        "https://pixabay.com/videos/id-29314/",
+        "https://pixabay.com/videos/id-238833/",
+        "https://pixabay.com/videos/id-74718/",
+        "https://pixabay.com/videos/id-57916/"
+      ],
       "post_id": "6b22ee4773b7df8d0897553d",
-      "release": "cozy-20261218",
+      "release": "cozy-20261218-s",
       "theme": "christmas",
-      "title": "Cozy Christmas Tree Ambience \ud83c\udf84 Relaxing Christmas Music"
+      "title": "Christmas Fireplace Ambience \u2728 Soft Christmas Songs to Relax"
     },
     "2026-12-19": {
-      "pixabay": "https://pixabay.com/videos/id-191358/",
+      "clips": [
+        "https://pixabay.com/videos/id-246688/",
+        "https://pixabay.com/videos/id-94851/",
+        "https://pixabay.com/videos/id-187728/",
+        "https://pixabay.com/videos/id-98981/",
+        "https://pixabay.com/videos/id-137614/",
+        "https://pixabay.com/videos/id-93835/",
+        "https://pixabay.com/videos/id-12938/",
+        "https://pixabay.com/videos/id-19940/",
+        "https://pixabay.com/videos/id-191724/",
+        "https://pixabay.com/videos/id-6310/"
+      ],
       "post_id": "6b241118fc674e16fb8bdbc3",
-      "release": "cozy-20261219",
+      "release": "cozy-20261219-s",
       "theme": "christmas-study",
-      "title": "Study With Me at Christmas \ud83c\udf84 Cozy Christmas Tree Ambience"
+      "title": "Cozy Christmas Study Ambience \ud83d\udcda Christmas Tree with Christmas Music"
     }
   },
   "used": {
+    "100317": "2026-12-18",
+    "11798": "2026-12-17",
+    "12938": "2026-12-19",
+    "137614": "2026-12-19",
+    "140476": "2026-12-17",
+    "141512": "2026-12-17",
+    "141825": "2026-12-18",
+    "142554": "2026-12-18",
+    "143419": "2026-12-18",
     "183485": "2026-12-18",
+    "183520": "2026-12-18",
+    "187728": "2026-12-19",
     "191358": "2026-12-19",
+    "191724": "2026-12-19",
+    "19940": "2026-12-19",
+    "238833": "2026-12-18",
+    "246688": "2026-12-19",
+    "29314": "2026-12-18",
     "31344": "2026-12-17",
-    "3565": "2026-12-16"
+    "3565": "2026-12-16",
+    "56504": "2026-12-17",
+    "57916": "2026-12-18",
+    "58522": "2026-12-17",
+    "6310": "2026-12-19",
+    "74718": "2026-12-18",
+    "830": "2026-12-17",
+    "93089": "2026-12-17",
+    "93090": "2026-12-17",
+    "93455": "2026-12-18",
+    "93835": "2026-12-19",
+    "94851": "2026-12-19",
+    "98977": "2026-12-17",
+    "98981": "2026-12-19",
+    "99438": "2026-12-17"
   }
 }
