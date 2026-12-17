@@ -1,8 +1,53 @@
 [
-  {"file": "o-come-all-ye-faithful.m4a", "title": "O Come All Ye Faithful", "artist": "Jingle Punks"},
-  {"file": "we-wish-you-a-merry-christmas.m4a", "title": "We Wish You a Merry Christmas", "artist": "Jingle Punks"},
-  {"file": "jingle-bells.m4a", "title": "Jingle Bells", "artist": "Kevin MacLeod",
-   "credit": "\"Jingle Bells\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)"},
-  {"file": "o-christmas-tree.m4a", "title": "O Christmas Tree", "artist": "Christmas Hits Collective"},
-  {"file": "deck-the-halls.m4a", "title": "Deck the Halls", "artist": "Jingle Punks"}
+ {
+  "file": "o-come-all-ye-faithful.m4a",
+  "title": "O Come All Ye Faithful",
+  "artist": "Jingle Punks"
+ },
+ {
+  "file": "we-wish-you-a-merry-christmas.m4a",
+  "title": "We Wish You a Merry Christmas",
+  "artist": "Jingle Punks"
+ },
+ {
+  "file": "jingle-bells.m4a",
+  "title": "Jingle Bells",
+  "artist": "Kevin MacLeod",
+  "credit": "\"Jingle Bells\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)"
+ },
+ {
+  "file": "o-christmas-tree.m4a",
+  "title": "O Christmas Tree",
+  "artist": "Christmas Hits Collective"
+ },
+ {
+  "file": "deck-the-halls.m4a",
+  "title": "Deck the Halls",
+  "artist": "Jingle Punks"
+ },
+ {
+  "file": "carol-of-the-bells.m4a",
+  "title": "Carol Of The Bells",
+  "artist": "Blue Deer Studio"
+ },
+ {
+  "file": "winter-smile.m4a",
+  "title": "Winter Smile",
+  "artist": "Blue Deer Studio"
+ },
+ {
+  "file": "es-ist-ein-ros-entsprungen.m4a",
+  "title": "Es ist ein Ros' entsprungen",
+  "artist": "The Westerlies"
+ },
+ {
+  "file": "o-little-town-of-bethlehem.m4a",
+  "title": "O Little Town of Bethlehem",
+  "artist": "The Westerlies"
+ },
+ {
+  "file": "still-still-still.m4a",
+  "title": "Still, Still, Still",
+  "artist": "The Westerlies"
+ }
 ]
