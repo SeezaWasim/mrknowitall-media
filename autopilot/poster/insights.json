@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-16T22:40:08.318453+00:00",
+  "updated": "2026-12-17T09:57:34.032940+00:00",
   "posts": [
+    {
+      "pack": "20261213-01-cleopatra-moon-landing",
+      "service": "instagram",
+      "sentAt": "2026-12-17T00:32:22.510Z",
+      "link": "https://www.instagram.com/reel/DhB5bMYBpci/",
+      "metrics": {},
+      "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
+    },
+    {
+      "pack": "20261213-01-cleopatra-moon-landing",
+      "service": "youtube",
+      "sentAt": "2026-12-17T00:31:11.698Z",
+      "link": "https://www.youtube.com/shorts/POc3ZjOULNI",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      },
+      "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
+    },
+    {
+      "pack": "20261213-01-cleopatra-moon-landing",
+      "service": "tiktok",
+      "sentAt": "2026-12-17T00:31:55.109Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7720063983004273972",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 13,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 2.28,
+        "averageTimeWatched": 6.55
+      },
+      "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
+    },
     {
       "pack": "20261213-00-ursid-meteor-shower",
       "service": "instagram",
@@ -28,11 +66,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 15,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 1.15,
+        "averageTimeWatched": 2.9
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
     },
@@ -73,14 +111,14 @@
       "sentAt": "2026-12-16T00:31:51.771Z",
       "link": "https://tiktok.com/@mr.knowitall_45/video/7719692818972822804",
       "metrics": {
-        "reactions": 1,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 4,
-        "views": 25,
+        "engagementRate": 2.17,
+        "views": 92,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.43,
-        "averageTimeWatched": 6.26
+        "totalTimeWatched": 12.1,
+        "averageTimeWatched": 5.67
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
     },
@@ -108,14 +146,14 @@
       "sentAt": "2026-12-15T17:33:25.328Z",
       "link": "https://tiktok.com/@mr.knowitall_45/video/7719584960268602644",
       "metrics": {
-        "reactions": 1,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 2.86,
-        "views": 35,
+        "engagementRate": 3.23,
+        "views": 62,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 2.37,
-        "averageTimeWatched": 3.66
+        "totalTimeWatched": 6.18,
+        "averageTimeWatched": 4.31
       },
       "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed \ud83d\ude80 And i"
     },
@@ -209,9 +247,9 @@
         "engagementRate": 2.33,
         "views": 86,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 13,
-        "averageTimeWatched": 6.97
+        "reach": 13,
+        "totalTimeWatched": 13.18,
+        "averageTimeWatched": 6.88
       },
       "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy \ud83d\ude80 And it might"
     },
@@ -257,9 +295,9 @@
         "engagementRate": 3.57,
         "views": 56,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 3.98,
-        "averageTimeWatched": 3.2
+        "reach": 50,
+        "totalTimeWatched": 4.07,
+        "averageTimeWatched": 3.22
       },
       "text_start": "Bananas are officially berries, and strawberries are not \ud83c\udf53 Science just ruined f"
     },
@@ -305,9 +343,9 @@
         "engagementRate": 0,
         "views": 85,
         "shares": 0,
-        "reach": 11,
-        "totalTimeWatched": 7.37,
-        "averageTimeWatched": 4.86
+        "reach": 85,
+        "totalTimeWatched": 7.68,
+        "averageTimeWatched": 4.97
       },
       "text_start": "Sharks were swimming in the ocean before the first tree ever grew \ud83e\udd88 That's not a"
     },
@@ -546,8 +584,8 @@
         "views": 88,
         "shares": 0,
         "reach": 88,
-        "totalTimeWatched": 9.05,
-        "averageTimeWatched": 3.89
+        "totalTimeWatched": 5.52,
+        "averageTimeWatched": 2.35
       },
       "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you"
     },
@@ -563,8 +601,8 @@
         "views": 43,
         "shares": 0,
         "reach": 43,
-        "totalTimeWatched": 3.07,
-        "averageTimeWatched": 3.03
+        "totalTimeWatched": 2.05,
+        "averageTimeWatched": 1.92
       },
       "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe"
     },
