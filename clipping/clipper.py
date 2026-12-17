@@ -87,7 +87,13 @@ def discover(c):
         try:
             if src["type"] == "twitch":
                 url = f"https://www.twitch.tv/{src['channel']}/videos?filter=archives&sort=time"
-                lines = ytdlp("--flat-playlist", "--print", "%(id)s\t%(title)s", url).splitlines()
+                lines = []
+                for attempt in range(3):  # Twitch sometimes answers with an empty list
+                    lines = [ln for ln in ytdlp("--flat-playlist", "--print", "%(id)s\t%(title)s", url).splitlines() if ln.strip()]
+                    if lines:
+                        break
+                    time.sleep(20)
+                log(f"[{c['id']}] {src['channel']}: {len(lines)} past stream(s) listed")
                 for ln in lines[:15]:
                     vid, _, title = ln.partition("\t")
                     vid = vid.lstrip("v")
@@ -494,11 +500,13 @@ def post(args):
     for c in campaigns(args.campaign):
         targets = {}
         for svc, want in c["buffer_channels"].items():
-            ch = next((x for x in chans if x["service"] == svc and want.lower() in (x["name"].lower(), x["id"].lower())), None)
+            wants = [w.lower() for w in ([want] if isinstance(want, str) else want)]  # a name or id, or a list of them
+            ch = next((x for x in chans if x["service"] == svc and (x["name"].lower() in wants or x["id"].lower() in wants)), None)
             if ch:
                 targets[svc] = ch
             else:
-                log(f"[{c['id']}] no {svc} channel named '{want}' in Buffer (have: {', '.join(x['service'] + ':' + x['name'] for x in chans)})")
+                log(f"[{c['id']}] no {svc} channel matching {want} in Buffer (have: {', '.join(x['service'] + ':' + x['name'] + ' (' + x['id'] + ')' for x in chans)})")
+        log(f"[{c['id']}] posting to: {', '.join(svc + ':' + ch['name'] for svc, ch in targets.items()) or 'nothing'}")
         if not targets:
             log(f"[{c['id']}] no Buffer channels found, clips stay queued")
             continue
