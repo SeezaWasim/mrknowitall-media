@@ -241,27 +241,35 @@ def words(tags):
     return tags | {w for t in tags for w in t.split()}
 
 
-def pick_clip(key, theme, state, seed):
+CLIPS_PER_VIDEO = 10
+SEG_MAX = 20.0                # seconds of each clip used in the slideshow
+XF = 1.5                      # crossfade between clips
+
+
+def pick_clips(key, theme, state, seed, n=CLIPS_PER_VIDEO):
+    """About n different unused clips for one video, from all of the theme's searches."""
     th = THEMES[theme]
     rnd = random.Random(seed)
-    queries = th["queries"][:]
-    rnd.shuffle(queries)
-    for q in queries:
-        good = []
+    pool, seen = [], set()
+    for q in th["queries"]:
+        got = 0
         for h in pixabay_hits(key, q):
             w = words(tagset(h))
             v = best_file(h)
-            if (str(h["id"]) in state["used"] or not v or not (8 <= h.get("duration", 0) <= 120)
+            if (h["id"] in seen or str(h["id"]) in state["used"] or not v or not (6 <= h.get("duration", 0) <= 120)
                     or w & BANNED_WORDS or not (w | tagset(h)) & th["need"]):
                 continue
-            good.append((h, v))
-        if good:
-            good.sort(key=lambda x: x[0].get("downloads", 0), reverse=True)
-            h, v = rnd.choice(good[:12])
-            log(f"   Pixabay '{q}': {len(good)} usable, picked {h['id']} ({h.get('tags')}) by {h.get('user')}")
-            return h, v
-        log(f"   Pixabay '{q}': nothing usable")
-    return None, None
+            seen.add(h["id"])
+            pool.append((h, v))
+            got += 1
+        log(f"   Pixabay '{q}': {got} usable")
+    pool.sort(key=lambda x: x[0].get("downloads", 0), reverse=True)
+    top = pool[:max(n * 4, 30)]
+    rnd.shuffle(top)
+    picks = top[:n]
+    for h, _ in picks:
+        log(f"   picked {h['id']} by {h.get('user')}: {h.get('tags')}")
+    return picks
 
 
 def best_file(hit):
@@ -281,25 +289,56 @@ def scene_name(hit):
 
 
 # ---------------------------------------------------------------- video
-def render(clip_url, music_mood, seed, out):
-    WORK.mkdir(parents=True, exist_ok=True)
-    src = WORK / "clip.mp4"
-    with requests.get(clip_url, stream=True, timeout=300) as r:
+def download(url, path):
+    with requests.get(url, stream=True, timeout=300) as r:
         r.raise_for_status()
-        with src.open("wb") as f:
+        with path.open("wb") as f:
             for chunk in r.iter_content(1 << 20):
                 f.write(chunk)
-    L = min(duration(src), 45.0) - 0.2
-    F = round(min(2.0, L / 4), 2)
+
+
+def render_multi(picks, music_mood, seed, out):
+    """Slideshow of the clips with crossfades; the sequence loops seamlessly back to the first clip."""
+    WORK.mkdir(parents=True, exist_ok=True)
+    srcs, lens = [], []
+    for i, (h, v) in enumerate(picks):
+        src = WORK / f"clip{i}.mp4"
+        try:
+            download(v["url"], src)
+            L = min(duration(src), SEG_MAX) - 0.1
+        except Exception as e:
+            log(f"   skipped clip {h['id']}: {e}")
+            continue
+        if L < XF * 3:
+            continue
+        srcs.append(src)
+        lens.append(L)
+    if len(srcs) < 2:
+        raise RuntimeError("Fewer than 2 clips downloaded")
+    norm = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,setsar=1,format=yuv420p"
+    args, parts = [], []
+    for i, (src, L) in enumerate(zip(srcs, lens)):
+        args += ["-i", src]
+        parts.append(f"[{i}:v]trim=0:{L:.2f},setpts=PTS-STARTPTS,{norm}[c{i}]")
+    # Repeat the first clip's opening at the end so the whole sequence loops without a jump.
+    args += ["-i", srcs[0]]
+    parts.append(f"[{len(srcs)}:v]trim=0:{XF + 0.2:.2f},setpts=PTS-STARTPTS,{norm}[c{len(srcs)}]")
+    seq = lens + [XF + 0.2]
+    cur, total = "c0", seq[0]
+    for i in range(1, len(seq)):
+        nxt = f"x{i}"
+        parts.append(f"[{cur}][c{i}]xfade=transition=fade:duration={XF}:offset={total - XF:.2f}[{nxt}]")
+        total = total + seq[i] - XF
+        cur = nxt
+    # Drop the first XF seconds: the sequence then starts and ends on the same frame of clip 1.
+    end = total - 0.2
+    parts.append(f"[{cur}]trim=start={XF}:end={end:.2f},setpts=PTS-STARTPTS,format=yuv420p[v]")
     unit = WORK / "unit.mp4"
-    # Seamless loop: play clip[F..L] and crossfade its last F seconds into clip[0..F], so the unit ends where it began.
-    sh("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-filter_complex",
-       f"[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,setsar=1,format=yuv420p,"
-       f"split[a][b];[a]trim=start={F}:end={L:.2f},setpts=PTS-STARTPTS[x];"
-       f"[b]trim=start=0:end={F},setpts=PTS-STARTPTS[y];"
-       f"[x][y]xfade=transition=fade:duration={F}:offset={L - 2 * F:.2f},format=yuv420p[v]",
-       "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", "4M",
-       "-bufsize", "8M", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-profile:v", "high", unit)
+    sh("ffmpeg", "-y", "-loglevel", "error", *args, "-filter_complex", ";".join(parts), "-map", "[v]", "-an",
+       "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", "4M", "-bufsize", "8M",
+       "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-profile:v", "high", unit, timeout=3000)
+    for src in srcs:
+        src.unlink(missing_ok=True)
     ul = duration(unit)
     reps = int(LENGTH // ul) + 2
     lst = WORK / "unit.txt"
@@ -311,7 +350,8 @@ def render(clip_url, music_mood, seed, out):
     d = duration(out)
     if abs(d - LENGTH) > 3:
         raise RuntimeError(f"Rendered video is {d:.0f}s, expected {LENGTH}s")
-    log(f"   rendered {out.name}: {d / 60:.1f} min, {out.stat().st_size / 1e6:.0f} MB (loop {ul:.1f}s)")
+    log(f"   rendered {out.name}: {d / 60:.1f} min, {out.stat().st_size / 1e6:.0f} MB "
+        f"({len(srcs)} clips, sequence {ul:.0f}s)")
     return tracklist, credits
 
 
@@ -320,7 +360,8 @@ def describe(theme, hit, scene, tracklist, credits):
     parts = [th["intro"].format(scene=scene, scene_l=scene.lower()),
              "🎶 Tracklist (tap a time to jump to that song)\n" + "\n".join(tracklist),
              "🔔 Subscribe to Cozy Corners Ambience for a new cozy scene every day.",
-             "Credits\nVideo: " + f"{hit.get('user', 'Pixabay')} on Pixabay" +
+             "Credits\nVideo: " + ", ".join(dict.fromkeys(h.get("user", "Pixabay") for h in
+                                                    (hit if isinstance(hit, list) else [hit]))) + " on Pixabay" +
              "\nMusic: YouTube Audio Library" + ("".join("\n" + c for c in credits)),
              th["tags"]]
     return "\n\n".join(parts)[:4900]
@@ -413,18 +454,64 @@ def schedule(key, ch, title, text, url, when):
     return res["post"]["id"]
 
 
+EDIT = """mutation($input: EditPostInput!) { editPost(input: $input) { __typename
+  ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"""
+
+
+def youtube_md(title):
+    return {"youtube": {"title": title, "type": "regularVideo", "categoryId": "10", "privacy": "public",
+                        "madeForKids": False, "notifySubscribers": True, "embeddable": True, "license": "youtube"}}
+
+
+def replace_post(key, ch, pid, title, text, url, when):
+    """Swap the video, title and description of a queued post; if editing is refused, re-create it."""
+    try:
+        res = gql(key, EDIT, {"input": {"id": pid, "text": text, "metadata": youtube_md(title),
+                                        "assets": [{"video": {"url": url, "metadata": {"title": title}}}]}})["editPost"]
+        if res["__typename"] == "PostActionSuccess":
+            return pid
+        log(f"   edit refused ({res.get('message')}), re-creating the post")
+    except Exception as e:
+        log(f"   edit failed ({e}), re-creating the post")
+    new = schedule(key, ch, title, text, url, when)
+    for q in ('mutation { deletePost(input: {id: %s}) { __typename } }',
+              'mutation { deletePost(id: %s) { __typename } }'):
+        try:
+            gql(key, q % json.dumps(pid))
+            break
+        except Exception as e:
+            err = e
+    else:
+        log(f"   could not delete old post {pid}: {err} - delete it in Buffer")
+    return new
+
+
 # ---------------------------------------------------------------- main
 def make_one(pix_key, state, day):
     theme = theme_for(day)
-    seed = f"{day.isoformat()}-{theme}"
+    seed = f"{day.isoformat()}-{theme}-multi"
     log(f"{day}: theme {theme}")
-    hit, vfile = pick_clip(pix_key, theme, state, seed)
-    if not hit:
-        raise RuntimeError(f"No unused Pixabay clip found for {theme}")
-    scene = scene_name(hit)
+    picks = pick_clips(pix_key, theme, state, seed)
+    if len(picks) < 3:
+        raise RuntimeError(f"Only {len(picks)} unused Pixabay clips found for {theme}")
+    hits = [h for h, _ in picks]
+    scenes = [scene_name(h) for h in hits]
+    scene = max(set(scenes), key=lambda s: (s != "Corner", scenes.count(s)))
     title = make_title(theme, scene, seed)
     log(f"   title: {title}")
-    return theme, seed, hit, vfile, scene, title
+    return theme, seed, picks, scene, title
+
+
+def produce(pix_key, state, day, tag):
+    theme, seed, picks, scene, title = make_one(pix_key, state, day)
+    out = WORK / f"{tag}.mp4"
+    tracklist, credits = render_multi(picks, THEMES[theme]["music"], seed, out)
+    url = Releases().publish(tag, out, title)
+    out.unlink(missing_ok=True)
+    log(f"   hosted at {url}")
+    hits = [h for h, _ in picks]
+    return {"theme": theme, "title": title, "url": url, "hits": hits,
+            "text": describe(theme, hits, scene, tracklist, credits)}
 
 
 def main():
@@ -434,13 +521,10 @@ def main():
 
     if PROBE:
         day = now.date()
-        theme, seed, hit, vfile, scene, title = make_one(pix_key, state, day)
-        out = WORK / f"cozy-probe-{day:%Y%m%d}.mp4"
-        tracklist, credits = render(vfile["url"], THEMES[theme]["music"], seed, out)
-        url = Releases().publish("cozy-probe", out, title)
-        log(f"   PROBE ok: {url}")
-        log("   description preview:\n" + describe(theme, hit, scene, tracklist, credits))
-        state["probe"] = {"url": url, "title": title, "at": now.isoformat(), "pixabay": hit["pageURL"]}
+        v = produce(pix_key, state, day, "cozy-probe")
+        log(f"   PROBE ok: {v['url']}")
+        log("   description preview:\n" + v["text"])
+        state["probe"] = {"url": v["url"], "title": v["title"], "at": now.isoformat()}
         save_state(state)
         return
 
@@ -467,29 +551,32 @@ def main():
     for n in range(DAYS_AHEAD + 1):
         day = (now + dt.timedelta(days=n)).date()
         when = dt.datetime(day.year, day.month, day.day, *POST_TIME, tzinfo=TZ)
-        if when - now < dt.timedelta(hours=2) or day.isoformat() in state["slots"]:
+        slot = state["slots"].get(day.isoformat())
+        if when - now < dt.timedelta(hours=2) or (slot and slot.get("clips")):
             continue
         try:
-            theme, seed, hit, vfile, scene, title = make_one(pix_key, state, day)
             if DRY:
+                make_one(pix_key, state, day)
                 continue
-            out = WORK / f"cozy-{day:%Y%m%d}.mp4"
-            tracklist, credits = render(vfile["url"], THEMES[theme]["music"], seed, out)
-            tag = f"cozy-{day:%Y%m%d}"
-            url = Releases().publish(tag, out, title)
-            log(f"   hosted at {url}")
-            pid = schedule(key, ch, title, describe(theme, hit, scene, tracklist, credits), url, when)
-            log(f"   scheduled for {when:%a %b %d %I:%M %p} CT (Buffer post {pid})")
-            state["used"][str(hit["id"])] = day.isoformat()
-            state["slots"][day.isoformat()] = {"theme": theme, "title": title, "pixabay": hit["pageURL"],
-                                               "release": tag, "post_id": pid}
+            tag = f"cozy-{day:%Y%m%d}-s"
+            v = produce(pix_key, state, day, tag)
+            if slot:   # queued single-clip video: replace it with the slideshow
+                pid = replace_post(key, ch, slot["post_id"], v["title"], v["text"], v["url"], when)
+                log(f"   replaced queued post for {when:%a %b %d %I:%M %p} CT (Buffer post {pid})")
+                if slot.get("release") and slot["release"] != tag:
+                    Releases().delete(slot["release"])
+            else:
+                pid = schedule(key, ch, v["title"], v["text"], v["url"], when)
+                log(f"   scheduled for {when:%a %b %d %I:%M %p} CT (Buffer post {pid})")
+            for h in v["hits"]:
+                state["used"][str(h["id"])] = day.isoformat()
+            state["slots"][day.isoformat()] = {"theme": v["theme"], "title": v["title"], "release": tag,
+                                               "post_id": pid, "clips": [h["pageURL"] for h in v["hits"]]}
             save_state(state)
-            out.unlink(missing_ok=True)
         except Exception as e:
             log(f"   FAILED: {e}")
             if "limit" in str(e).lower():
                 break
-
 
 if __name__ == "__main__":
     try:

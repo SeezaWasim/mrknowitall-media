@@ -29,7 +29,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - name: Install ffmpeg
@@ -43,7 +43,7 @@ jobs:
           COZY_BUFFER_API_KEY: ${{ secrets.COZY_BUFFER_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          MODE: ${{ github.event_name == 'push' && 'probe' || inputs.mode || 'run' }}
+          MODE: ${{ inputs.mode || 'run' }}
         run: |
           case "$MODE" in
             probe) python cozy/poster.py --probe ;;
