@@ -17,7 +17,7 @@
       "hook_style": "short, all caps, 3 to 6 words",
       "end_card": null,
       "watermark": null,
-      "buffer_channels": {"instagram": "CHANGE_ME_lauren_instagram_channel_name"},
+      "buffer_channels": {"instagram": "laurden.gta.clips"},
       "instagram_mode": "automatic",
       "post_times_utc": ["13:00", "17:00", "21:00", "01:00"],
       "lookahead_hours": 48,
