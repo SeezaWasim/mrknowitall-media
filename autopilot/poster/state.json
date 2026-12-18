@@ -209,7 +209,8 @@
         "tiktok": "6b1e94c574fb133409511e78",
         "youtube": "6b1e94c6cc218f1d97a54c71",
         "instagram": "6b1e94c6cc218f1d97a54d4b"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-16T17:30:00.000Z",
@@ -274,6 +275,27 @@
         "youtube": "6b23b5ca85b585f30fe7249f",
         "instagram": "6b23b5cbe686150189d52565"
       }
+    },
+    {
+      "slot": "2026-12-21T17:30:00.000Z",
+      "pack": "20261216-04-babies-have-300-bones",
+      "repo_path": "v/20261216-04-babies-have-300-bones.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-04-babies-have-300-bones.mp4",
+      "post_ids": {
+        "tiktok": "6b25029cca3630c14d742b00",
+        "instagram": "6b25029cd38ef6b5392f64a1"
+      }
+    },
+    {
+      "slot": "2026-12-22T00:30:00.000Z",
+      "pack": "20261216-05-great-pyramid-tallest",
+      "repo_path": "v/20261216-05-great-pyramid-tallest.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-05-great-pyramid-tallest.mp4",
+      "post_ids": {
+        "tiktok": "6b2504bb528dc8e768444d35",
+        "youtube": "6b2504bbca3630c14d752b88",
+        "instagram": "6b2504bc528dc8e768444d37"
+      }
     }
   ],
   "tries": {
@@ -281,5 +303,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-17T19:47:19.534791+00:00"
+  "last_sync": "2026-12-18T09:43:11.342873+00:00"
 }

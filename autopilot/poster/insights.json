@@ -1,28 +1,63 @@
 {
-  "updated": "2026-12-17T19:47:19.533714+00:00",
+  "updated": "2026-12-18T09:43:11.341574+00:00",
   "posts": [
+    {
+      "pack": "?",
+      "service": "instagram",
+      "sentAt": "2026-12-18T00:33:10.635Z",
+      "link": "https://www.instagram.com/reel/DhEeNMCwxRY/",
+      "metrics": {},
+      "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su"
+    },
+    {
+      "pack": "?",
+      "service": "tiktok",
+      "sentAt": "2026-12-18T00:32:43.280Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720435010553040149?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.25,
+        "averageTimeWatched": 2.55
+      },
+      "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su"
+    },
     {
       "pack": "?",
       "service": "instagram",
       "sentAt": "2026-12-17T17:36:03.589Z",
       "link": "https://www.instagram.com/reel/DhDudYLz07H/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.14,
+        "views": 101,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 9.79,
+        "averageTimeWatched": 6.45,
+        "reach": 88
+      },
       "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
     },
     {
       "pack": "?",
       "service": "tiktok",
       "sentAt": "2026-12-17T17:33:43.546Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7720327271730466054",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720327271730466054?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 23,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 3.55,
+        "averageTimeWatched": 6.89
       },
       "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
     },
@@ -34,13 +69,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.75,
-        "views": 150,
+        "engagementRate": 0.72,
+        "views": 154,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 19.09,
-        "averageTimeWatched": 8.55,
-        "reach": 133
+        "totalTimeWatched": 24.34,
+        "averageTimeWatched": 10.43,
+        "reach": 138
       },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
     },
@@ -61,16 +96,16 @@
       "pack": "20261213-01-cleopatra-moon-landing",
       "service": "tiktok",
       "sentAt": "2026-12-17T00:31:55.109Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7720063983004273972",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720063983004273972?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 13,
+        "views": 37,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 2.28,
-        "averageTimeWatched": 6.55
+        "totalTimeWatched": 6.48,
+        "averageTimeWatched": 6.72
       },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
     },
@@ -82,13 +117,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 2.65,
-        "views": 118,
+        "engagementRate": 2.59,
+        "views": 122,
         "shares": 1,
         "saves": 1,
-        "totalTimeWatched": 9.28,
-        "averageTimeWatched": 4.89,
-        "reach": 113
+        "totalTimeWatched": 9.59,
+        "averageTimeWatched": 4.83,
+        "reach": 116
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
     },
@@ -96,16 +131,16 @@
       "pack": "20261213-00-ursid-meteor-shower",
       "service": "tiktok",
       "sentAt": "2026-12-16T17:34:09.893Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7719956217115757832",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719956217115757832?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 15,
+        "engagementRate": 1.47,
+        "views": 68,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 1.15,
-        "averageTimeWatched": 2.9
+        "totalTimeWatched": 4.8,
+        "averageTimeWatched": 2.89
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
     },
@@ -117,13 +152,13 @@
       "metrics": {
         "reactions": 4,
         "comments": 0,
-        "engagementRate": 1.56,
-        "views": 279,
+        "engagementRate": 1.55,
+        "views": 280,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 38.22,
-        "averageTimeWatched": 8.92,
-        "reach": 257
+        "totalTimeWatched": 38.25,
+        "averageTimeWatched": 8.9,
+        "reach": 258
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
     },
@@ -144,16 +179,16 @@
       "pack": "20261211-01-neutron-star-sugar-cube",
       "service": "tiktok",
       "sentAt": "2026-12-16T00:31:51.771Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7719692818972822804",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719692818972822804?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
-        "reactions": 2,
+        "reactions": 9,
         "comments": 0,
-        "engagementRate": 2.17,
-        "views": 92,
+        "engagementRate": 3.46,
+        "views": 260,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 12.1,
-        "averageTimeWatched": 5.67
+        "totalTimeWatched": 43.95,
+        "averageTimeWatched": 6.83
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
     },
@@ -179,14 +214,14 @@
       "pack": "20261211-00-europa-clipper-earth-slingshot",
       "service": "tiktok",
       "sentAt": "2026-12-15T17:33:25.328Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7719584960268602644",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719584960268602644?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 2,
         "comments": 0,
         "engagementRate": 3.23,
         "views": 62,
         "shares": 0,
-        "reach": 0,
+        "reach": 26,
         "totalTimeWatched": 6.18,
         "averageTimeWatched": 4.31
       },
@@ -198,14 +233,14 @@
       "sentAt": "2026-12-15T00:32:19.047Z",
       "link": "https://www.instagram.com/reel/Dg8vxQKiD91/",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
+        "engagementRate": 4.76,
         "views": 21,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 2.82,
-        "averageTimeWatched": 8.05,
+        "totalTimeWatched": 3.71,
+        "averageTimeWatched": 10.13,
         "reach": 21
       },
       "text_start": "On Venus, one day lasts longer than an entire year \ud83e\udd2f And the Sun rises in the we"
@@ -214,16 +249,16 @@
       "pack": "20261209-01-venus-day-longer-than-year",
       "service": "tiktok",
       "sentAt": "2026-12-15T00:32:42.303Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7719321748855852309",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719321748855852309?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 4.55,
-        "views": 22,
+        "engagementRate": 4.35,
+        "views": 23,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 2.8,
-        "averageTimeWatched": 4.22
+        "reach": 22,
+        "totalTimeWatched": 3,
+        "averageTimeWatched": 4.31
       },
       "text_start": "On Venus, one day lasts longer than an entire year \ud83e\udd2f And the Sun rises in the we"
     },
@@ -275,14 +310,14 @@
       "pack": "20261209-00-tianwen2-quasi-moon",
       "service": "tiktok",
       "sentAt": "2026-12-14T17:34:12.157Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7719213905314106642",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719213905314106642?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 2,
         "comments": 0,
         "engagementRate": 2.33,
         "views": 86,
         "shares": 0,
-        "reach": 13,
+        "reach": 86,
         "totalTimeWatched": 13.18,
         "averageTimeWatched": 6.88
       },
@@ -300,8 +335,8 @@
         "views": 164,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 14.73,
-        "averageTimeWatched": 5.78,
+        "totalTimeWatched": 15.01,
+        "averageTimeWatched": 5.85,
         "reach": 154
       },
       "text_start": "Bananas are officially berries, and strawberries are not \ud83c\udf53 Science just ruined f"
@@ -330,9 +365,9 @@
         "engagementRate": 3.57,
         "views": 56,
         "shares": 0,
-        "reach": 50,
-        "totalTimeWatched": 4.07,
-        "averageTimeWatched": 3.22
+        "reach": 56,
+        "totalTimeWatched": 4.1,
+        "averageTimeWatched": 3.2
       },
       "text_start": "Bananas are officially berries, and strawberries are not \ud83c\udf53 Science just ruined f"
     },
@@ -427,8 +462,8 @@
         "views": 60,
         "shares": 0,
         "reach": 60,
-        "totalTimeWatched": 3.7,
-        "averageTimeWatched": 2.62
+        "totalTimeWatched": 3.73,
+        "averageTimeWatched": 2.61
       },
       "text_start": "Winter begins on December 21st, but Earth is almost as close to the Sun as it ev"
     },
@@ -523,8 +558,8 @@
         "views": 36,
         "shares": 0,
         "reach": 36,
-        "totalTimeWatched": 5.13,
-        "averageTimeWatched": 3.9
+        "totalTimeWatched": 2.27,
+        "averageTimeWatched": 1.66
       },
       "text_start": "There's an animal that poops actual cubes, and scientists finally figured out ho"
     },
@@ -571,8 +606,8 @@
         "views": 125,
         "shares": 0,
         "reach": 125,
-        "totalTimeWatched": 22.25,
-        "averageTimeWatched": 7.42
+        "totalTimeWatched": 15.1,
+        "averageTimeWatched": 4.92
       },
       "text_start": "Mercury is the closest planet to the Sun, but one of the hardest places to reach"
     },
