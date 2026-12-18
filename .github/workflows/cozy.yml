@@ -6,17 +6,21 @@ name: Ember and Snowfall (Cozy Corners) daily YouTube video
 on:
   schedule:
     - cron: "23 10 * * *"   # 10:23 UTC = 3:23 PM Pakistan
+    # Shortly after each 6 PM CT post goes out: put its thumbnail on YouTube (fast, no rendering).
+    - cron: "25 0 * * *"
+    - cron: "40 3 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "run = schedule videos, dry_run = only show picks, probe = render one test video, post nothing"
+        description: "run = schedule videos, dry_run = only show picks, probe = render one test video, post nothing, thumbs = only make/set thumbnails"
         type: choice
-        options: [run, dry_run, probe]
+        options: [run, dry_run, probe, thumbs]
         default: run
   push:
     branches: [main]
     paths:
       - cozy/poster.py
+      - cozy/thumbnail.py
       - .github/workflows/cozy.yml
 
 permissions:
@@ -37,17 +41,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -q requests
+      - run: pip install -q requests pillow
       - name: Make and schedule videos
         env:
           COZY_BUFFER_API_KEY: ${{ secrets.COZY_BUFFER_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          MODE: ${{ inputs.mode || 'run' }}
+          COZY_YT_CLIENT_ID: ${{ secrets.COZY_YT_CLIENT_ID }}
+          COZY_YT_CLIENT_SECRET: ${{ secrets.COZY_YT_CLIENT_SECRET }}
+          COZY_YT_REFRESH_TOKEN: ${{ secrets.COZY_YT_REFRESH_TOKEN }}
+          MODE: ${{ inputs.mode || (github.event_name == 'schedule' && github.event.schedule != '23 10 * * *' && 'thumbs') || 'run' }}
         run: |
           case "$MODE" in
             probe) python cozy/poster.py --probe ;;
             dry_run) python cozy/poster.py --dry-run ;;
+            thumbs) python cozy/poster.py --thumbs ;;
             *) python cozy/poster.py ;;
           esac
       - name: Save state
