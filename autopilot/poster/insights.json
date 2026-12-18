@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-18T09:43:11.341574+00:00",
+  "updated": "2026-12-18T19:49:05.947602+00:00",
   "posts": [
+    {
+      "pack": "?",
+      "service": "instagram",
+      "sentAt": "2026-12-18T17:36:36.178Z",
+      "link": "https://www.instagram.com/reel/DhGTWzwvUuh/",
+      "metrics": {},
+      "text_start": "Saturn is so light for its size that it would float in water \ud83e\ude90 You'd just need a"
+    },
+    {
+      "pack": "?",
+      "service": "tiktok",
+      "sentAt": "2026-12-18T17:35:10.267Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7720698435338390804",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "Saturn is so light for its size that it would float in water \ud83e\ude90 You'd just need a"
+    },
     {
       "pack": "?",
       "service": "instagram",
       "sentAt": "2026-12-18T00:33:10.635Z",
       "link": "https://www.instagram.com/reel/DhEeNMCwxRY/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.34,
+        "views": 35,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 4.2,
+        "averageTimeWatched": 7.88,
+        "reach": 149
+      },
       "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su"
     },
     {
@@ -34,13 +69,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.14,
-        "views": 101,
+        "engagementRate": 0.98,
+        "views": 108,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 9.79,
-        "averageTimeWatched": 6.45,
-        "reach": 88
+        "totalTimeWatched": 10.67,
+        "averageTimeWatched": 6.47,
+        "reach": 102
       },
       "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
     },
@@ -121,8 +156,8 @@
         "views": 122,
         "shares": 1,
         "saves": 1,
-        "totalTimeWatched": 9.59,
-        "averageTimeWatched": 4.83,
+        "totalTimeWatched": 9.6,
+        "averageTimeWatched": 4.8,
         "reach": 116
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
@@ -200,13 +235,13 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 1.75,
-        "views": 122,
+        "engagementRate": 1.74,
+        "views": 123,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.5,
-        "averageTimeWatched": 9.21,
-        "reach": 114
+        "totalTimeWatched": 17.59,
+        "averageTimeWatched": 9.18,
+        "reach": 115
       },
       "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed \ud83d\ude80 And i"
     },
