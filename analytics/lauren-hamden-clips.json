@@ -1,0 +1,573 @@
+{
+  "account": "lauren-hamden-clips",
+  "updated": "2026-12-18T14:25:00+00:00",
+  "channels": [
+    {
+      "id": "6b1304598541f09ecb47434e",
+      "name": "LuxDrop GTA Clips",
+      "service": "youtube"
+    },
+    {
+      "id": "6b12e4ff8541f09ecb4537d0",
+      "name": "gta6clips.luxdrop",
+      "service": "tiktok"
+    },
+    {
+      "id": "6b12def38541f09ecb44c501",
+      "name": "luxdrop.gta.clips",
+      "service": "instagram"
+    }
+  ],
+  "scheduled_posts": 22,
+  "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-18T13:04:58.968Z",
+      "link": "https://www.instagram.com/reel/DhF0SgDswWW/",
+      "text_start": "Falling into crocodile infested waters 🐊 What's the scariest animal encounter yo",
+      "metrics": {}
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-18T13:03:41.381Z",
+      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7720628631915056397",
+      "text_start": "Falling into crocodile infested waters 🐊 What's the scariest animal encounter yo",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-11T01:03:44.087Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717845566889282829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "This GTA 6 NPC is hiding her packages from her husband 😭📦 | Auto-post clips like",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 81,
+        "shares": 0,
+        "reach": 71,
+        "totalTimeWatched": 9.17,
+        "averageTimeWatched": 6.55
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-10T22:04:09.799Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717799311802682637?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Jason has ZERO patience with the GTA 6 valet 💀 | Auto-post clips like this with ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 95,
+        "shares": 0,
+        "reach": 87,
+        "totalTimeWatched": 16.62,
+        "averageTimeWatched": 9.59
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-10T22:03:34.990Z",
+      "link": "https://www.youtube.com/shorts/IAkTQiflLL4",
+      "text_start": "Jason has ZERO patience with the GTA 6 valet 💀\n\nAuto-post clips like this with a",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-10T19:08:25.237Z",
+      "link": "https://www.instagram.com/reel/Dgx3a4dB6AB/",
+      "text_start": "Speed after finally beating the hardest GTA 6 mission 😭 \"that mission was DUMB H",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 122,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 13.68,
+        "averageTimeWatched": 7.02,
+        "reach": 113
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-10T19:06:03.129Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717753455070153997?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Speed after finally beating the hardest GTA 6 mission 😭 \"that mission was DUMB H",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 108,
+        "shares": 0,
+        "reach": 87,
+        "totalTimeWatched": 13.42,
+        "averageTimeWatched": 7.33
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-10T15:48:02.414Z",
+      "link": "https://www.youtube.com/shorts/zn3NsWaJye0",
+      "text_start": "Chat will NOT stop calling Speed an L driver 🚗💥\n\nAuto-post clips like this with ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-10T13:03:56.741Z",
+      "link": "https://www.instagram.com/reel/DgxN38ch-Wl/",
+      "text_start": "Speed wants to turn sleep OFF in settings after 30+ hours of GTA 6 😴 | Auto-post",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 126,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 19.98,
+        "averageTimeWatched": 9.99,
+        "reach": 116
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-10T13:03:49.241Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717660140295556365?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Speed wants to turn sleep OFF in settings after 30+ hours of GTA 6 😴 | Auto-post",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 138,
+        "shares": 0,
+        "reach": 132,
+        "totalTimeWatched": 24.18,
+        "averageTimeWatched": 9.68
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-10T10:06:29.005Z",
+      "link": "https://www.instagram.com/reel/Dgw5g69xZpG/",
+      "text_start": "Speed had to sign an autograph for \"Theo Doubles\" in GTA 6 😭✍️ | Auto-post clips",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.72,
+        "views": 123,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 17.33,
+        "averageTimeWatched": 8.81,
+        "reach": 116
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-10T10:04:49.378Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717614013546319117?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Speed had to sign an autograph for \"Theo Doubles\" in GTA 6 😭✍️ | Auto-post clips",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 52,
+        "shares": 0,
+        "reach": 49,
+        "totalTimeWatched": 8.1,
+        "averageTimeWatched": 8.85
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-10T10:04:20.748Z",
+      "link": "https://www.youtube.com/shorts/xfFQkjhdmXM",
+      "text_start": "Speed had to sign an autograph for \"Theo Doubles\" in GTA 6 😭✍️\n\nAuto-post clips ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 2
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-10T01:05:17.678Z",
+      "link": "https://www.instagram.com/reel/Dgv7igZQO8O/",
+      "text_start": "Speed found Sexyy Red in GTA 6 😭💃 | Auto-post clips like this with autofeed.ai #",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 117,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 14.05,
+        "averageTimeWatched": 7.53,
+        "reach": 113
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-10T01:03:41.906Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717474583170927885?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Speed found Sexyy Red in GTA 6 😭💃 | Auto-post clips like this with autofeed.ai #",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.61,
+        "views": 165,
+        "shares": 0,
+        "reach": 130,
+        "totalTimeWatched": 32.83,
+        "averageTimeWatched": 11.59
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-09T22:04:27.375Z",
+      "link": "https://www.instagram.com/reel/Dgvm3pFotGJ/",
+      "text_start": "Speed went from a rat apartment to a 5-star hotel in GTA 6 🏨 | Auto-post clips l",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 138,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 20.74,
+        "averageTimeWatched": 9.08,
+        "reach": 134
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-09T22:02:01.413Z",
+      "link": "https://www.youtube.com/shorts/mxoEP5PUI0A",
+      "text_start": "Speed went from a rat apartment to a 5-star hotel in GTA 6 🏨\n\nAuto-post clips li",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-09T16:05:04.699Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717335762433281294?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Speed really thought he could 1v1 a tiger in GTA 6 🐅 | Auto-post clips like this",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 95,
+        "shares": 0,
+        "reach": 91,
+        "totalTimeWatched": 13.35,
+        "averageTimeWatched": 8.1
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-09T16:04:23.015Z",
+      "link": "https://www.instagram.com/reel/Dgu9sG8vN_6/",
+      "text_start": "Speed really thought he could 1v1 a tiger in GTA 6 🐅 | Auto-post clips like this",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 10,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.33,
+        "averageTimeWatched": 2.45,
+        "reach": 5
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-09T13:02:48.477Z",
+      "link": "https://www.instagram.com/reel/Dguo7HHIsVI/",
+      "text_start": "Chat will NOT stop calling Speed an L driver 🚗💥 | Auto-post clips like this with",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.75,
+        "views": 147,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 30.13,
+        "averageTimeWatched": 13.2,
+        "reach": 134
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-09T13:02:42.591Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717288633522261262?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Chat will NOT stop calling Speed an L driver 🚗💥 | Auto-post clips like this with",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.16,
+        "views": 86,
+        "shares": 0,
+        "reach": 86,
+        "totalTimeWatched": 21.28,
+        "averageTimeWatched": 13.31
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-09T10:03:29.969Z",
+      "link": "https://www.instagram.com/reel/DguUTEYvL2j/",
+      "text_start": "Speed \"accidentally\" became the most wanted man in GTA 6 🚨 | Auto-post clips lik",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.56,
+        "views": 134,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 35.02,
+        "averageTimeWatched": 16.29,
+        "reach": 128
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-09T10:02:08.295Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717242223120665869?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Speed \"accidentally\" became the most wanted man in GTA 6 🚨 | Auto-post clips lik",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 102,
+        "shares": 0,
+        "reach": 99,
+        "totalTimeWatched": 36.13,
+        "averageTimeWatched": 19.36
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-09T10:01:36.146Z",
+      "link": "https://www.youtube.com/shorts/4oulmvTK0X8",
+      "text_start": "Speed \"accidentally\" became the most wanted man in GTA 6 🚨\n\nAuto-post clips like",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-09T08:54:29.307Z",
+      "link": "https://www.instagram.com/reel/DguMYSJOs0N/",
+      "text_start": "Speed shot him in the foot... and he DIED 😭 | Auto-post clips like this with aut",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.75,
+        "views": 122,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 13.3,
+        "averageTimeWatched": 6.71,
+        "reach": 114
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-09T08:52:00.144Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717224154482707726?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Speed shot him in the foot... and he DIED 😭 | Auto-post clips like this with aut",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 96,
+        "shares": 0,
+        "reach": 82,
+        "totalTimeWatched": 11.45,
+        "averageTimeWatched": 6.74
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-09T08:51:31.164Z",
+      "link": "https://www.youtube.com/shorts/AhHwbAVdq40",
+      "text_start": "Speed shot him in the foot... and he DIED 😭\n\nAuto-post clips like this with auto",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-08T21:01:47.447Z",
+      "link": "https://www.instagram.com/reel/Dgs66exBo_C/",
+      "text_start": "Speed finally got revenge on the kid who booted him offline when he was 13 💀 | A",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.88,
+        "views": 123,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 15.24,
+        "averageTimeWatched": 7.75,
+        "reach": 113
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-08T21:00:49.487Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7717040822004321550?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Speed finally got revenge on the kid who booted him offline when he was 13 💀 | A",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 99,
+        "shares": 0,
+        "reach": 89,
+        "totalTimeWatched": 24.6,
+        "averageTimeWatched": 14.19
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-08T21:00:13.688Z",
+      "link": "https://www.youtube.com/shorts/j1yugtABwuk",
+      "text_start": "Speed finally got revenge on the kid who booted him offline when he was 13 💀\n\nAu",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-08T06:32:42.201Z",
+      "link": "https://www.instagram.com/reel/DgrXdc1hX_x/",
+      "text_start": "IShowSpeed after 24 hours of GTA 6 with no sleep 😵 | Auto-post clips like this w",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.88,
+        "views": 129,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 19.72,
+        "averageTimeWatched": 9.78,
+        "reach": 114
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-08T06:31:41.770Z",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7716816471082552590?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "IShowSpeed after 24 hours of GTA 6 with no sleep 😵 | Auto-post clips like this w",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 98,
+        "shares": 0,
+        "reach": 85,
+        "totalTimeWatched": 15.72,
+        "averageTimeWatched": 8.73
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-08T06:31:12.882Z",
+      "link": "https://www.youtube.com/shorts/PiGRKkcDWnM",
+      "text_start": "IShowSpeed after 24 hours of GTA 6 with no sleep 😵\n\nAuto-post clips like this wi",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 2
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-11-23T15:40:22.000Z",
+      "link": "https://www.instagram.com/reel/DgFuBZDCq0T/",
+      "text_start": "Speed really thought he could 1v1 a tiger in GTA 6 🐅💀 IShowSpeed GTA 6 stream ha",
+      "metrics": {
+        "reactions": 12,
+        "comments": 0,
+        "engagementRate": 6.49,
+        "views": 225,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 36.41,
+        "averageTimeWatched": 11.09,
+        "reach": 185
+      }
+    }
+  ]
+}

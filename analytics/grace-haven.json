@@ -1,0 +1,880 @@
+{
+  "account": "grace-haven",
+  "updated": "2026-12-18T14:25:02+00:00",
+  "channels": [
+    {
+      "id": "6b15ac655ead0a865d366275",
+      "name": "The Grace Haven Gifts",
+      "service": "facebook"
+    },
+    {
+      "id": "6b15abf45ead0a865d36571d",
+      "name": "the.grace.haven.gi",
+      "service": "tiktok"
+    },
+    {
+      "id": "6b15ab905ead0a865d364d32",
+      "name": "thegracehavengifts",
+      "service": "instagram"
+    }
+  ],
+  "scheduled_posts": 15,
+  "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-18T01:07:13.120Z",
+      "link": "https://www.instagram.com/p/DhEiNrKiRrV/",
+      "text_start": "Steadfast ✨\nRope Cross Christian Crewneck Sweatshirt\n\nMade to order, from $34.99",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-18T01:04:56.233Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7720443300578217229?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Steadfast ✨ Rope Cross Christian Crewneck Sweatshirt Made to order, from $34.99.",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-18T01:03:12.593Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122120483577543429",
+      "text_start": "Steadfast ✨\nRope Cross Christian Crewneck Sweatshirt\n\nMade to order, from $34.99",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-17T01:07:28.204Z",
+      "link": "https://www.instagram.com/p/DhB9SAlESXu/",
+      "text_start": "The Greatest Gift ✨\nBethlehem Star Christmas Ornament\n\nMade to order, from $12.9",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 8,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 4
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-17T01:04:28.981Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7720072053331627278?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "The Greatest Gift ✨ Bethlehem Star Christmas Ornament Made to order, from $12.99",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 2,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.02,
+        "averageTimeWatched": 0.9
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-17T01:02:56.770Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122120195403543429",
+      "text_start": "The Greatest Gift ✨\nBethlehem Star Christmas Ornament\n\nMade to order, from $12.9",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-16T01:06:21.722Z",
+      "link": "https://www.instagram.com/p/Dg_YQiiji8l/",
+      "text_start": "Weekend Mode ✨\nSleeping Cat Pullover Hoodie\n\nMade to order, from $39.99. A thoug",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 12,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 6
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-16T01:02:56.381Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7719700601117871373?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Weekend Mode ✨ Sleeping Cat Pullover Hoodie Made to order, from $39.99. A though",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 20,
+        "shares": 0,
+        "reach": 19,
+        "totalTimeWatched": 0.32,
+        "averageTimeWatched": 0.99
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-16T01:01:30.886Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122119909083543429",
+      "text_start": "Weekend Mode ✨\nSleeping Cat Pullover Hoodie\n\nMade to order, from $39.99. A thoug",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-10T01:21:44.089Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7717478926477446413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "the story behind this christmas design ⭐ a resting lamb, a shepherd's crook, oli",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 23,
+        "shares": 0,
+        "reach": 23,
+        "totalTimeWatched": 50.17,
+        "averageTimeWatched": 130.9
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-10T01:20:29.787Z",
+      "link": "https://www.instagram.com/p/Dgv9aTxiSnO/",
+      "text_start": "The story behind the rope cross ⛰️\n\nWhy a rope and a carabiner? Because anyone w",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 21,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 7
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-10T01:20:12.221Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122118159819543429",
+      "text_start": "Fill this tote for a new mom 💛\n\nVisiting someone with a brand-new baby this Chri",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 1,
+        "reach": 1,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-09T18:36:48.126Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7717374583065677069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "christian gift ideas that aren't cheesy ✝️ for the friend whose faith is real bu",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 36,
+        "shares": 0,
+        "reach": 35,
+        "totalTimeWatched": 1.08,
+        "averageTimeWatched": 1.6
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-09T18:35:48.790Z",
+      "link": "https://www.instagram.com/p/DgvPGY8ibtG/",
+      "text_start": "Gifts for the book lover who already owns too many books 📚\n\n(Is that even possib",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 33.33,
+        "views": 23,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 6
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-09T18:35:17.672Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122118093303543429",
+      "text_start": "Teacher gifts that aren't another candle 🍎\n\n(No offense to candles. Teachers jus",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 2,
+        "reach": 2,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-09T14:10:41.880Z",
+      "link": "https://www.instagram.com/p/DguwwtKFq1O/",
+      "text_start": "When someone asks how you're doing and you're running on prayer and coffee ☕\n\nHo",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 16.67,
+        "views": 19,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 6
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-09T14:09:41.192Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7717305731938094350?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "POV: it's only Wednesday but your brain already switched to weekend mode 🐈 this ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 18,
+        "shares": 0,
+        "reach": 13,
+        "totalTimeWatched": 0.38,
+        "averageTimeWatched": 1.25
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-09T14:08:07.732Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122118034017543429",
+      "text_start": "December can get loud. Here's your reminder to breathe. 🌿\n\n\"He maketh me to lie ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 1,
+        "reach": 1,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-09T01:39:46.952Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7717107826107337997?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "the little story behind this cross design 🌿 we wanted a cross that felt gentle, ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 13,
+        "shares": 0,
+        "reach": 11,
+        "totalTimeWatched": 0.35,
+        "averageTimeWatched": 1.75
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-09T01:20:31.275Z",
+      "link": "https://www.instagram.com/p/DgtYn3tINTA/",
+      "text_start": "The story behind a sleepy little cat 🐈\n\nWhy a ginger cat curled up inside a slip",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 16.67,
+        "views": 21,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 6
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-09T01:20:14.596Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122117883009543429",
+      "text_start": "A simple Advent tradition you can still start this week ✨\n\nPick a few ornaments ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-08T18:36:45.032Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7717003385106369822?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "stocking stuffers under $20 that don't feel like an afterthought 🎄 1. fireside s",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 72,
+        "shares": 0,
+        "reach": 68,
+        "totalTimeWatched": 2.15,
+        "averageTimeWatched": 1.77
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-08T18:35:45.932Z",
+      "link": "https://www.instagram.com/p/DgsqTHIIOcl/",
+      "text_start": "Gifts for the friend who prays for you 🙏\n\nYou know the one. She checks in, remem",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 57.14,
+        "views": 35,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 7
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-08T18:35:14.395Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122117814933543429",
+      "text_start": "Gift ideas for the person who is ALWAYS cold 🧣\n\nYou know exactly who we mean. St",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-08T14:10:06.301Z",
+      "link": "https://www.instagram.com/p/DgsL5hSm_BS/",
+      "text_start": "Me at 6am pretending I'm a morning person ☕\n\nNobody talk to me until the mug is ",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 16.67,
+        "views": 15,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 6
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-08T14:08:59.922Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7716934322481138975?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "POV: you just clocked out and you are officially off duty 🐶 no emails, no \"quick",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 46,
+        "shares": 0,
+        "reach": 43,
+        "totalTimeWatched": 1,
+        "averageTimeWatched": 1.28
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-08T14:07:06.969Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122117752569543429",
+      "text_start": "Waiting on something this Advent? 🕯️\n\n\"The LORD is good unto them that wait for ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 1,
+        "reach": 1,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-05T16:54:42.000Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7715864342813609247?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "“A little winter illustration Mittens and poinsettias bring the winter mood to a",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 15,
+        "shares": 0,
+        "reach": 14,
+        "totalTimeWatched": 0.18,
+        "averageTimeWatched": 0.65
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-03T15:45:20.000Z",
+      "link": "https://www.facebook.com/reel/1062108490252476/",
+      "text_start": "“A little winter illustration\n\nMittens and poinsettias bring the winter mood to ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 11,
+        "reach": 11,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-03T15:45:08.000Z",
+      "link": "https://www.instagram.com/reel/Dgfe5-cBWul/",
+      "text_start": "“A little winter illustration\n\nMittens and poinsettias bring the winter mood to ",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 16.67,
+        "views": 12,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.4,
+        "averageTimeWatched": 3,
+        "reach": 6
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-02T19:40:09.000Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7714793689981144351?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "\"For the science teacher Two illustrated flasks, a green printed wrap and a litt",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 2.33,
+        "views": 43,
+        "shares": 0,
+        "reach": 43,
+        "totalTimeWatched": 1.35,
+        "averageTimeWatched": 0.95
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-02T18:33:44.000Z",
+      "link": "https://www.facebook.com/reel/1703338301173039/",
+      "text_start": "“For the science teacher\n\nTwo illustrated flasks, a green printed wrap and a lit",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 20,
+        "reach": 20,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-02T18:33:32.000Z",
+      "link": "https://www.instagram.com/reel/DgdNOU5qcmq/",
+      "text_start": "“For the science teacher\n\nTwo illustrated flasks, a green printed wrap and a lit",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 8.33,
+        "views": 12,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.49,
+        "averageTimeWatched": 2.11,
+        "reach": 12
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-02T14:22:42.000Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7714711871743364382?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "\"Your evening plans, as a hoodie. Weekend Mode cat hoodie. Explore the listed co",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 19,
+        "shares": 0,
+        "reach": 19,
+        "totalTimeWatched": 1.13,
+        "averageTimeWatched": 2.83
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-02T14:02:25.000Z",
+      "link": "https://www.facebook.com/reel/1200105892466129/",
+      "text_start": "“Plans: weekend mode\n\nA ginger cat curled inside a slipper feels like a good sum",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 1,
+        "reach": 1,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-02T14:02:12.000Z",
+      "link": "https://www.instagram.com/reel/DgcuOaRh8PU/",
+      "text_start": "“Plans: weekend mode\n\nA ginger cat curled inside a slipper feels like a good sum",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 30,
+        "views": 28,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 1.96,
+        "averageTimeWatched": 7.84,
+        "reach": 10
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-01T18:51:58.000Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7714410269866216735?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "For the friend who takes their coffee break seriously. Slow Mornings accent mug.",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 61,
+        "shares": 0,
+        "reach": 59,
+        "totalTimeWatched": 8.48,
+        "averageTimeWatched": 7.6
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-01T16:38:35.000Z",
+      "link": "https://www.facebook.com/reel/3003224313372850/",
+      "text_start": "Slow Mornings, Strong Coffee | Accent Coffee Mug\n\nYou know the person who would ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 2,
+        "reach": 1,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-01T16:38:25.000Z",
+      "link": "https://www.instagram.com/reel/DgabTEAuwqL/",
+      "text_start": "Slow Mornings, Strong Coffee | Accent Coffee Mug\n\nYou know the person who would ",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 25,
+        "views": 6,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 6.73,
+        "averageTimeWatched": 40.35,
+        "reach": 4
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-01T15:19:03.000Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7714355392586829086?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "\"A Christmas gift idea with a little more meaning. The Greatest Gift ornament. S",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 46,
+        "shares": 0,
+        "reach": 46,
+        "totalTimeWatched": 1.7,
+        "averageTimeWatched": 1.92
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-01T15:14:53.000Z",
+      "link": "https://www.facebook.com/reel/1934459080873747/",
+      "text_start": "“Small gift. Meaningful story.\n\nA Christmas ornament can carry a message you wan",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-01T15:14:38.000Z",
+      "link": "https://www.instagram.com/reel/DgaRdR8O2iF/",
+      "text_start": "“Small gift. Meaningful story.\n\nA Christmas ornament can carry a message you wan",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 28.57,
+        "views": 14,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.88,
+        "averageTimeWatched": 5.28,
+        "reach": 7
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-11-09T00:28:58.000Z",
+      "link": "https://www.facebook.com/reel/1651368846542131/",
+      "text_start": "Welcome to The Grace Haven Gifts 🌿\nThoughtful gifts, cozy clothing and meaningfu",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 176,
+        "reach": 161,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-11-09T00:00:59.000Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122099693943543429?substory_index=1639815164549133",
+      "text_start": "",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 9,
+        "reach": 2,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-11-08T19:53:04.000Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7705891022731054366?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "For the friend who makes everyday feel worth celebrating 🍓 Our A Little Toast to",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 136,
+        "shares": 0,
+        "reach": 128,
+        "totalTimeWatched": 4.92,
+        "averageTimeWatched": 1.99
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-11-08T07:26:00.000Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7705698462800661791?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Candle or journal—which is your quiet-moment pick? 🤍 Meet our Abide in Me candle",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 167,
+        "shares": 0,
+        "reach": 161,
+        "totalTimeWatched": 3.77,
+        "averageTimeWatched": 1.26
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-11-08T07:11:33.000Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7705694749662907678?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Graphic tees with a little personality 🤍 Meet our Notice More camera tee in peac",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 142,
+        "shares": 0,
+        "reach": 138,
+        "totalTimeWatched": 3.32,
+        "averageTimeWatched": 1.23
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-11-02T06:16:26.000Z",
+      "link": "https://www.instagram.com/p/DfOpFlVjG8i/",
+      "text_start": "Gifts with a little more meaning.\n\nWelcome to The Grace Haven Gifts—a place for ",
+      "metrics": {
+        "reactions": 14,
+        "comments": 0,
+        "engagementRate": 190.91,
+        "views": 22,
+        "shares": 1,
+        "saves": 0,
+        "follows": 0,
+        "reach": 11
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-11-02T06:15:10.000Z",
+      "link": "https://www.instagram.com/p/DfOo8IWglBT/",
+      "text_start": "We're open—find a gift that feels like them. 🤍\n\nExplore graphic T-shirts, candle",
+      "metrics": {
+        "reactions": 14,
+        "comments": 0,
+        "engagementRate": 142.86,
+        "views": 24,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 14
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-11-02T06:14:11.000Z",
+      "link": "https://www.instagram.com/p/DfOo0XoCJWe/",
+      "text_start": "Your next thoughtful gift starts here. ✨\n\nWe're making our Instagram debut with ",
+      "metrics": {
+        "reactions": 14,
+        "comments": 0,
+        "engagementRate": 117.65,
+        "views": 26,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 17
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-11-02T05:43:17.000Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7703445508374744350?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Coming Soon",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 191,
+        "shares": 0,
+        "reach": 182,
+        "totalTimeWatched": 3.73,
+        "averageTimeWatched": 1
+      }
+    }
+  ]
+}

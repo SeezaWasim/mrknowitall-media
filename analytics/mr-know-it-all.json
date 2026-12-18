@@ -1,0 +1,960 @@
+{
+  "account": "mr-know-it-all",
+  "updated": "2026-12-18T14:25:01+00:00",
+  "channels": [
+    {
+      "id": "6b157dda5ead0a865d338808",
+      "name": "mr.knowitall_45",
+      "service": "tiktok"
+    },
+    {
+      "id": "6b101bce8541f09ecb1c6993",
+      "name": "KnowItAll",
+      "service": "youtube"
+    },
+    {
+      "id": "6b101aa88541f09ecb1c5bb5",
+      "name": "mr.knowitall.j2x",
+      "service": "instagram"
+    }
+  ],
+  "scheduled_posts": 20,
+  "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-18T00:33:10.635Z",
+      "link": "https://www.instagram.com/reel/DhEeNMCwxRY/",
+      "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.34,
+        "views": 35,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 4.2,
+        "averageTimeWatched": 7.88,
+        "reach": 149
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-18T00:32:43.280Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720435010553040149?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.25,
+        "averageTimeWatched": 2.55
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-17T17:36:03.589Z",
+      "link": "https://www.instagram.com/reel/DhDudYLz07H/",
+      "text_start": "The Eiffel Tower gets taller every summer ☀️ Up to 15 cm, and then it shrinks ba",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.98,
+        "views": 108,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 10.67,
+        "averageTimeWatched": 6.47,
+        "reach": 102
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-17T17:33:43.546Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720327271730466054?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "The Eiffel Tower gets taller every summer ☀️ Up to 15 cm, and then it shrinks ba",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 23,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 3.55,
+        "averageTimeWatched": 6.89
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-17T00:32:22.510Z",
+      "link": "https://www.instagram.com/reel/DhB5bMYBpci/",
+      "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.72,
+        "views": 154,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 24.34,
+        "averageTimeWatched": 10.43,
+        "reach": 138
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-17T00:31:55.109Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720063983004273972?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 37,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 6.48,
+        "averageTimeWatched": 6.72
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-17T00:31:11.698Z",
+      "link": "https://www.youtube.com/shorts/POc3ZjOULNI",
+      "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-16T17:35:45.964Z",
+      "link": "https://www.instagram.com/reel/DhBJjcWu_Nk/",
+      "text_start": "The year's final meteor shower peaks on the longest night of the year 🌠 Here's h",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 2.59,
+        "views": 122,
+        "shares": 1,
+        "saves": 1,
+        "totalTimeWatched": 9.6,
+        "averageTimeWatched": 4.8,
+        "reach": 116
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-16T17:34:09.893Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719956217115757832?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "The year's final meteor shower peaks on the longest night of the year 🌠 Here's h",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.47,
+        "views": 68,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 4.8,
+        "averageTimeWatched": 2.89
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-16T00:32:56.099Z",
+      "link": "https://www.instagram.com/reel/Dg_UpzgJHR3/",
+      "text_start": "One sugar cube of this star would weigh about a billion tons ⭐ And the whole sta",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 1.55,
+        "views": 280,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 38.25,
+        "averageTimeWatched": 8.9,
+        "reach": 258
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-16T00:31:51.771Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719692818972822804?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "One sugar cube of this star would weigh about a billion tons ⭐ And the whole sta",
+      "metrics": {
+        "reactions": 9,
+        "comments": 0,
+        "engagementRate": 3.46,
+        "views": 260,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 43.95,
+        "averageTimeWatched": 6.83
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-16T00:31:08.954Z",
+      "link": "https://www.youtube.com/shorts/EHERHS36hpQ",
+      "text_start": "One sugar cube of this star would weigh about a billion tons ⭐ And the whole sta",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-15T17:34:44.075Z",
+      "link": "https://www.instagram.com/reel/Dg-kulxSmNG/",
+      "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed 🚀 And i",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.74,
+        "views": 123,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 17.59,
+        "averageTimeWatched": 9.18,
+        "reach": 115
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-15T17:33:25.328Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719584960268602644?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed 🚀 And i",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 3.23,
+        "views": 62,
+        "shares": 0,
+        "reach": 26,
+        "totalTimeWatched": 6.18,
+        "averageTimeWatched": 4.31
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-15T00:32:42.303Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719321748855852309?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "On Venus, one day lasts longer than an entire year 🤯 And the Sun rises in the we",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 4.35,
+        "views": 23,
+        "shares": 0,
+        "reach": 22,
+        "totalTimeWatched": 3,
+        "averageTimeWatched": 4.31
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-15T00:32:19.047Z",
+      "link": "https://www.instagram.com/reel/Dg8vxQKiD91/",
+      "text_start": "On Venus, one day lasts longer than an entire year 🤯 And the Sun rises in the we",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 4.76,
+        "views": 21,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 3.71,
+        "averageTimeWatched": 10.13,
+        "reach": 21
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-15T00:30:52.502Z",
+      "link": "https://www.youtube.com/shorts/vhGu7wq-Dr0",
+      "text_start": "On Venus, one day lasts longer than an entire year 🤯 And the Sun rises in the we",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-14T17:34:12.157Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7719213905314106642?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy 🚀 And it might",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 2.33,
+        "views": 86,
+        "shares": 0,
+        "reach": 86,
+        "totalTimeWatched": 13.18,
+        "averageTimeWatched": 6.88
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-14T17:33:57.332Z",
+      "link": "https://www.instagram.com/reel/Dg7_51kBjTB/",
+      "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy 🚀 And it might",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.93,
+        "views": 122,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 12.36,
+        "averageTimeWatched": 6.87,
+        "reach": 107
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-14T17:32:19.632Z",
+      "link": "https://www.youtube.com/shorts/5pTmhekjbo4",
+      "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy 🚀 And it might",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-14T00:32:22.649Z",
+      "link": "https://www.instagram.com/reel/Dg6LAsmhojq/",
+      "text_start": "Bananas are officially berries, and strawberries are not 🍓 Science just ruined f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 164,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 15.01,
+        "averageTimeWatched": 5.85,
+        "reach": 154
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-14T00:31:33.821Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7718950650406587666?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Bananas are officially berries, and strawberries are not 🍓 Science just ruined f",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 3.57,
+        "views": 56,
+        "shares": 0,
+        "reach": 56,
+        "totalTimeWatched": 4.1,
+        "averageTimeWatched": 3.2
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-14T00:30:48.698Z",
+      "link": "https://www.youtube.com/shorts/fhNiRPoaNBM",
+      "text_start": "Bananas are officially berries, and strawberries are not 🍓 Science just ruined f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-13T17:31:45.616Z",
+      "link": "https://www.instagram.com/reel/Dg5a4P2p30W/",
+      "text_start": "Sharks were swimming in the ocean before the first tree ever grew 🦈 That's not a",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 552,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 56.48,
+        "averageTimeWatched": 6.5,
+        "reach": 511
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-13T17:31:25.017Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7718842363887553812?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Sharks were swimming in the ocean before the first tree ever grew 🦈 That's not a",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 85,
+        "shares": 0,
+        "reach": 85,
+        "totalTimeWatched": 7.68,
+        "averageTimeWatched": 4.97
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-13T17:30:29.152Z",
+      "link": "https://www.youtube.com/shorts/Om73qnX0AdQ",
+      "text_start": "Sharks were swimming in the ocean before the first tree ever grew 🦈 That's not a",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-10T17:32:00.949Z",
+      "link": "https://www.instagram.com/reel/DgxsjIAh3mW/",
+      "text_start": "Winter begins on December 21st, but Earth is almost as close to the Sun as it ev",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 121,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 8.73,
+        "averageTimeWatched": 4.89,
+        "reach": 106
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-10T17:31:29.519Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7717729105550052609?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Winter begins on December 21st, but Earth is almost as close to the Sun as it ev",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 3.33,
+        "views": 60,
+        "shares": 0,
+        "reach": 60,
+        "totalTimeWatched": 3.73,
+        "averageTimeWatched": 2.61
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-10T17:30:35.180Z",
+      "link": "https://www.youtube.com/shorts/x5_2vE93XT4",
+      "text_start": "Winter begins on December 21st, but Earth is almost as close to the Sun as it ev",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-10T00:32:03.317Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7717466174740647220?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "This tiny animal can dry out completely and then come back to life 🤯 Scientists ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 44,
+        "shares": 0,
+        "reach": 44,
+        "totalTimeWatched": 3.7,
+        "averageTimeWatched": 3.18
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-10T00:31:38.822Z",
+      "link": "https://www.instagram.com/reel/Dgv3s0Gh7Vl/",
+      "text_start": "This tiny animal can dry out completely and then come back to life 🤯 Scientists ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 140,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 17.95,
+        "averageTimeWatched": 8.22,
+        "reach": 135
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-10T00:30:19.375Z",
+      "link": "https://www.youtube.com/shorts/i1nurdpq4zU",
+      "text_start": "This tiny animal can dry out completely and then come back to life 🤯 Scientists ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 2
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-09T00:32:31.866Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7717095224987733300?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "There's an animal that poops actual cubes, and scientists finally figured out ho",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 36,
+        "shares": 0,
+        "reach": 36,
+        "totalTimeWatched": 2.27,
+        "averageTimeWatched": 1.66
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-09T00:32:24.871Z",
+      "link": "https://www.instagram.com/reel/DgtTBcPJLCF/",
+      "text_start": "There's an animal that poops actual cubes, and scientists finally figured out ho",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 132,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 15.67,
+        "averageTimeWatched": 7.71,
+        "reach": 120
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-09T00:30:49.581Z",
+      "link": "https://www.youtube.com/shorts/fXoTUiYp8-U",
+      "text_start": "There's an animal that poops actual cubes, and scientists finally figured out ho",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 2
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-08T17:33:48.882Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716987297803062549?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Mercury is the closest planet to the Sun, but one of the hardest places to reach",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 3.2,
+        "views": 125,
+        "shares": 0,
+        "reach": 125,
+        "totalTimeWatched": 15.1,
+        "averageTimeWatched": 4.92
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-08T17:33:33.455Z",
+      "link": "https://www.instagram.com/reel/DgsjGUjKMxK/",
+      "text_start": "Mercury is the closest planet to the Sun, but one of the hardest places to reach",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 118,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 12.34,
+        "averageTimeWatched": 6.67,
+        "reach": 108
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-08T17:31:41.722Z",
+      "link": "https://www.youtube.com/shorts/KWojO24w764",
+      "text_start": "Mercury is the closest planet to the Sun, but one of the hardest places to reach",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-08T00:31:44.383Z",
+      "link": "https://www.instagram.com/reel/DgquKk4o-pN/",
+      "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 69,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 5.4,
+        "averageTimeWatched": 4.76,
+        "reach": 67
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-08T00:31:26.675Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716724020804193557?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.14,
+        "views": 88,
+        "shares": 0,
+        "reach": 88,
+        "totalTimeWatched": 5.52,
+        "averageTimeWatched": 2.35
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-08T00:30:28.641Z",
+      "link": "https://www.youtube.com/shorts/BPE1-fdCunw",
+      "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 4
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-07T17:33:05.750Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716616048702786822?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 6.98,
+        "views": 43,
+        "shares": 0,
+        "reach": 43,
+        "totalTimeWatched": 2.05,
+        "averageTimeWatched": 1.92
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-07T17:32:54.723Z",
+      "link": "https://www.instagram.com/reel/Dgp-NXfCNPR/",
+      "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.81,
+        "views": 161,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 30.18,
+        "averageTimeWatched": 14.37,
+        "reach": 124
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-07T17:31:05.046Z",
+      "link": "https://www.youtube.com/shorts/24sXqvfP_gc",
+      "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 4
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-07T00:33:56.170Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716352985764203782?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 2.86,
+        "views": 35,
+        "shares": 0,
+        "reach": 35,
+        "totalTimeWatched": 3.23,
+        "averageTimeWatched": 3.96
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-07T00:33:42.274Z",
+      "link": "https://www.instagram.com/reel/DgoJlN6uYwW/",
+      "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.42,
+        "views": 274,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 43.98,
+        "averageTimeWatched": 10.9,
+        "reach": 236
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-07T00:32:47.265Z",
+      "link": "https://www.youtube.com/shorts/J5ceJNaVTe4",
+      "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-06T17:31:49.745Z",
+      "link": "https://www.instagram.com/reel/DgnZUzaAbpN/",
+      "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 10,
+        "views": 11,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 1.48,
+        "averageTimeWatched": 7.4,
+        "reach": 10
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-06T17:31:16.899Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716244662087961874?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 5.71,
+        "views": 70,
+        "shares": 0,
+        "reach": 70,
+        "totalTimeWatched": 5.07,
+        "averageTimeWatched": 2.81
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-06T17:30:45.686Z",
+      "link": "https://www.youtube.com/shorts/FRK7zT2XSJc",
+      "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-06T00:31:20.726Z",
+      "link": "https://www.instagram.com/reel/DglkkVGocwB/",
+      "text_start": "NASA's newest space telescope is about to show its very first pictures, and each",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 2.11,
+        "views": 213,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 41.17,
+        "averageTimeWatched": 12.67,
+        "reach": 190
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-06T00:30:24.209Z",
+      "link": "https://www.youtube.com/shorts/rWcFQ8BE5Jw",
+      "text_start": "NASA's newest space telescope is about to show its very first pictures, and each",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 12
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-05T17:32:49.286Z",
+      "link": "https://www.instagram.com/reel/Dgk0jJuCydU/",
+      "text_start": "Archaeologists have found honey in ancient Egyptian tombs that's thousands of ye",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 146,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 20,
+        "averageTimeWatched": 8.82,
+        "reach": 133
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-05T17:30:45.811Z",
+      "link": "https://www.youtube.com/shorts/5srCABm7r1w",
+      "text_start": "Archaeologists have found honey in ancient Egyptian tombs that's thousands of ye",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-05T00:32:15.920Z",
+      "link": "https://www.instagram.com/reel/Dgi_xQGKfIh/",
+      "text_start": "Three hearts, blue blood, and one of them stops beating when it swims. The octop",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.23,
+        "views": 168,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 18.6,
+        "averageTimeWatched": 6.85,
+        "reach": 162
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-05T00:30:11.458Z",
+      "link": "https://www.youtube.com/shorts/WGFj60AplRA",
+      "text_start": "Three hearts, blue blood, and one of them stops beating when it swims. The octop",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 33.33,
+        "views": 3
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-04T17:31:29.191Z",
+      "link": "https://www.instagram.com/reel/DgiPr1lPXSp/",
+      "text_start": "On the night of December 13 to 14, you could see over 100 shooting stars an hour",
+      "metrics": {
+        "reactions": 7,
+        "comments": 0,
+        "engagementRate": 4.3,
+        "views": 200,
+        "shares": 0,
+        "saves": 1,
+        "totalTimeWatched": 21.71,
+        "averageTimeWatched": 6.78,
+        "reach": 186
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-04T17:30:34.174Z",
+      "link": "https://www.youtube.com/shorts/nfYPgEVWde8",
+      "text_start": "On the night of December 13 to 14, you could see over 100 shooting stars an hour",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 25,
+        "views": 4
+      }
+    }
+  ]
+}
