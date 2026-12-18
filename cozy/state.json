@@ -5,6 +5,8 @@
       "post_id": "6b22ede5c1701d6494a2ff2f",
       "release": "cozy-20261216",
       "theme": "christmas-study",
+      "thumb": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-20261216/thumb.jpg",
+      "thumb_noted": true,
       "title": "Cozy Christmas Study Ambience \ud83d\udcda Fireplace with Christmas Music"
     },
     "2026-12-17": {
@@ -23,6 +25,8 @@
       "post_id": "6b22ee1a3cd13139e9cb27b2",
       "release": "cozy-20261217-s",
       "theme": "christmas-sleep",
+      "thumb": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-20261217-s/thumb.jpg",
+      "thumb_noted": true,
       "title": "Cozy Christmas Night Ambience \ud83c\udf19 Christmas Tree & Soft Christmas Music"
     },
     "2026-12-18": {
@@ -41,6 +45,7 @@
       "post_id": "6b22ee4773b7df8d0897553d",
       "release": "cozy-20261218-s",
       "theme": "christmas",
+      "thumb": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-20261218-s/thumb.jpg",
       "title": "Christmas Fireplace Ambience \u2728 Soft Christmas Songs to Relax"
     },
     "2026-12-19": {
@@ -59,6 +64,7 @@
       "post_id": "6b241118fc674e16fb8bdbc3",
       "release": "cozy-20261219-s",
       "theme": "christmas-study",
+      "thumb": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-20261219-s/thumb.jpg",
       "title": "Cozy Christmas Study Ambience \ud83d\udcda Christmas Tree with Christmas Music"
     },
     "2026-12-20": {
@@ -77,6 +83,7 @@
       "post_id": "6b25432d75873f59cbfa7cbf",
       "release": "cozy-20261220-s",
       "theme": "christmas-sleep",
+      "thumb": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-20261220-s/thumb.jpg",
       "title": "Fall Asleep by the Snowy Window \ud83c\udf84 Peaceful Christmas Ambience"
     }
   },
