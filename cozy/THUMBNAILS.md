@@ -26,9 +26,10 @@ Use the Google account that owns the Ember and Snowfall channel.
    **Advanced > Go to Ember thumbnails** and allow.
 7. Step 2: click **Exchange authorization code for tokens** and copy the **Refresh token**.
 8. In GitHub, SeezaWasim/mrknowitall-media > Settings > Secrets and variables > Actions, add:
-   - `COZY_YT_CLIENT_ID`
-   - `COZY_YT_CLIENT_SECRET`
-   - `COZY_YT_REFRESH_TOKEN`
+   - `YT_THUMBNAILS_CLIENT_ID`
+   - `YT_THUMBNAILS_CLIENT_SECRET`
+   - `YT_THUMNAILS_REFRESH_TOKEN` (this is the name in use; `YT_THUMBNAILS_REFRESH_TOKEN` and the older
+     `COZY_YT_*` names also work)
 9. Actions > "Ember and Snowfall (Cozy Corners) daily YouTube video" > Run workflow, mode **thumbs**. The log
    should say `thumbnail set on https://youtu.be/...`.
 

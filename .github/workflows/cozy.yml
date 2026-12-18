@@ -47,9 +47,10 @@ jobs:
           COZY_BUFFER_API_KEY: ${{ secrets.COZY_BUFFER_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          COZY_YT_CLIENT_ID: ${{ secrets.COZY_YT_CLIENT_ID }}
-          COZY_YT_CLIENT_SECRET: ${{ secrets.COZY_YT_CLIENT_SECRET }}
-          COZY_YT_REFRESH_TOKEN: ${{ secrets.COZY_YT_REFRESH_TOKEN }}
+          # Seeza's secret names (the refresh token one is spelled "THUMNAILS"); the other spellings also work.
+          COZY_YT_CLIENT_ID: ${{ secrets.YT_THUMBNAILS_CLIENT_ID || secrets.COZY_YT_CLIENT_ID }}
+          COZY_YT_CLIENT_SECRET: ${{ secrets.YT_THUMBNAILS_CLIENT_SECRET || secrets.COZY_YT_CLIENT_SECRET }}
+          COZY_YT_REFRESH_TOKEN: ${{ secrets.YT_THUMNAILS_REFRESH_TOKEN || secrets.YT_THUMBNAILS_REFRESH_TOKEN || secrets.COZY_YT_REFRESH_TOKEN }}
           MODE: ${{ inputs.mode || (github.event_name == 'schedule' && github.event.schedule != '23 10 * * *' && 'thumbs') || 'run' }}
         run: |
           case "$MODE" in
