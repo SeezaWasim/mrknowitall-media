@@ -6,10 +6,15 @@ Each run fills the next DAYS_AHEAD days with one landscape ambience video a day:
   3. turn it into a seamless loop and lay copyright-safe music from cozy/music/<mood>/ under it (14.5 min)
   4. host the file as a GitHub release asset (keeps the git history small)
   5. schedule it on the Cozy Corners YouTube channel in Buffer at POST_TIME US Central
+  6. make a "Storybook" thumbnail (cozy/thumbnail.py), host it next to the video, and once Buffer has
+     published the video, set it on YouTube through the YouTube Data API (Buffer can't set YouTube thumbnails)
 
-Runs on GitHub Actions, so the Mac can be off. Secrets: COZY_BUFFER_API_KEY, PIXABAY_API_KEY.
+Runs on GitHub Actions, so the Mac can be off. Secrets: COZY_BUFFER_API_KEY, PIXABAY_API_KEY, and for thumbnails
+COZY_YT_CLIENT_ID, COZY_YT_CLIENT_SECRET, COZY_YT_REFRESH_TOKEN (see cozy/THUMBNAILS.md). Without the YouTube
+secrets the thumbnails are still made and the run log links them, to upload by hand in YouTube Studio.
 Flags:  --dry-run  only log what it would pick
         --probe    render one video and upload it as the "cozy-probe" release, but post nothing
+        --thumbs   only make missing thumbnails and set the ones that are due on YouTube (fast, no rendering)
 """
 import datetime as dt
 import json
@@ -25,6 +30,9 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import thumbnail  # noqa: E402
+
 HERE = pathlib.Path(__file__).resolve().parent
 STATE = HERE / "state.json"
 LOG = HERE / "run.log"
@@ -37,6 +45,8 @@ KEEP_RELEASE_DAYS = 3        # delete the hosted file this long after its post t
 API = "https://api.buffer.com"
 DRY = "--dry-run" in sys.argv
 PROBE = "--probe" in sys.argv
+THUMBS_ONLY = "--thumbs" in sys.argv
+THUMB_DAYS = 2               # set thumbnails for videos posted at most this many days ago
 
 CHRISTMAS_WORDS = {"christmas", "xmas", "santa", "ornament", "ornaments", "advent", "holiday", "holidays",
                    "christmas tree", "gifts", "garland", "nativity"}
@@ -304,7 +314,7 @@ def download(url, path):
 def render_multi(picks, music_mood, seed, out):
     """Slideshow of the clips with crossfades; the sequence loops seamlessly back to the first clip."""
     WORK.mkdir(parents=True, exist_ok=True)
-    srcs, lens = [], []
+    srcs, lens, kept = [], [], []
     for i, (h, v) in enumerate(picks):
         src = WORK / f"clip{i}.mp4"
         try:
@@ -317,6 +327,7 @@ def render_multi(picks, music_mood, seed, out):
             continue
         srcs.append(src)
         lens.append(L)
+        kept.append(h)
     if len(srcs) < 2:
         raise RuntimeError("Fewer than 2 clips downloaded")
     norm = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,setsar=1,format=yuv420p"
@@ -356,7 +367,13 @@ def render_multi(picks, music_mood, seed, out):
         raise RuntimeError(f"Rendered video is {d:.0f}s, expected {LENGTH}s")
     log(f"   rendered {out.name}: {d / 60:.1f} min, {out.stat().st_size / 1e6:.0f} MB "
         f"({len(srcs)} clips, sequence {ul:.0f}s)")
-    return tracklist, credits
+    # Middle of each clip in the finished video (the sequence starts XF seconds into clip 1).
+    starts, t = [], 0.0
+    for L in lens:
+        starts.append(t)
+        t += L - XF
+    middles = [(max(1.0, s + L / 2 - XF), h) for s, L, h in zip(starts, lens, kept)]
+    return tracklist, credits, middles
 
 
 def describe(theme, hit, scene, tracklist, credits):
@@ -415,6 +432,19 @@ class Releases:
                 return url
             time.sleep(15)
         raise RuntimeError(f"Release file never became public at {url}")
+
+    def add_asset(self, tag, path, ctype):
+        rel = self.get(tag)
+        if not rel:
+            raise RuntimeError(f"No release {tag}")
+        for a in rel.get("assets", []):
+            if a["name"] == path.name:
+                requests.delete(f"{self.api}/releases/assets/{a['id']}", headers=self.h, timeout=60)
+        up = rel["upload_url"].split("{")[0]
+        r = requests.post(up, params={"name": path.name}, data=path.read_bytes(), timeout=300,
+                          headers={**self.h, "Content-Type": ctype})
+        r.raise_for_status()
+        return r.json()["browser_download_url"]
 
 
 # ---------------------------------------------------------------- Buffer
@@ -510,13 +540,131 @@ def make_one(pix_key, state, day):
 def produce(pix_key, state, day, tag):
     theme, seed, picks, scene, title = make_one(pix_key, state, day)
     out = WORK / f"{tag}.mp4"
-    tracklist, credits = render_multi(picks, THEMES[theme]["music"], seed, out)
-    url = Releases().publish(tag, out, title)
-    out.unlink(missing_ok=True)
+    tracklist, credits, middles = render_multi(picks, THEMES[theme]["music"], seed, out)
+    rel = Releases()
+    url = rel.publish(tag, out, title)
     log(f"   hosted at {url}")
+    thumb = None
+    try:
+        thumb = make_thumb(out, [(t, scene_name(h) == scene) for t, h in middles], theme, scene, tag, rel)
+    except Exception as e:
+        log(f"   thumbnail FAILED: {e}")
+    out.unlink(missing_ok=True)
     hits = [h for h, _ in picks]
-    return {"theme": theme, "title": title, "url": url, "hits": hits,
+    return {"theme": theme, "title": title, "url": url, "hits": hits, "thumb": thumb,
             "text": describe(theme, hits, scene, tracklist, credits)}
+
+
+# ---------------------------------------------------------------- thumbnails
+def make_thumb(video, candidates, theme, scene, tag, rel):
+    """Pick the best frame, draw the Storybook thumbnail, host it in the video's release. Returns its URL."""
+    frame, t = thumbnail.best_frame(video, candidates, WORK / "thumb")
+    head, sub = thumbnail.words_for(theme, scene)
+    out = thumbnail.make_thumbnail(frame, WORK / "thumb.jpg", head, sub)
+    url = rel.add_asset(tag, out, "image/jpeg")
+    log(f"   thumbnail '{head}' / '{sub}' (frame at {t:.0f}s): {url}")
+    return url
+
+
+def scene_from_title(title):
+    for _, name in SCENES:
+        if name.lower() in title.lower():
+            return name
+    return "Corner"
+
+
+def backfill_thumbs(state, now):
+    """Videos made before thumbnails existed (or whose thumbnail failed): make one from the hosted file."""
+    rel = Releases()
+    for d, slot in sorted(state["slots"].items()):
+        day = dt.date.fromisoformat(d)
+        if slot.get("thumb") or not slot.get("release") or day < now.date() - dt.timedelta(days=THUMB_DAYS):
+            continue
+        r = rel.get(slot["release"])
+        video = next((a["browser_download_url"] for a in (r or {}).get("assets", []) if a["name"].endswith(".mp4")), None)
+        if not video:
+            continue
+        theme, scene = slot.get("theme", "christmas"), scene_from_title(slot.get("title", ""))
+        log(f"{d}: making the missing thumbnail")
+        try:
+            cands = [(t, False) for t in range(8, 160, 16)]
+            slot["thumb"] = make_thumb(video, cands, theme, scene, slot["release"], rel)
+            save_state(state)
+        except Exception as e:
+            log(f"   thumbnail FAILED: {e}")
+
+
+class YouTube:
+    """Only what thumbnails need: find the channel's recent uploads and set a thumbnail."""
+    API = "https://www.googleapis.com/youtube/v3"
+
+    def __init__(self):
+        r = requests.post("https://oauth2.googleapis.com/token", timeout=60, data={
+            "client_id": os.environ["COZY_YT_CLIENT_ID"], "client_secret": os.environ["COZY_YT_CLIENT_SECRET"],
+            "refresh_token": os.environ["COZY_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"})
+        if r.status_code != 200:
+            raise RuntimeError(f"YouTube sign-in failed ({r.status_code}): {r.text[:300]}")
+        self.h = {"Authorization": f"Bearer {r.json()['access_token']}"}
+        chans = self.get("channels", part="snippet,contentDetails", mine="true").get("items", [])
+        ch = next((c for c in chans if re.search(r"ember|cozy", c["snippet"]["title"], re.I)), None)
+        if not ch:
+            # Never touch another channel by mistake.
+            raise RuntimeError("The YouTube sign-in is not for Ember and Snowfall (found: "
+                               + ", ".join(c["snippet"]["title"] for c in chans) + ")")
+        self.uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+
+    def get(self, what, **params):
+        r = requests.get(f"{self.API}/{what}", headers=self.h, params=params, timeout=60)
+        r.raise_for_status()
+        return r.json()
+
+    def recent(self):
+        items = self.get("playlistItems", part="snippet", playlistId=self.uploads, maxResults=50).get("items", [])
+        return [(i["snippet"]["title"], i["snippet"]["resourceId"]["videoId"], i["snippet"].get("publishedAt", ""))
+                for i in items]
+
+    def set_thumbnail(self, video_id, jpg_bytes):
+        r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", timeout=120,
+                          params={"videoId": video_id, "uploadType": "media"}, data=jpg_bytes,
+                          headers={**self.h, "Content-Type": "image/jpeg"})
+        if r.status_code != 200:
+            raise RuntimeError(f"thumbnails.set {r.status_code}: {r.text[:300]}")
+
+
+def set_due_thumbnails(state, now):
+    """After Buffer has published a video, put its thumbnail on YouTube."""
+    due = []
+    for d, slot in sorted(state["slots"].items()):
+        day = dt.date.fromisoformat(d)
+        when = dt.datetime(day.year, day.month, day.day, *POST_TIME, tzinfo=TZ)
+        if (slot.get("thumb") and slot.get("thumb_set") is None and now >= when
+                and day >= now.date() - dt.timedelta(days=THUMB_DAYS)):
+            due.append((d, slot))
+    if not due:
+        return
+    if not all(os.environ.get(k) for k in ("COZY_YT_CLIENT_ID", "COZY_YT_CLIENT_SECRET", "COZY_YT_REFRESH_TOKEN")):
+        for d, slot in due:
+            if not slot.get("thumb_noted"):
+                log(f"{d}: no YouTube secrets yet - upload this thumbnail in YouTube Studio by hand: {slot['thumb']}")
+                slot["thumb_noted"] = True
+        save_state(state)
+        return
+    yt = YouTube()
+    videos = yt.recent()
+    for d, slot in due:
+        match = [v for t, v, _ in videos if t.strip() == slot["title"].strip()]
+        if not match:
+            log(f"{d}: video not on YouTube yet (looked for '{slot['title']}'), will try again next run")
+            continue
+        try:
+            img = requests.get(slot["thumb"], timeout=120)
+            img.raise_for_status()
+            yt.set_thumbnail(match[0], img.content)
+            slot["thumb_set"] = match[0]
+            log(f"{d}: thumbnail set on https://youtu.be/{match[0]}")
+        except Exception as e:
+            log(f"{d}: setting the thumbnail FAILED: {e}")
+        save_state(state)
 
 
 def main():
@@ -524,12 +672,17 @@ def main():
     state = load_state()
     now = dt.datetime.now(TZ)
 
+    if THUMBS_ONLY:
+        backfill_thumbs(state, now)
+        set_due_thumbnails(state, now)
+        return
+
     if PROBE:
         day = now.date()
         v = produce(pix_key, state, day, "cozy-probe")
         log(f"   PROBE ok: {v['url']}")
         log("   description preview:\n" + v["text"])
-        state["probe"] = {"url": v["url"], "title": v["title"], "at": now.isoformat()}
+        state["probe"] = {"url": v["url"], "title": v["title"], "thumb": v.get("thumb"), "at": now.isoformat()}
         save_state(state)
         return
 
@@ -577,11 +730,20 @@ def main():
                 state["used"][str(h["id"])] = day.isoformat()
             state["slots"][day.isoformat()] = {"theme": v["theme"], "title": v["title"], "release": tag,
                                                "post_id": pid, "clips": [h["pageURL"] for h in v["hits"]]}
+            if v.get("thumb"):
+                state["slots"][day.isoformat()]["thumb"] = v["thumb"]
             save_state(state)
         except Exception as e:
             log(f"   FAILED: {e}")
             if "limit" in str(e).lower():
                 break
+
+    if not DRY:
+        try:
+            backfill_thumbs(state, now)
+            set_due_thumbnails(state, now)
+        except Exception as e:
+            log(f"thumbnails FAILED: {e}")
 
 if __name__ == "__main__":
     try:
