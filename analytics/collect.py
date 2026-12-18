@@ -78,8 +78,40 @@ def collect(name, key):
     print(f"{name}: {len(channels)} channel(s), {len(posts)} sent post(s), {scheduled} scheduled")
 
 
+# Public profiles read straight from the platforms with yt-dlp (no login). Covers accounts that
+# aren't in any Buffer account (JK Stone Studio) and adds subscriber counts for YouTube channels.
+PUBLIC = {
+    "youtube-ember-and-snowfall": "https://www.youtube.com/@EmberandSnowfall/videos",
+    "youtube-mr-know-it-all": "https://www.youtube.com/@Mr.KnowItAll-j2x/shorts",
+    "tiktok-jk-stone-studio": "https://www.tiktok.com/@jk.stone.studio",
+}
+
+
+def collect_public():
+    import subprocess
+    out = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "profiles": {}}
+    for name, url in PUBLIC.items():
+        try:
+            r = subprocess.run(["yt-dlp", "-J", "--flat-playlist", "--playlist-items", "1-30", url],
+                               capture_output=True, text=True, timeout=180)
+            d = json.loads(r.stdout or "{}")
+            if not d:
+                raise RuntimeError((r.stderr or "no output").strip()[-300:])
+            vids = [{"title": e.get("title"), "views": e.get("view_count"), "url": e.get("url")}
+                    for e in d.get("entries") or []]
+            out["profiles"][name] = {"url": url, "followers": d.get("channel_follower_count"),
+                                     "videos_listed": len(vids),
+                                     "views_listed": sum(v["views"] or 0 for v in vids), "videos": vids}
+            print(f"{name}: {len(vids)} video(s), followers {d.get('channel_follower_count')}")
+        except Exception as e:
+            out["profiles"][name] = {"url": url, "error": str(e)[:300]}
+            print(f"{name}: could not read ({str(e)[:120]})")
+    (HERE / "public.json").write_text(json.dumps(out, indent=2, ensure_ascii=False))
+
+
 def main():
     failed = 0
+    collect_public()
     for name, env in ACCOUNTS.items():
         key = os.environ.get(env)
         if not key:

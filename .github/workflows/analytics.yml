@@ -1,7 +1,7 @@
 name: Analytics for the daily report
 
 # Reads post analytics from each Buffer account (Ember and Snowfall, Lauren Hamden clips,
-# Mr. Know It All) into analytics/*.json, for the morning report to Stella. Reads only; posts nothing.
+# Mr. Know It All, Grace Haven) plus public YouTube/TikTok profile stats into analytics/*.json, for the morning report to Stella. Reads only; posts nothing.
 on:
   schedule:
     - cron: "37 12 * * *"   # 12:37 UTC = 6:37 AM Chicago, before the morning report
@@ -28,12 +28,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -q requests
+      - run: pip install -q requests yt-dlp
       - name: Collect analytics
         env:
           COZY_BUFFER_API_KEY: ${{ secrets.COZY_BUFFER_API_KEY }}
           CLIPPING_BUFFER_API_KEY: ${{ secrets.CLIPPING_BUFFER_API_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GRACE_BUFFER_API_KEY: ${{ secrets.GRACE_BUFFER_API_KEY }}
         run: python analytics/collect.py
       - name: Save analytics
         if: always()
