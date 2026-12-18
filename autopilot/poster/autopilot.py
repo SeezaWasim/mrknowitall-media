@@ -271,6 +271,9 @@ def schedule_posts(key, channels, pack, video_url, slot, urls=None):
     for ch in channels:
         if ch["service"] not in PLATFORMS:
             continue
+        # Buffer lets this YouTube channel take only 1 post a day: use the evening slot for it.
+        if ch["service"] == "youtube" and slot.astimezone(TZ).hour < 12:
+            continue
         try:
             out[ch["service"]] = create_one(key, ch, pack, (urls or {}).get(ch["service"], video_url), slot)
         except BufferFull:
