@@ -1,0 +1,51 @@
+name: Analytics for the daily report
+
+# Reads post analytics from each Buffer account (Ember and Snowfall, Lauren Hamden clips,
+# Mr. Know It All, Grace Haven) plus public YouTube/TikTok profile stats into analytics/*.json, for the morning report to Stella. Reads only; posts nothing.
+on:
+  schedule:
+    - cron: "37 12 * * *"   # 12:37 UTC = 6:37 AM Chicago, before the morning report
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - analytics/collect.py
+      - .github/workflows/analytics.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: analytics
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests yt-dlp
+      - name: Collect analytics
+        env:
+          COZY_BUFFER_API_KEY: ${{ secrets.COZY_BUFFER_API_KEY }}
+          CLIPPING_BUFFER_API_KEY: ${{ secrets.CLIPPING_BUFFER_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GRACE_BUFFER_API_KEY: ${{ secrets.GRACE_BUFFER_API_KEY }}
+        run: python analytics/collect.py
+      - name: Save analytics
+        if: always()
+        run: |
+          git config user.name "Analytics collector"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analytics/*.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "analytics: update"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
