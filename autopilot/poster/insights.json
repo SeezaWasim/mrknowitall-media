@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-19T09:19:24.559514+00:00",
+  "updated": "2026-12-19T19:10:10.012079+00:00",
   "posts": [
+    {
+      "pack": "20261216-00-mammoths-and-pyramids",
+      "service": "instagram",
+      "sentAt": "2026-12-19T17:35:34.508Z",
+      "link": "https://www.instagram.com/reel/DhI39CPuyxs/",
+      "metrics": {},
+      "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was "
+    },
+    {
+      "pack": "20261216-00-mammoths-and-pyramids",
+      "service": "tiktok",
+      "sentAt": "2026-12-19T17:33:20.240Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7721069113912708373",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was "
+    },
     {
       "pack": "?",
       "service": "instagram",
       "sentAt": "2026-12-19T00:33:07.120Z",
       "link": "https://www.instagram.com/reel/DhHDFJdBY3N/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.65,
+        "views": 175,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 17.54,
+        "averageTimeWatched": 6.75,
+        "reach": 155
+      },
       "text_start": "Oxford University was teaching students before the Aztecs founded their capital "
     },
     {
@@ -48,12 +83,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 101,
+        "views": 110,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 10.42,
+        "totalTimeWatched": 11.74,
         "averageTimeWatched": 6.58,
-        "reach": 94
+        "reach": 104
       },
       "text_start": "Saturn is so light for its size that it would float in water \ud83e\ude90 You'd just need a"
     },
@@ -82,13 +117,13 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 1.33,
-        "views": 36,
+        "engagementRate": 1.32,
+        "views": 37,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 4.31,
-        "averageTimeWatched": 7.6,
-        "reach": 150
+        "totalTimeWatched": 4.34,
+        "averageTimeWatched": 7.44,
+        "reach": 151
       },
       "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su"
     },
@@ -287,8 +322,8 @@
         "views": 123,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.59,
-        "averageTimeWatched": 9.18,
+        "totalTimeWatched": 17.61,
+        "averageTimeWatched": 9.11,
         "reach": 115
       },
       "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed \ud83d\ude80 And i"
@@ -556,13 +591,13 @@
       "sentAt": "2026-12-10T00:31:38.822Z",
       "link": "https://www.instagram.com/reel/Dgv3s0Gh7Vl/",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
+        "engagementRate": 0.74,
         "views": 140,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.95,
+        "totalTimeWatched": 18.07,
         "averageTimeWatched": 8.22,
         "reach": 135
       },
