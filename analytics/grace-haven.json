@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-18T14:25:02+00:00",
+  "updated": "2026-12-19T17:16:24+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -23,6 +23,39 @@
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-19T01:05:05.753Z",
+      "link": "https://www.instagram.com/p/DhHGxRbDapN/",
+      "text_start": "Crown of Christmas ✨\nIllustrated Crown Christmas Ornament\n\nMade to order, from $",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-19T01:03:17.086Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122120755539543429",
+      "text_start": "Crown of Christmas ✨\nIllustrated Crown Christmas Ornament\n\nMade to order, from $",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
       "sentAt": "2026-12-18T01:07:13.120Z",
       "link": "https://www.instagram.com/p/DhEiNrKiRrV/",
       "text_start": "Steadfast ✨\nRope Cross Christian Crewneck Sweatshirt\n\nMade to order, from $34.99",
@@ -30,11 +63,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 7,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 0
+        "reach": 4
       }
     },
     {
@@ -47,11 +80,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 30,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 0.65,
+        "averageTimeWatched": 1.23
       }
     },
     {
@@ -64,8 +97,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 1,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -80,11 +113,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 8,
+        "views": 9,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 4
+        "reach": 5
       }
     },
     {
@@ -99,7 +132,7 @@
         "engagementRate": 0,
         "views": 2,
         "shares": 0,
-        "reach": 0,
+        "reach": 2,
         "totalTimeWatched": 0.02,
         "averageTimeWatched": 0.9
       }
@@ -130,11 +163,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 12,
+        "views": 14,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 6
+        "reach": 7
       }
     },
     {
@@ -184,7 +217,7 @@
         "shares": 0,
         "reach": 23,
         "totalTimeWatched": 50.17,
-        "averageTimeWatched": 130.9
+        "averageTimeWatched": 130.87
       }
     },
     {
@@ -233,8 +266,8 @@
         "views": 36,
         "shares": 0,
         "reach": 35,
-        "totalTimeWatched": 1.08,
-        "averageTimeWatched": 1.6
+        "totalTimeWatched": 0.87,
+        "averageTimeWatched": 1.27
       }
     },
     {
@@ -300,8 +333,8 @@
         "views": 18,
         "shares": 0,
         "reach": 13,
-        "totalTimeWatched": 0.38,
-        "averageTimeWatched": 1.25
+        "totalTimeWatched": 0.35,
+        "averageTimeWatched": 1.11
       }
     },
     {
@@ -333,8 +366,8 @@
         "views": 13,
         "shares": 0,
         "reach": 11,
-        "totalTimeWatched": 0.35,
-        "averageTimeWatched": 1.75
+        "totalTimeWatched": 0.38,
+        "averageTimeWatched": 1.77
       }
     },
     {
@@ -482,9 +515,9 @@
         "engagementRate": 0,
         "views": 15,
         "shares": 0,
-        "reach": 14,
-        "totalTimeWatched": 0.18,
-        "averageTimeWatched": 0.65
+        "reach": 15,
+        "totalTimeWatched": 0.2,
+        "averageTimeWatched": 0.67
       }
     },
     {

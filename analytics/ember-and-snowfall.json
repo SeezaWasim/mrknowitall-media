@@ -1,6 +1,6 @@
 {
   "account": "ember-and-snowfall",
-  "updated": "2026-12-18T14:24:59+00:00",
+  "updated": "2026-12-19T17:16:20+00:00",
   "channels": [
     {
       "id": "6b2158d8b77058c040d28b3a",
@@ -8,14 +8,14 @@
       "service": "youtube"
     }
   ],
-  "scheduled_posts": 2,
+  "scheduled_posts": 3,
   "posts": [
     {
       "service": "youtube",
       "channelId": "6b2158d8b77058c040d28b3a",
-      "sentAt": "2026-12-18T00:02:11.028Z",
-      "link": "https://www.youtube.com/watch?v=rpBmVd_hcTc",
-      "text_start": "Wind down on a quiet Christmas night: a cozy christmas tree and calm Christmas m",
+      "sentAt": "2026-12-19T00:02:48.794Z",
+      "link": "https://www.youtube.com/watch?v=Dim3a8-it8I",
+      "text_start": "Settle into a cozy Christmas fireplace with soft Christmas music playing in the ",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -26,14 +26,27 @@
     {
       "service": "youtube",
       "channelId": "6b2158d8b77058c040d28b3a",
-      "sentAt": "2026-12-17T00:00:47.308Z",
-      "link": "https://www.youtube.com/watch?v=iSig9dDxx7Y",
-      "text_start": "A cozy Christmas fireplace to keep you company while you study, work or read, wi",
+      "sentAt": "2026-12-18T00:02:11.028Z",
+      "link": "https://www.youtube.com/watch?v=rpBmVd_hcTc",
+      "text_start": "Wind down on a quiet Christmas night: a cozy christmas tree and calm Christmas m",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1
+        "views": 5
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-17T00:00:47.308Z",
+      "link": "https://www.youtube.com/watch?v=iSig9dDxx7Y",
+      "text_start": "A cozy Christmas fireplace to keep you company while you study, work or read, wi",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 14.29,
+        "views": 7
       }
     }
   ]

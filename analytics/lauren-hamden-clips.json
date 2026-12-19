@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-18T14:25:00+00:00",
+  "updated": "2026-12-19T17:16:21+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -18,22 +18,22 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 22,
+  "scheduled_posts": 10,
   "posts": [
     {
       "service": "instagram",
       "channelId": "6b12def38541f09ecb44c501",
-      "sentAt": "2026-12-18T13:04:58.968Z",
-      "link": "https://www.instagram.com/reel/DhF0SgDswWW/",
-      "text_start": "Falling into crocodile infested waters 🐊 What's the scariest animal encounter yo",
+      "sentAt": "2026-12-19T17:08:53.008Z",
+      "link": "https://www.instagram.com/reel/DhI0zOLh9NM/",
+      "text_start": "Terrifying swamp sounds in GTA 6 🐊 Would you wander the Florida wetlands at nigh",
       "metrics": {}
     },
     {
       "service": "tiktok",
       "channelId": "6b12e4ff8541f09ecb4537d0",
-      "sentAt": "2026-12-18T13:03:41.381Z",
-      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7720628631915056397",
-      "text_start": "Falling into crocodile infested waters 🐊 What's the scariest animal encounter yo",
+      "sentAt": "2026-12-19T17:05:20.345Z",
+      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7721062043209452814",
+      "text_start": "Terrifying swamp sounds in GTA 6 🐊 Would you wander the Florida wetlands at nigh",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -43,6 +43,176 @@
         "reach": 0,
         "totalTimeWatched": 0,
         "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-19T15:08:14.202Z",
+      "link": "https://www.instagram.com/reel/DhInETyiuu5/",
+      "text_start": "Immediately wrecking the car in the swamp 🚗 Have you gotten your ride stuck in t",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 65,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0,
+        "reach": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-19T15:04:52.110Z",
+      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7721030735313865998",
+      "text_start": "Immediately wrecking the car in the swamp 🚗 Have you gotten your ride stuck in t",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-19T13:04:02.021Z",
+      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7720999759934131469",
+      "text_start": "Realizing your abandoned car doesn't respawn 💀 Did you know GTA 6 saves your aba",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-18T17:07:25.675Z",
+      "link": "https://www.instagram.com/reel/DhGP-LZukzN/",
+      "text_start": "Finding the longest getaway vehicle in history 🚛 What is the worst vehicle you'v",
+      "metrics": {
+        "reactions": 10,
+        "comments": 0,
+        "engagementRate": 8.4,
+        "views": 131,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 21.92,
+        "averageTimeWatched": 10.96,
+        "reach": 119
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-18T17:06:10.424Z",
+      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7720691021146901773",
+      "text_start": "Finding the longest getaway vehicle in history 🚛 What is the worst vehicle you'v",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 97,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 15.88,
+        "averageTimeWatched": 9.35
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-18T17:04:32.403Z",
+      "link": "https://www.youtube.com/shorts/BeXFzwnJELY",
+      "text_start": "Falling into crocodile infested waters 🐊 What's the scariest animal encounter yo",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-18T15:06:50.690Z",
+      "link": "https://www.instagram.com/reel/DhGCKz-q7Jv/",
+      "text_start": "Landing a plane went horribly wrong ✈️ Is flying harder in GTA 6 compared to GTA",
+      "metrics": {
+        "reactions": 10,
+        "comments": 0,
+        "engagementRate": 8.26,
+        "views": 130,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 18.6,
+        "averageTimeWatched": 8.93,
+        "reach": 121
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-18T15:03:44.085Z",
+      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7720659647824235789",
+      "text_start": "Landing a plane went horribly wrong ✈️ Is flying harder in GTA 6 compared to GTA",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.02,
+        "views": 98,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 9.53,
+        "averageTimeWatched": 5.66
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b12def38541f09ecb44c501",
+      "sentAt": "2026-12-18T13:04:58.968Z",
+      "link": "https://www.instagram.com/reel/DhF0SgDswWW/",
+      "text_start": "Falling into crocodile infested waters 🐊 What's the scariest animal encounter yo",
+      "metrics": {
+        "reactions": 10,
+        "comments": 0,
+        "engagementRate": 7.81,
+        "views": 148,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 17.72,
+        "averageTimeWatched": 8.06,
+        "reach": 128
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b12e4ff8541f09ecb4537d0",
+      "sentAt": "2026-12-18T13:03:41.381Z",
+      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7720628631915056397",
+      "text_start": "Falling into crocodile infested waters 🐊 What's the scariest animal encounter yo",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.93,
+        "views": 108,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 15.33,
+        "averageTimeWatched": 8.01
       }
     },
     {
@@ -253,9 +423,9 @@
         "engagementRate": 0.61,
         "views": 165,
         "shares": 0,
-        "reach": 130,
-        "totalTimeWatched": 32.83,
-        "averageTimeWatched": 11.59
+        "reach": 150,
+        "totalTimeWatched": 30.9,
+        "averageTimeWatched": 10.59
       }
     },
     {
@@ -302,8 +472,8 @@
         "views": 95,
         "shares": 0,
         "reach": 91,
-        "totalTimeWatched": 13.35,
-        "averageTimeWatched": 8.1
+        "totalTimeWatched": 12.67,
+        "averageTimeWatched": 7.68
       }
     },
     {
@@ -355,8 +525,8 @@
         "views": 86,
         "shares": 0,
         "reach": 86,
-        "totalTimeWatched": 21.28,
-        "averageTimeWatched": 13.31
+        "totalTimeWatched": 19.02,
+        "averageTimeWatched": 11.89
       }
     },
     {
@@ -390,8 +560,8 @@
         "views": 102,
         "shares": 0,
         "reach": 99,
-        "totalTimeWatched": 36.13,
-        "averageTimeWatched": 19.36
+        "totalTimeWatched": 33.13,
+        "averageTimeWatched": 17.75
       }
     },
     {
@@ -438,8 +608,8 @@
         "views": 96,
         "shares": 0,
         "reach": 82,
-        "totalTimeWatched": 11.45,
-        "averageTimeWatched": 6.74
+        "totalTimeWatched": 10.57,
+        "averageTimeWatched": 6.22
       }
     },
     {
@@ -535,7 +705,7 @@
         "shares": 0,
         "reach": 85,
         "totalTimeWatched": 15.72,
-        "averageTimeWatched": 8.73
+        "averageTimeWatched": 8.65
       }
     },
     {
