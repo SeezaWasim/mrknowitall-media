@@ -233,7 +233,8 @@
         "tiktok": "6b1e99744e5641fbccc34588",
         "youtube": "6b1e997474fb133409532baa",
         "instagram": "6b1e9975bee0e9daaee1198f"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-19T17:30:00.000Z",
@@ -297,6 +298,27 @@
         "youtube": "6b2504bbca3630c14d752b88",
         "instagram": "6b2504bc528dc8e768444d37"
       }
+    },
+    {
+      "slot": "2026-12-22T17:30:00.000Z",
+      "pack": "20261216-06-sloth-holds-breath",
+      "repo_path": "v/20261216-06-sloth-holds-breath.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-06-sloth-holds-breath.mp4",
+      "post_ids": {
+        "tiktok": "6b264e2687352906be137402",
+        "instagram": "6b264e2787352906be13740b"
+      }
+    },
+    {
+      "slot": "2026-12-23T00:30:00.000Z",
+      "pack": "20261216-07-sound-faster-in-water",
+      "repo_path": "v/20261216-07-sound-faster-in-water.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-07-sound-faster-in-water.mp4",
+      "post_ids": {
+        "tiktok": "6b26502da35e6e409db4c249",
+        "youtube": "6b26502e87352906be142389",
+        "instagram": "6b26502e26775268ff4004e8"
+      }
     }
   ],
   "tries": {
@@ -304,5 +326,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-18T19:49:05.948891+00:00"
+  "last_sync": "2026-12-19T09:19:24.561280+00:00"
 }

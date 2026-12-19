@@ -1,12 +1,60 @@
 {
-  "updated": "2026-12-18T19:49:05.947602+00:00",
+  "updated": "2026-12-19T09:19:24.559514+00:00",
   "posts": [
+    {
+      "pack": "?",
+      "service": "instagram",
+      "sentAt": "2026-12-19T00:33:07.120Z",
+      "link": "https://www.instagram.com/reel/DhHDFJdBY3N/",
+      "metrics": {},
+      "text_start": "Oxford University was teaching students before the Aztecs founded their capital "
+    },
+    {
+      "pack": "?",
+      "service": "youtube",
+      "sentAt": "2026-12-19T00:31:37.367Z",
+      "link": "https://www.youtube.com/shorts/YX2qWau2v0Y",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      },
+      "text_start": "Oxford University was teaching students before the Aztecs founded their capital "
+    },
+    {
+      "pack": "?",
+      "service": "tiktok",
+      "sentAt": "2026-12-19T00:32:28.446Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7720806263625403668",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 11,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.4,
+        "averageTimeWatched": 3.53
+      },
+      "text_start": "Oxford University was teaching students before the Aztecs founded their capital "
+    },
     {
       "pack": "?",
       "service": "instagram",
       "sentAt": "2026-12-18T17:36:36.178Z",
       "link": "https://www.instagram.com/reel/DhGTWzwvUuh/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 101,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 10.42,
+        "averageTimeWatched": 6.58,
+        "reach": 94
+      },
       "text_start": "Saturn is so light for its size that it would float in water \ud83e\ude90 You'd just need a"
     },
     {
@@ -18,11 +66,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 55,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 3.47,
+        "averageTimeWatched": 2.9
       },
       "text_start": "Saturn is so light for its size that it would float in water \ud83e\ude90 You'd just need a"
     },
@@ -34,13 +82,13 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 1.34,
-        "views": 35,
+        "engagementRate": 1.33,
+        "views": 36,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 4.2,
-        "averageTimeWatched": 7.88,
-        "reach": 149
+        "totalTimeWatched": 4.31,
+        "averageTimeWatched": 7.6,
+        "reach": 150
       },
       "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su"
     },
@@ -53,11 +101,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 5,
+        "views": 31,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.25,
-        "averageTimeWatched": 2.55
+        "totalTimeWatched": 2.83,
+        "averageTimeWatched": 4.15
       },
       "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su"
     },
@@ -69,13 +117,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.98,
-        "views": 108,
+        "engagementRate": 0.96,
+        "views": 109,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 10.67,
-        "averageTimeWatched": 6.47,
-        "reach": 102
+        "totalTimeWatched": 10.7,
+        "averageTimeWatched": 6.36,
+        "reach": 104
       },
       "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
     },
@@ -88,11 +136,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 23,
+        "views": 72,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 3.55,
-        "averageTimeWatched": 6.89
+        "reach": 16,
+        "totalTimeWatched": 9.97,
+        "averageTimeWatched": 6.17
       },
       "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
     },
@@ -108,8 +156,8 @@
         "views": 154,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 24.34,
-        "averageTimeWatched": 10.43,
+        "totalTimeWatched": 24.36,
+        "averageTimeWatched": 10.36,
         "reach": 138
       },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
@@ -123,7 +171,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
     },
@@ -133,14 +181,14 @@
       "sentAt": "2026-12-17T00:31:55.109Z",
       "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720063983004273972?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 37,
+        "engagementRate": 1.67,
+        "views": 60,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 6.48,
-        "averageTimeWatched": 6.72
+        "totalTimeWatched": 9.93,
+        "averageTimeWatched": 6.41
       },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
     },
@@ -173,9 +221,9 @@
         "engagementRate": 1.47,
         "views": 68,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 4.8,
-        "averageTimeWatched": 2.89
+        "reach": 8,
+        "totalTimeWatched": 4.9,
+        "averageTimeWatched": 2.91
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
     },
@@ -206,7 +254,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
     },
@@ -221,9 +269,9 @@
         "engagementRate": 3.46,
         "views": 260,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 43.95,
-        "averageTimeWatched": 6.83
+        "reach": 66,
+        "totalTimeWatched": 44.07,
+        "averageTimeWatched": 6.82
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
     },
@@ -256,7 +304,7 @@
         "engagementRate": 3.23,
         "views": 62,
         "shares": 0,
-        "reach": 26,
+        "reach": 62,
         "totalTimeWatched": 6.18,
         "averageTimeWatched": 4.31
       },
@@ -306,7 +354,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       },
       "text_start": "On Venus, one day lasts longer than an entire year \ud83e\udd2f And the Sun rises in the we"
     },
@@ -545,8 +593,8 @@
         "views": 44,
         "shares": 0,
         "reach": 44,
-        "totalTimeWatched": 3.7,
-        "averageTimeWatched": 3.18
+        "totalTimeWatched": 2.08,
+        "averageTimeWatched": 1.79
       },
       "text_start": "This tiny animal can dry out completely and then come back to life \ud83e\udd2f Scientists "
     },
@@ -957,8 +1005,8 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 25,
-        "views": 4
+        "engagementRate": 20,
+        "views": 5
       },
       "text_start": "On the night of December 13 to 14, you could see over 100 shooting stars an hour"
     }
