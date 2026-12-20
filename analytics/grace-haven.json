@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-19T17:16:24+00:00",
+  "updated": "2026-12-20T17:29:51+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -23,18 +23,51 @@
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
-      "sentAt": "2026-12-19T01:05:05.753Z",
-      "link": "https://www.instagram.com/p/DhHGxRbDapN/",
-      "text_start": "Crown of Christmas ✨\nIllustrated Crown Christmas Ornament\n\nMade to order, from $",
+      "sentAt": "2026-12-20T01:05:09.790Z",
+      "link": "https://www.instagram.com/p/DhJrfoBDeAH/",
+      "text_start": "Leave It in Prayer ✨\nDusty Rose Printed Cover Journal\n\nMade to order, from $21.9",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1,
+        "views": 0,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 1
+        "reach": 0
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-20T01:02:43.507Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122120996883543429",
+      "text_start": "Leave It in Prayer ✨\nDusty Rose Printed Cover Journal\n\nMade to order, from $21.9",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-19T01:05:05.753Z",
+      "link": "https://www.instagram.com/p/DhHGxRbDapN/",
+      "text_start": "Crown of Christmas ✨\nIllustrated Crown Christmas Ornament\n\nMade to order, from $",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 33.33,
+        "views": 16,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 3
       }
     },
     {
@@ -60,10 +93,10 @@
       "link": "https://www.instagram.com/p/DhEiNrKiRrV/",
       "text_start": "Steadfast ✨\nRope Cross Christian Crewneck Sweatshirt\n\nMade to order, from $34.99",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 7,
+        "engagementRate": 25,
+        "views": 8,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -82,7 +115,7 @@
         "engagementRate": 0,
         "views": 30,
         "shares": 0,
-        "reach": 0,
+        "reach": 26,
         "totalTimeWatched": 0.65,
         "averageTimeWatched": 1.23
       }
@@ -110,10 +143,10 @@
       "link": "https://www.instagram.com/p/DhB9SAlESXu/",
       "text_start": "The Greatest Gift ✨\nBethlehem Star Christmas Ornament\n\nMade to order, from $12.9",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 9,
+        "engagementRate": 20,
+        "views": 10,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -130,11 +163,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 2,
+        "views": 3,
         "shares": 0,
         "reach": 2,
-        "totalTimeWatched": 0.02,
-        "averageTimeWatched": 0.9
+        "totalTimeWatched": 0.03,
+        "averageTimeWatched": 0.78
       }
     },
     {
@@ -160,10 +193,10 @@
       "link": "https://www.instagram.com/p/Dg_YQiiji8l/",
       "text_start": "Weekend Mode ✨\nSleeping Cat Pullover Hoodie\n\nMade to order, from $39.99. A thoug",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 14,
+        "engagementRate": 14.29,
+        "views": 15,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -227,10 +260,10 @@
       "link": "https://www.instagram.com/p/Dgv9aTxiSnO/",
       "text_start": "The story behind the rope cross ⛰️\n\nWhy a rope and a carabiner? Because anyone w",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 21,
+        "engagementRate": 14.29,
+        "views": 23,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -277,10 +310,10 @@
       "link": "https://www.instagram.com/p/DgvPGY8ibtG/",
       "text_start": "Gifts for the book lover who already owns too many books 📚\n\n(Is that even possib",
       "metrics": {
-        "reactions": 2,
+        "reactions": 3,
         "comments": 0,
-        "engagementRate": 33.33,
-        "views": 23,
+        "engagementRate": 50,
+        "views": 24,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -313,7 +346,7 @@
         "reactions": 1,
         "comments": 0,
         "engagementRate": 16.67,
-        "views": 19,
+        "views": 20,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -363,7 +396,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 13,
+        "views": 14,
         "shares": 0,
         "reach": 11,
         "totalTimeWatched": 0.38,
@@ -377,10 +410,10 @@
       "link": "https://www.instagram.com/p/DgtYn3tINTA/",
       "text_start": "The story behind a sleepy little cat 🐈\n\nWhy a ginger cat curled up inside a slip",
       "metrics": {
-        "reactions": 1,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 16.67,
-        "views": 21,
+        "engagementRate": 33.33,
+        "views": 25,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -430,7 +463,7 @@
         "reactions": 4,
         "comments": 0,
         "engagementRate": 57.14,
-        "views": 35,
+        "views": 39,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -463,7 +496,7 @@
         "reactions": 1,
         "comments": 0,
         "engagementRate": 16.67,
-        "views": 15,
+        "views": 19,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -717,7 +750,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 46,
+        "views": 47,
         "shares": 0,
         "reach": 46,
         "totalTimeWatched": 1.7,

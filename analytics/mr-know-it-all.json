@@ -1,6 +1,6 @@
 {
   "account": "mr-know-it-all",
-  "updated": "2026-12-19T17:16:22+00:00",
+  "updated": "2026-12-20T17:29:50+00:00",
   "channels": [
     {
       "id": "6b157dda5ead0a865d338808",
@@ -23,19 +23,89 @@
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-20T00:32:14.704Z",
+      "link": "https://www.instagram.com/reel/DhJnyQbswP_/",
+      "text_start": "Nintendo was around before Ford made a single car 🎮 And it began with playing ca",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0.38,
+        "views": 876,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 536.08,
+        "averageTimeWatched": 40.66,
+        "reach": 789
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-20T00:31:35.826Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7721177127458032902",
+      "text_start": "Nintendo was around before Ford made a single car 🎮 And it began with playing ca",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 4,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.15,
+        "averageTimeWatched": 2.4
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-19T17:35:34.508Z",
+      "link": "https://www.instagram.com/reel/DhI39CPuyxs/",
+      "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was ",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.9,
+        "views": 124,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 16.9,
+        "averageTimeWatched": 9.3,
+        "reach": 111
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-19T17:33:20.240Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7721069113912708373",
+      "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 58,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 6.25,
+        "averageTimeWatched": 5.29
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
       "sentAt": "2026-12-19T00:33:07.120Z",
       "link": "https://www.instagram.com/reel/DhHDFJdBY3N/",
       "text_start": "Oxford University was teaching students before the Aztecs founded their capital ",
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.65,
-        "views": 175,
+        "engagementRate": 0.64,
+        "views": 177,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.54,
-        "averageTimeWatched": 6.75,
-        "reach": 155
+        "totalTimeWatched": 17.63,
+        "averageTimeWatched": 6.7,
+        "reach": 157
       }
     },
     {
@@ -45,14 +115,14 @@
       "link": "https://tiktok.com/@mr.knowitall_45/video/7720806263625403668",
       "text_start": "Oxford University was teaching students before the Aztecs founded their capital ",
       "metrics": {
-        "reactions": 0,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 11,
+        "engagementRate": 3.08,
+        "views": 65,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.4,
-        "averageTimeWatched": 3.53
+        "totalTimeWatched": 7.8,
+        "averageTimeWatched": 4.69
       }
     },
     {
@@ -78,12 +148,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 110,
+        "views": 111,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 11.74,
-        "averageTimeWatched": 6.58,
-        "reach": 104
+        "totalTimeWatched": 11.76,
+        "averageTimeWatched": 6.53,
+        "reach": 105
       }
     },
     {
@@ -96,11 +166,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 55,
+        "views": 71,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.47,
-        "averageTimeWatched": 2.9
+        "totalTimeWatched": 5.82,
+        "averageTimeWatched": 3.53
       }
     },
     {
@@ -128,14 +198,14 @@
       "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720435010553040149?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su",
       "metrics": {
-        "reactions": 0,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 31,
+        "engagementRate": 2.6,
+        "views": 77,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 2.83,
-        "averageTimeWatched": 4.15
+        "totalTimeWatched": 7.9,
+        "averageTimeWatched": 3.92
       }
     },
     {
@@ -203,7 +273,7 @@
         "engagementRate": 1.67,
         "views": 60,
         "shares": 0,
-        "reach": 0,
+        "reach": 34,
         "totalTimeWatched": 9.93,
         "averageTimeWatched": 6.41
       }
@@ -251,9 +321,9 @@
         "engagementRate": 1.47,
         "views": 68,
         "shares": 0,
-        "reach": 8,
-        "totalTimeWatched": 4.9,
-        "averageTimeWatched": 2.91
+        "reach": 65,
+        "totalTimeWatched": 5,
+        "averageTimeWatched": 2.95
       }
     },
     {
@@ -286,7 +356,7 @@
         "engagementRate": 3.46,
         "views": 260,
         "shares": 0,
-        "reach": 66,
+        "reach": 259,
         "totalTimeWatched": 44.07,
         "averageTimeWatched": 6.82
       }
@@ -331,12 +401,12 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 3.23,
-        "views": 62,
+        "engagementRate": 3.17,
+        "views": 63,
         "shares": 0,
         "reach": 62,
-        "totalTimeWatched": 6.18,
-        "averageTimeWatched": 4.31
+        "totalTimeWatched": 6.22,
+        "averageTimeWatched": 4.29
       }
     },
     {
@@ -351,7 +421,7 @@
         "engagementRate": 4.35,
         "views": 23,
         "shares": 0,
-        "reach": 22,
+        "reach": 23,
         "totalTimeWatched": 3,
         "averageTimeWatched": 4.31
       }
@@ -562,8 +632,8 @@
         "views": 60,
         "shares": 0,
         "reach": 60,
-        "totalTimeWatched": 3.73,
-        "averageTimeWatched": 2.61
+        "totalTimeWatched": 2.53,
+        "averageTimeWatched": 1.77
       }
     },
     {

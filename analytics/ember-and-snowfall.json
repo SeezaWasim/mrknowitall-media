@@ -1,6 +1,6 @@
 {
   "account": "ember-and-snowfall",
-  "updated": "2026-12-19T17:16:20+00:00",
+  "updated": "2026-12-20T17:29:48+00:00",
   "channels": [
     {
       "id": "6b2158d8b77058c040d28b3a",
@@ -33,7 +33,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 5
+        "views": 6
       }
     },
     {
@@ -45,8 +45,8 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 14.29,
-        "views": 7
+        "engagementRate": 12.5,
+        "views": 8
       }
     }
   ]
