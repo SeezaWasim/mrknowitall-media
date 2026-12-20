@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-19T19:10:10.012079+00:00",
+  "updated": "2026-12-20T09:28:57.572549+00:00",
   "posts": [
+    {
+      "pack": "20261216-01-nintendo-older-than-ford",
+      "service": "instagram",
+      "sentAt": "2026-12-20T00:32:14.704Z",
+      "link": "https://www.instagram.com/reel/DhJnyQbswP_/",
+      "metrics": {},
+      "text_start": "Nintendo was around before Ford made a single car \ud83c\udfae And it began with playing ca"
+    },
+    {
+      "pack": "20261216-01-nintendo-older-than-ford",
+      "service": "tiktok",
+      "sentAt": "2026-12-20T00:31:35.826Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7721177127458032902",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 4,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.15,
+        "averageTimeWatched": 2.4
+      },
+      "text_start": "Nintendo was around before Ford made a single car \ud83c\udfae And it began with playing ca"
+    },
     {
       "pack": "20261216-00-mammoths-and-pyramids",
       "service": "instagram",
       "sentAt": "2026-12-19T17:35:34.508Z",
       "link": "https://www.instagram.com/reel/DhI39CPuyxs/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 58,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 4.81,
+        "averageTimeWatched": 7.6,
+        "reach": 40
+      },
       "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was "
     },
     {
@@ -18,11 +53,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 58,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 6.25,
+        "averageTimeWatched": 5.29
       },
       "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was "
     },
@@ -34,13 +69,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.65,
-        "views": 175,
+        "engagementRate": 0.64,
+        "views": 176,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.54,
-        "averageTimeWatched": 6.75,
-        "reach": 155
+        "totalTimeWatched": 17.61,
+        "averageTimeWatched": 6.73,
+        "reach": 156
       },
       "text_start": "Oxford University was teaching students before the Aztecs founded their capital "
     },
@@ -63,14 +98,14 @@
       "sentAt": "2026-12-19T00:32:28.446Z",
       "link": "https://tiktok.com/@mr.knowitall_45/video/7720806263625403668",
       "metrics": {
-        "reactions": 0,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 11,
+        "engagementRate": 3.08,
+        "views": 65,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.4,
-        "averageTimeWatched": 3.53
+        "totalTimeWatched": 7.8,
+        "averageTimeWatched": 4.69
       },
       "text_start": "Oxford University was teaching students before the Aztecs founded their capital "
     },
@@ -83,12 +118,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 110,
+        "views": 111,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 11.74,
-        "averageTimeWatched": 6.58,
-        "reach": 104
+        "totalTimeWatched": 11.76,
+        "averageTimeWatched": 6.53,
+        "reach": 105
       },
       "text_start": "Saturn is so light for its size that it would float in water \ud83e\ude90 You'd just need a"
     },
@@ -101,11 +136,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 55,
+        "views": 71,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.47,
-        "averageTimeWatched": 2.9
+        "totalTimeWatched": 5.82,
+        "averageTimeWatched": 3.53
       },
       "text_start": "Saturn is so light for its size that it would float in water \ud83e\ude90 You'd just need a"
     },
@@ -133,14 +168,14 @@
       "sentAt": "2026-12-18T00:32:43.280Z",
       "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720435010553040149?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
-        "reactions": 0,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 31,
+        "engagementRate": 2.6,
+        "views": 77,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 2.83,
-        "averageTimeWatched": 4.15
+        "totalTimeWatched": 7.9,
+        "averageTimeWatched": 3.92
       },
       "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su"
     },
@@ -221,7 +256,7 @@
         "engagementRate": 1.67,
         "views": 60,
         "shares": 0,
-        "reach": 0,
+        "reach": 34,
         "totalTimeWatched": 9.93,
         "averageTimeWatched": 6.41
       },
@@ -256,9 +291,9 @@
         "engagementRate": 1.47,
         "views": 68,
         "shares": 0,
-        "reach": 8,
-        "totalTimeWatched": 4.9,
-        "averageTimeWatched": 2.91
+        "reach": 65,
+        "totalTimeWatched": 5,
+        "averageTimeWatched": 2.95
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
     },
@@ -304,7 +339,7 @@
         "engagementRate": 3.46,
         "views": 260,
         "shares": 0,
-        "reach": 66,
+        "reach": 259,
         "totalTimeWatched": 44.07,
         "averageTimeWatched": 6.82
       },
@@ -336,12 +371,12 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 3.23,
-        "views": 62,
+        "engagementRate": 3.17,
+        "views": 63,
         "shares": 0,
         "reach": 62,
-        "totalTimeWatched": 6.18,
-        "averageTimeWatched": 4.31
+        "totalTimeWatched": 6.22,
+        "averageTimeWatched": 4.29
       },
       "text_start": "NASA's six-ton Jupiter probe just whipped past Earth to steal some speed \ud83d\ude80 And i"
     },
@@ -374,7 +409,7 @@
         "engagementRate": 4.35,
         "views": 23,
         "shares": 0,
-        "reach": 22,
+        "reach": 23,
         "totalTimeWatched": 3,
         "averageTimeWatched": 4.31
       },
@@ -580,8 +615,8 @@
         "views": 60,
         "shares": 0,
         "reach": 60,
-        "totalTimeWatched": 3.73,
-        "averageTimeWatched": 2.61
+        "totalTimeWatched": 2.53,
+        "averageTimeWatched": 1.77
       },
       "text_start": "Winter begins on December 21st, but Earth is almost as close to the Sun as it ev"
     },

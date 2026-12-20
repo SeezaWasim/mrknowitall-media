@@ -319,6 +319,27 @@
         "youtube": "6b26502e87352906be142389",
         "instagram": "6b26502e26775268ff4004e8"
       }
+    },
+    {
+      "slot": "2026-12-23T17:30:00.000Z",
+      "pack": "20261216-08-taller-in-the-morning",
+      "repo_path": "v/20261216-08-taller-in-the-morning.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-08-taller-in-the-morning.mp4",
+      "post_ids": {
+        "tiktok": "6b27a1e5425e7504c49576e5",
+        "instagram": "6b27a1e5544619e160f96ba6"
+      }
+    },
+    {
+      "slot": "2026-12-24T00:30:00.000Z",
+      "pack": "20261216-09-pando-one-tree-forest",
+      "repo_path": "v/20261216-09-pando-one-tree-forest.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-09-pando-one-tree-forest.mp4",
+      "post_ids": {
+        "tiktok": "6b27a445544619e160fa5c6b",
+        "youtube": "6b27a446425e7504c4963601",
+        "instagram": "6b27a446ba690c34a1361cd1"
+      }
     }
   ],
   "tries": {
@@ -326,5 +347,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-19T19:10:10.013382+00:00"
+  "last_sync": "2026-12-20T09:28:57.574224+00:00"
 }
