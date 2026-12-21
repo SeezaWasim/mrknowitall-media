@@ -1,6 +1,6 @@
 {
   "account": "ember-and-snowfall",
-  "updated": "2026-12-20T17:29:48+00:00",
+  "updated": "2026-12-21T21:16:46+00:00",
   "channels": [
     {
       "id": "6b2158d8b77058c040d28b3a",
@@ -13,9 +13,9 @@
     {
       "service": "youtube",
       "channelId": "6b2158d8b77058c040d28b3a",
-      "sentAt": "2026-12-19T00:02:48.794Z",
-      "link": "https://www.youtube.com/watch?v=Dim3a8-it8I",
-      "text_start": "Settle into a cozy Christmas fireplace with soft Christmas music playing in the ",
+      "sentAt": "2026-12-21T00:02:31.660Z",
+      "link": "https://www.youtube.com/watch?v=jneKcKltBZ8",
+      "text_start": "Wind down on a quiet Christmas night: a cozy snowy window and calm Christmas mus",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -26,14 +26,27 @@
     {
       "service": "youtube",
       "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-19T00:02:48.794Z",
+      "link": "https://www.youtube.com/watch?v=Dim3a8-it8I",
+      "text_start": "Settle into a cozy Christmas fireplace with soft Christmas music playing in the ",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 19.05,
+        "views": 21
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
       "sentAt": "2026-12-18T00:02:11.028Z",
       "link": "https://www.youtube.com/watch?v=rpBmVd_hcTc",
       "text_start": "Wind down on a quiet Christmas night: a cozy christmas tree and calm Christmas m",
       "metrics": {
-        "reactions": 0,
+        "reactions": 4,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 6
+        "engagementRate": 16.67,
+        "views": 24
       }
     },
     {
@@ -43,10 +56,10 @@
       "link": "https://www.youtube.com/watch?v=iSig9dDxx7Y",
       "text_start": "A cozy Christmas fireplace to keep you company while you study, work or read, wi",
       "metrics": {
-        "reactions": 1,
+        "reactions": 5,
         "comments": 0,
-        "engagementRate": 12.5,
-        "views": 8
+        "engagementRate": 21.74,
+        "views": 23
       }
     }
   ]

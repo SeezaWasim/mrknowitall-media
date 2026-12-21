@@ -1,25 +1,30 @@
 {
-  "updated": "2026-12-20T17:29:44+00:00",
+  "updated": "2026-12-21T21:16:43+00:00",
   "profiles": {
     "youtube-ember-and-snowfall": {
       "url": "https://www.youtube.com/@EmberandSnowfall/videos",
       "followers": null,
-      "videos_listed": 3,
+      "videos_listed": 4,
       "views_listed": 18,
       "videos": [
         {
+          "title": "Fall Asleep by the Snowy Window 🎄 Peaceful Christmas Ambience",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=jneKcKltBZ8"
+        },
+        {
           "title": "Christmas Fireplace Ambience ✨ Soft Christmas Songs to Relax",
-          "views": 4,
+          "views": 1,
           "url": "https://www.youtube.com/watch?v=Dim3a8-it8I"
         },
         {
           "title": "Cozy Christmas Night Ambience 🌙 Christmas Tree & Soft Christmas Music",
-          "views": 6,
+          "views": 7,
           "url": "https://www.youtube.com/watch?v=rpBmVd_hcTc"
         },
         {
           "title": "Cozy Christmas Study Ambience 📚 Fireplace with Christmas Music",
-          "views": 8,
+          "views": 10,
           "url": "https://www.youtube.com/watch?v=iSig9dDxx7Y"
         }
       ]
@@ -27,9 +32,14 @@
     "youtube-mr-know-it-all": {
       "url": "https://www.youtube.com/@Mr.KnowItAll-j2x/shorts",
       "followers": null,
-      "videos_listed": 19,
+      "videos_listed": 20,
       "views_listed": 0,
       "videos": [
+        {
+          "title": "There Are More Chess Games Than Atoms in the Universe ♟️ #Shorts",
+          "views": null,
+          "url": "https://www.youtube.com/shorts/XdYMbToqSY8"
+        },
         {
           "title": "Oxford Is Older Than the Aztec Empire 🏛️ #Shorts",
           "views": null,

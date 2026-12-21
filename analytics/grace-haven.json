@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-20T17:29:51+00:00",
+  "updated": "2026-12-21T21:16:49+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -23,9 +23,9 @@
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
-      "sentAt": "2026-12-20T01:05:09.790Z",
-      "link": "https://www.instagram.com/p/DhJrfoBDeAH/",
-      "text_start": "Leave It in Prayer ✨\nDusty Rose Printed Cover Journal\n\nMade to order, from $21.9",
+      "sentAt": "2026-12-21T18:18:39.629Z",
+      "link": "https://www.instagram.com/p/DhOGIsPo5sN/",
+      "text_start": "Just in for Christmas ✨\n\n• The Greatest Gift (from $12.99)\n• Crown of Christmas ",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -40,6 +40,72 @@
     {
       "service": "facebook",
       "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-21T18:07:12.381Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122121414123543429",
+      "text_start": "Just in for Christmas ✨\n\n• The Greatest Gift (from $12.99)\n• Crown of Christmas ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-21T01:06:21.066Z",
+      "link": "https://www.instagram.com/p/DhMQaaNFL7E/",
+      "text_start": "Winter Mittens and Poinsettia Christmas Sweatshirt ✨\n\nMade to order, from $34.99",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 8,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 2
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-21T01:03:10.797Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122121238155543429",
+      "text_start": "Winter Mittens and Poinsettia Christmas Sweatshirt ✨\n\nMade to order, from $34.99",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-20T01:05:09.790Z",
+      "link": "https://www.instagram.com/p/DhJrfoBDeAH/",
+      "text_start": "Leave It in Prayer ✨\nDusty Rose Printed Cover Journal\n\nMade to order, from $21.9",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 40,
+        "views": 17,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 5
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
       "sentAt": "2026-12-20T01:02:43.507Z",
       "link": "https://www.facebook.com/122117057739543429/posts/122120996883543429",
       "text_start": "Leave It in Prayer ✨\nDusty Rose Printed Cover Journal\n\nMade to order, from $21.9",
@@ -47,8 +113,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 2,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -80,8 +146,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 1,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -96,7 +162,7 @@
         "reactions": 1,
         "comments": 0,
         "engagementRate": 25,
-        "views": 8,
+        "views": 9,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -115,7 +181,7 @@
         "engagementRate": 0,
         "views": 30,
         "shares": 0,
-        "reach": 26,
+        "reach": 28,
         "totalTimeWatched": 0.65,
         "averageTimeWatched": 1.23
       }
@@ -130,8 +196,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 1,
-        "reach": 1,
+        "impressions": 2,
+        "reach": 2,
         "shares": 0,
         "clicks": 0
       }
@@ -400,7 +466,7 @@
         "shares": 0,
         "reach": 11,
         "totalTimeWatched": 0.38,
-        "averageTimeWatched": 1.77
+        "averageTimeWatched": 1.64
       }
     },
     {
@@ -446,7 +512,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 72,
+        "views": 73,
         "shares": 0,
         "reach": 68,
         "totalTimeWatched": 2.15,
@@ -753,8 +819,8 @@
         "views": 47,
         "shares": 0,
         "reach": 46,
-        "totalTimeWatched": 1.7,
-        "averageTimeWatched": 1.92
+        "totalTimeWatched": 1.73,
+        "averageTimeWatched": 1.93
       }
     },
     {

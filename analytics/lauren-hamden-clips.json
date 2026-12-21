@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-20T17:29:49+00:00",
+  "updated": "2026-12-21T21:16:47+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -18,8 +18,21 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 5,
+  "scheduled_posts": 4,
   "posts": [
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-21T17:09:14.918Z",
+      "link": "https://www.youtube.com/shorts/_l0wzWU41y0",
+      "text_start": "Realizing your abandoned car doesn't respawn 💀 Did you know GTA 6 saves your aba",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "youtube",
       "channelId": "6b1304598541f09ecb47434e",
@@ -40,15 +53,15 @@
       "link": "https://www.instagram.com/reel/DhLLurmOY6n/",
       "text_start": "Driving across the entire map by mistake 📍 Do you always miss your map markers t",
       "metrics": {
-        "reactions": 0,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 80,
+        "engagementRate": 1.82,
+        "views": 124,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0,
-        "reach": 0
+        "totalTimeWatched": 17.7,
+        "averageTimeWatched": 9.48,
+        "reach": 110
       }
     },
     {
@@ -58,14 +71,14 @@
       "link": "https://tiktok.com/@gta6clips.luxdrop/video/7721402091557702925",
       "text_start": "Driving across the entire map by mistake 📍 Do you always miss your map markers t",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 1,
+        "views": 100,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 13.05,
+        "averageTimeWatched": 7.83
       }
     },
     {
@@ -75,15 +88,15 @@
       "link": "https://www.instagram.com/reel/DhK98dahUob/",
       "text_start": "Failing to reverse a massive semi truck 🤦‍♀️ Can you actually back up a trailer ",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 1,
+        "engagementRate": 20,
+        "views": 6,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 0.73,
-        "averageTimeWatched": 21.94,
-        "reach": 1
+        "totalTimeWatched": 0.93,
+        "averageTimeWatched": 11.14,
+        "reach": 5
       }
     },
     {
@@ -93,14 +106,14 @@
       "link": "https://tiktok.com/@gta6clips.luxdrop/video/7721370979376581902",
       "text_start": "Failing to reverse a massive semi truck 🤦‍♀️ Can you actually back up a trailer ",
       "metrics": {
-        "reactions": 0,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 2.3,
+        "views": 87,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 10.87,
+        "averageTimeWatched": 7.01
       }
     },
     {
@@ -130,12 +143,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.08,
-        "views": 93,
+        "engagementRate": 1.04,
+        "views": 96,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 18.08,
-        "averageTimeWatched": 11.07
+        "reach": 93,
+        "totalTimeWatched": 18.95,
+        "averageTimeWatched": 11.27
       }
     },
     {
@@ -148,11 +161,11 @@
         "reactions": 1,
         "comments": 0,
         "engagementRate": 0.83,
-        "views": 138,
+        "views": 139,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 14.59,
-        "averageTimeWatched": 7.29,
+        "totalTimeWatched": 14.63,
+        "averageTimeWatched": 7.26,
         "reach": 121
       }
     },
@@ -165,12 +178,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.97,
-        "views": 103,
+        "engagementRate": 0.94,
+        "views": 106,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 15.52,
-        "averageTimeWatched": 8.63
+        "reach": 100,
+        "totalTimeWatched": 15.77,
+        "averageTimeWatched": 8.53
       }
     },
     {
@@ -183,11 +196,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 106,
+        "views": 110,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 14.78,
-        "averageTimeWatched": 8.29
+        "reach": 97,
+        "totalTimeWatched": 14.9,
+        "averageTimeWatched": 8.06
       }
     },
     {
@@ -199,13 +212,13 @@
       "metrics": {
         "reactions": 10,
         "comments": 0,
-        "engagementRate": 8.33,
-        "views": 132,
+        "engagementRate": 8.26,
+        "views": 133,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 21.93,
-        "averageTimeWatched": 10.88,
-        "reach": 120
+        "totalTimeWatched": 22.05,
+        "averageTimeWatched": 10.84,
+        "reach": 121
       }
     },
     {
@@ -220,7 +233,7 @@
         "engagementRate": 0,
         "views": 97,
         "shares": 0,
-        "reach": 92,
+        "reach": 94,
         "totalTimeWatched": 15.88,
         "averageTimeWatched": 9.35
       }
@@ -265,12 +278,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.01,
-        "views": 99,
+        "engagementRate": 0.99,
+        "views": 101,
         "shares": 0,
-        "reach": 93,
-        "totalTimeWatched": 9.68,
-        "averageTimeWatched": 5.7
+        "reach": 94,
+        "totalTimeWatched": 10.1,
+        "averageTimeWatched": 5.89
       }
     },
     {
@@ -300,12 +313,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.92,
-        "views": 109,
+        "engagementRate": 0.91,
+        "views": 110,
         "shares": 0,
         "reach": 105,
-        "totalTimeWatched": 15.4,
-        "averageTimeWatched": 7.97
+        "totalTimeWatched": 15.57,
+        "averageTimeWatched": 7.99
       }
     },
     {
@@ -321,8 +334,8 @@
         "views": 82,
         "shares": 0,
         "reach": 71,
-        "totalTimeWatched": 9.17,
-        "averageTimeWatched": 6.55
+        "totalTimeWatched": 8.73,
+        "averageTimeWatched": 6.16
       }
     },
     {
@@ -337,9 +350,9 @@
         "engagementRate": 0,
         "views": 96,
         "shares": 0,
-        "reach": 87,
+        "reach": 88,
         "totalTimeWatched": 15.1,
-        "averageTimeWatched": 8.71
+        "averageTimeWatched": 8.63
       }
     },
     {
@@ -431,7 +444,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 138,
+        "views": 139,
         "shares": 0,
         "reach": 132,
         "totalTimeWatched": 22.1,
@@ -513,12 +526,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.6,
-        "views": 167,
+        "engagementRate": 0.57,
+        "views": 175,
         "shares": 0,
         "reach": 150,
-        "totalTimeWatched": 30.9,
-        "averageTimeWatched": 10.59
+        "totalTimeWatched": 30.93,
+        "averageTimeWatched": 10.49
       }
     },
     {
@@ -746,7 +759,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 99,
+        "views": 101,
         "shares": 0,
         "reach": 89,
         "totalTimeWatched": 24.6,
