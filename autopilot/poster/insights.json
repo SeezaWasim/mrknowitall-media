@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-20T19:23:26.395118+00:00",
+  "updated": "2026-12-21T10:44:06.867535+00:00",
   "posts": [
+    {
+      "pack": "20261216-03-more-chess-games-than-atoms",
+      "service": "instagram",
+      "sentAt": "2026-12-21T00:32:38.229Z",
+      "link": "https://www.instagram.com/reel/DhMMoHBhBTE/",
+      "metrics": {},
+      "text_start": "A board with just 64 squares beats the entire universe \u265f\ufe0f The numbers are wild.\n"
+    },
+    {
+      "pack": "20261216-03-more-chess-games-than-atoms",
+      "service": "tiktok",
+      "sentAt": "2026-12-21T00:31:51.362Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7721548214087847176",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "A board with just 64 squares beats the entire universe \u265f\ufe0f The numbers are wild.\n"
+    },
+    {
+      "pack": "20261216-03-more-chess-games-than-atoms",
+      "service": "youtube",
+      "sentAt": "2026-12-21T00:31:13.986Z",
+      "link": "https://www.youtube.com/shorts/XdYMbToqSY8",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      },
+      "text_start": "A board with just 64 squares beats the entire universe \u265f\ufe0f The numbers are wild.\n"
+    },
     {
       "pack": "20261216-02-christmas-supermoon-closest-since-2018",
       "service": "instagram",
@@ -28,11 +66,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 33,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 1.72,
+        "averageTimeWatched": 2.25
       },
       "text_start": "The closest full moon since 2018 is almost here \ud83c\udf15 Look up on December 23.\n\n\ud83d\udcac Wil"
     },
@@ -60,14 +98,14 @@
       "sentAt": "2026-12-20T00:31:35.826Z",
       "link": "https://tiktok.com/@mr.knowitall_45/video/7721177127458032902",
       "metrics": {
-        "reactions": 0,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 4,
+        "engagementRate": 2.56,
+        "views": 78,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.15,
-        "averageTimeWatched": 2.4
+        "totalTimeWatched": 7.98,
+        "averageTimeWatched": 4.8
       },
       "text_start": "Nintendo was around before Ford made a single car \ud83c\udfae And it began with playing ca"
     },
@@ -98,11 +136,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 58,
+        "views": 77,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 6.25,
-        "averageTimeWatched": 5.29
+        "totalTimeWatched": 9.38,
+        "averageTimeWatched": 5.87
       },
       "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was "
     },
@@ -183,7 +221,7 @@
         "engagementRate": 0,
         "views": 71,
         "shares": 0,
-        "reach": 0,
+        "reach": 46,
         "totalTimeWatched": 5.82,
         "averageTimeWatched": 3.53
       },
@@ -218,7 +256,7 @@
         "engagementRate": 2.6,
         "views": 77,
         "shares": 0,
-        "reach": 0,
+        "reach": 26,
         "totalTimeWatched": 7.9,
         "averageTimeWatched": 3.92
       },
@@ -253,7 +291,7 @@
         "engagementRate": 0,
         "views": 72,
         "shares": 0,
-        "reach": 16,
+        "reach": 72,
         "totalTimeWatched": 9.97,
         "averageTimeWatched": 6.17
       },
@@ -298,12 +336,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.67,
-        "views": 60,
+        "engagementRate": 1.64,
+        "views": 61,
         "shares": 0,
-        "reach": 34,
-        "totalTimeWatched": 9.93,
-        "averageTimeWatched": 6.41
+        "reach": 60,
+        "totalTimeWatched": 9.95,
+        "averageTimeWatched": 6.35
       },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
     },
@@ -333,12 +371,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.47,
-        "views": 68,
+        "engagementRate": 1.45,
+        "views": 69,
         "shares": 0,
-        "reach": 65,
-        "totalTimeWatched": 5,
-        "averageTimeWatched": 2.95
+        "reach": 68,
+        "totalTimeWatched": 5.02,
+        "averageTimeWatched": 2.93
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
     },

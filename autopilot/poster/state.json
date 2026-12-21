@@ -340,6 +340,27 @@
         "youtube": "6b27a446425e7504c4963601",
         "instagram": "6b27a446ba690c34a1361cd1"
       }
+    },
+    {
+      "slot": "2026-12-24T17:30:00.000Z",
+      "pack": "20261216-10-moon-footprints-last",
+      "repo_path": "v/20261216-10-moon-footprints-last.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-10-moon-footprints-last.mp4",
+      "post_ids": {
+        "tiktok": "6b29051921e861b85b24ec9b",
+        "instagram": "6b29051918b726ae31c951fa"
+      }
+    },
+    {
+      "slot": "2026-12-25T00:30:00.000Z",
+      "pack": "20261216-11-flamingos-pink-food",
+      "repo_path": "v/20261216-11-flamingos-pink-food.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-11-flamingos-pink-food.mp4",
+      "post_ids": {
+        "tiktok": "6b2907d3815e6951b49094c7",
+        "youtube": "6b2907d4e04394097d66a3b3",
+        "instagram": "6b2907d4152e6e42663452a2"
+      }
     }
   ],
   "tries": {
@@ -347,5 +368,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-20T19:23:26.396118+00:00"
+  "last_sync": "2026-12-21T10:44:06.869177+00:00"
 }
