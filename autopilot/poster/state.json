@@ -244,7 +244,8 @@
       "post_ids": {
         "tiktok": "6b22a241c27ef10def9058f0",
         "instagram": "6b22a24366e21c629ae9ae15"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-20T00:30:00.000Z",
@@ -368,5 +369,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-21T10:44:06.869177+00:00"
+  "last_sync": "2026-12-21T22:40:53.213368+00:00"
 }
