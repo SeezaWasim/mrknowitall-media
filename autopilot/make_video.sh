@@ -60,24 +60,42 @@ rm -f "$BASE"
 
 # Hook title shown big for the first 3 seconds (from the pack's "hook_text").
 HOOKFILE="${OUT%.mp4}.hook.txt"
-uv run python - "$PACK" "$HOOKFILE" <<'PY'
+RECAPFILE="${OUT%.mp4}.recap.txt"
+VSFILE="${OUT%.mp4}.vs.txt"
+uv run python - "$PACK" "$HOOKFILE" "$RECAPFILE" "$VSFILE" <<'PY'
 import json, sys, textwrap
-hook = json.load(open(sys.argv[1])).get("hook_text", "").strip().upper()
+pack = json.load(open(sys.argv[1]))
+hook = pack.get("hook_text", "").strip().upper()
 open(sys.argv[2], "w").write("\n".join(textwrap.wrap(hook, 16)) if hook else "")
+# "versus": the two dates/numbers being compared (e.g. "1886 VS 1889"), shown big with the hook
+open(sys.argv[4], "w").write(pack.get("versus", "").strip().upper())
+# "recap_text": saveable recap card for the last 2.5 seconds (fact, number, date) + SAVE THIS
+recap = [l.strip().upper() for l in pack.get("recap_text", "").split("\n") if l.strip()]
+recap = [w for l in recap for w in textwrap.wrap(l, 20)]
+open(sys.argv[3], "w").write("\n".join(recap + ["", "SAVE THIS"]) if recap else "")
 PY
 FONT="$HERE/MoneyPrinterTurbo/resource/fonts/BeVietnamPro-Bold.ttf"
 HOOKF=""
 if [ -s "$HOOKFILE" ]; then
   HOOKF=",drawtext=fontfile='$FONT':textfile='$HOOKFILE':fontsize=88:fontcolor=0x1A2657:line_spacing=12:box=1:boxcolor=0xFDC017:boxborderw=36:x=(w-text_w)/2:y=HOOKY:enable='lt(t,3)'"
 fi
-# Brand end card for the last 2.5 seconds (text in footage/endcard.txt).
+if [ -s "$VSFILE" ]; then
+  HOOKF="$HOOKF,drawtext=fontfile='$FONT':textfile='$VSFILE':fontsize=110:fontcolor=0xFFFFFF:box=1:boxcolor=0xD62828:boxborderw=30:x=(w-text_w)/2:y=VSY:enable='lt(t,3)'"
+fi
+# split screen: hook centred in the gameplay half, or near its top when the versus line sits below it
+SPLIT_HOOKY="(840-text_h)/2"; [ -s "$VSFILE" ] && SPLIT_HOOKY=90
+# End card for the last 2.5 seconds: the pack's recap card ("recap_text" + SAVE THIS), centred on
+# the whole frame; packs without one get the brand card (text in footage/endcard.txt).
 ENDF=""
 DUR="$("$FF" -i "$RAW" 2>&1 | awk -F'[:, ]+' '/Duration/{printf "%.2f", $3*3600+$4*60+$5; exit}' || true)"
-if [ -s "$HERE/footage/endcard.txt" ] && [ -n "$DUR" ]; then
+if [ -s "$RECAPFILE" ] && [ -n "$DUR" ]; then
+  ENDF=",drawtext=fontfile='$FONT':textfile='$RECAPFILE':fontsize=74:fontcolor=0xFFFFFF:line_spacing=18:box=1:boxcolor=0x1A2657:boxborderw=44:x=(w-text_w)/2:y=(h-text_h)/2:enable='gte(t,$(awk -v d="$DUR" 'BEGIN{printf "%.2f", d-2.5}'))'"
+elif [ -s "$HERE/footage/endcard.txt" ] && [ -n "$DUR" ]; then
   ENDF=",drawtext=fontfile='$FONT':textfile='$HERE/footage/endcard.txt':fontsize=62:fontcolor=0xFFFFFF:line_spacing=14:box=1:boxcolor=0x1A2657:boxborderw=36:x=(w-text_w)/2:y=HOOKY:enable='gte(t,$(awk -v d="$DUR" 'BEGIN{printf "%.2f", d-2.5}'))'"
 fi
 
-# 3. Gameplay: a random clip from gameplay/ (or gameplay.mp4), starting at a random point.
+# 3. Gameplay: a random clip (game HUD cropped off: the mission text at the bottom, the minimap and
+#    the wanted stars at the edges, so nothing on top competes with the fact) from gameplay/ (or gameplay.mp4), starting at a random point.
 GP=""
 if [ -z "${NO_GAMEPLAY:-}" ] && [ -d "$HERE/gameplay" ]; then
   GP="$(ls "$HERE"/gameplay/*.mp4 2>/dev/null | awk 'BEGIN{srand()} {a[NR]=$0} END{if(NR) print a[int(rand()*NR)+1]}')"
@@ -90,7 +108,7 @@ if [ -n "$GP" ]; then
   OFF=0; [ "${GDUR:-0}" -gt 180 ] && OFF=$(( RANDOM % (GDUR - 120) ))
   for TRY in 1 2; do
     if "$FF" -v error -y -i "$RAW" -ss "$OFF" -stream_loop -1 -i "$GP" -filter_complex \
-    "[0:v]scale=1080:1080,setsar=1[story];[1:v]scale=1080:840:force_original_aspect_ratio=increase,crop=1080:840,setsar=1[game];[game][story]vstack=inputs=2${HOOKF//HOOKY/(840-text_h)/2}${ENDF//HOOKY/(840-text_h)/2},format=yuv420p[v]" \
+    "[0:v]scale=1080:1080,setsar=1[story];[1:v]crop=iw:ih*0.78:0:ih*0.06,scale=1080:840:force_original_aspect_ratio=increase,crop=1080:840,setsar=1[game];[game][story]vstack=inputs=2$(H="${HOOKF//HOOKY/$SPLIT_HOOKY}"; echo "${H//VSY/840-text_h-60}")${ENDF//HOOKY/(840-text_h)/2},format=yuv420p[v]" \
     -map "[v]" -map 0:a -shortest -c:v libx264 -preset veryfast -crf 20 -c:a aac -b:a 192k "$BASE"; then break; fi
     echo ">> text overlays not supported here - making the video without them"; HOOKF=""; ENDF=""
   done
@@ -99,7 +117,7 @@ else
   LAYOUT=full
   for TRY in 1 2; do
     if "$FF" -v error -y -i "$RAW" -filter_complex \
-    "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=20[bg];[0:v]scale=1080:1080[fg];[bg][fg]overlay=0:420${HOOKF//HOOKY/(420-text_h)/2}${ENDF//HOOKY/(420-text_h)/2},format=yuv420p[v]" \
+    "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=20[bg];[0:v]scale=1080:1080[fg];[bg][fg]overlay=0:420$(H="${HOOKF//HOOKY/(420-text_h)/2}"; echo "${H//VSY/500}")${ENDF//HOOKY/(420-text_h)/2},format=yuv420p[v]" \
     -map "[v]" -map 0:a -c:v libx264 -preset veryfast -crf 20 -c:a aac -b:a 192k "$BASE"; then break; fi
     echo ">> text overlays not supported here - making the video without them"; HOOKF=""; ENDF=""
   done
@@ -115,6 +133,6 @@ if [ -f "$HERE/mascot/talking_mascot.py" ]; then
 else
   mv "$BASE" "$OUT"
 fi
-rm -f "$CLIPS" "$HOOKFILE"
+rm -f "$CLIPS" "$HOOKFILE" "$RECAPFILE" "$VSFILE"
 [ -n "${KEEP_RAW:-}" ] || rm -f "$RAW"
 echo "VIDEO_DONE $OUT"

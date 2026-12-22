@@ -198,9 +198,13 @@ def buffer_create(key, inp):
     return res["post"]
 
 
-TAGLINE = "🧠 Be the smart one in your group. Follow for a new one every day."
+TAGLINE = "🧠 Be the smart one in your group. Follow for 2 facts a day, under a minute."
+SAVE_LINE = "🔖 Save this so you can drop it on your friends later."
 PLATFORMS = ("instagram", "youtube", "tiktok")
 YT_SEPARATE = os.environ.get("YT_SEPARATE", "1") != "0"  # separate no-gameplay cut for YouTube
+# 7-day test (Muse review, Dec 22): every platform gets the full-screen cut (no gameplay) for slots
+# before this date (US Central). Compare median plays with the split-screen median (136) after it.
+FULLSCREEN_TEST_UNTIL = dt.date.fromisoformat(os.environ.get("FULLSCREEN_TEST_UNTIL", "2027-01-02"))
 
 
 def find_pack(name):
@@ -222,6 +226,8 @@ def build_caption(pack, platform):
     parts = [hook]
     if pack.get("comment_prompt"):
         parts.append("💬 " + pack["comment_prompt"])
+    if platform in ("instagram", "tiktok"):
+        parts.append(SAVE_LINE)
     if platform == "youtube":
         if kw:
             parts.append("In this Short: " + ", ".join(kw) + ".")
@@ -261,9 +267,27 @@ def create_one(key, ch, pack, video_url, slot):
     md = platform_metadata(pack, ch["service"])
     if md:
         inp["metadata"] = md
+    # Pin the two-choice question as the first comment on Instagram (a paid Buffer feature: if the
+    # plan refuses it, post without it for the rest of this run; FIRST_COMMENT=0 turns it off).
+    if ch["service"] == "instagram" and pack.get("comment_prompt") and FIRST_COMMENT["on"]:
+        inp["metadata"]["instagram"]["firstComment"] = pack["comment_prompt"]
+        try:
+            post = buffer_create(key, inp)
+            log(f"   scheduled on {ch['service']} for {slot.astimezone(TZ):%a %b %d %I:%M %p} CT "
+                f"with first comment (post {post['id']})")
+            return post["id"]
+        except BufferFull:
+            raise
+        except Exception as e:
+            log(f"   Buffer refused the first comment ({str(e)[:160]}) - posting without it")
+            FIRST_COMMENT["on"] = False
+            del inp["metadata"]["instagram"]["firstComment"]
     post = buffer_create(key, inp)
     log(f"   scheduled on {ch['service']} for {slot.astimezone(TZ):%a %b %d %I:%M %p} CT (post {post['id']})")
     return post["id"]
+
+
+FIRST_COMMENT = {"on": os.environ.get("FIRST_COMMENT", "1") != "0"}
 
 
 def schedule_posts(key, channels, pack, video_url, slot, urls=None):
@@ -419,6 +443,19 @@ def main():
             break
         pack_path = packs.pop(0)
         pack = json.loads(pack_path.read_text())
+        # date-bound packs (e.g. a meteor shower) carry "post_by": skip them once that date has passed
+        while pack.get("post_by") and slot.astimezone(TZ).date() > dt.date.fromisoformat(pack["post_by"]):
+            log(f"{pack_path.stem} had to post by {pack['post_by']} - too late, moving it to queue/failed.")
+            if not args.dry_run:
+                shutil.move(str(pack_path), FAILED / pack_path.name)
+            if not packs:
+                pack = None
+                break
+            pack_path = packs.pop(0)
+            pack = json.loads(pack_path.read_text())
+        if pack is None:
+            log("Queue is empty - waiting for new topic packs.")
+            break
         name = pack_path.stem
         log(f"Slot {slot.astimezone(TZ):%a %b %d %I:%M %p} CT <- {name}: {pack['youtube_title']}")
         if args.dry_run:
@@ -426,14 +463,18 @@ def main():
         try:
             mp4 = (ROOT / pack["video"]) if pack.get("video") else (MADE / f"{name}.mp4")
             raw = mp4.with_name(mp4.stem + ".raw.mp4")
+            fullscreen = slot.astimezone(TZ).date() < FULLSCREEN_TEST_UNTIL
             if not mp4.exists():
-                log("   making video (5-15 min)...")
+                log(f"   making video ({'full-screen test' if fullscreen else 'split screen'}, 5-15 min)...")
+                env = {**os.environ, "KEEP_RAW": "1"}
+                if fullscreen:
+                    env["NO_GAMEPLAY"] = "1"
                 subprocess.run(["bash", str(ROOT / "make_video.sh"), str(pack_path), str(mp4)], check=True,
-                               env={**os.environ, "KEEP_RAW": "1"})
+                               env=env)
             # YouTube gets its own cut (full-screen story, no gameplay) so it isn't an exact
             # copy of the TikTok/Instagram upload.
             yt_mp4 = mp4.with_name(mp4.stem + ".yt.mp4")
-            if YT_SEPARATE and not yt_mp4.exists() and raw.exists():
+            if YT_SEPARATE and not fullscreen and not yt_mp4.exists() and raw.exists():
                 log("   making the YouTube cut...")
                 try:
                     subprocess.run(["bash", str(ROOT / "make_video.sh"), str(pack_path), str(yt_mp4)], check=True,
@@ -465,7 +506,8 @@ def main():
                 log(f"   YouTube cut public at {urls['youtube']}")
             ids = schedule_posts(secrets["buffer_api_key"], channels, pack, url, slot, urls)
             state["booked"].append({"slot": iso(slot), "pack": name, "repo_path": repo_path,
-                                    "url": url, "post_ids": ids})
+                                    "url": url, "post_ids": ids,
+                                    "layout": "full" if fullscreen else "split"})
             STATE.write_text(json.dumps(state, indent=2))
             shutil.move(str(pack_path), USED / pack_path.name)
         except BufferFull as e:
