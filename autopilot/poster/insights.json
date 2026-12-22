@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-22T10:22:42.821849+00:00",
+  "updated": "2026-12-22T20:54:04.704744+00:00",
   "posts": [
+    {
+      "pack": "20261216-06-sloth-holds-breath",
+      "service": "instagram",
+      "sentAt": "2026-12-22T17:37:20.093Z",
+      "link": "https://www.instagram.com/reel/DhQmhf9SUtA/",
+      "metrics": {},
+      "text_start": "Sloths can hold their breath longer than dolphins \ud83e\udda5 The slowest animal is a secr"
+    },
+    {
+      "pack": "20261216-06-sloth-holds-breath",
+      "service": "tiktok",
+      "sentAt": "2026-12-22T17:33:44.447Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7722182639834189064",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "Sloths can hold their breath longer than dolphins \ud83e\udda5 The slowest animal is a secr"
+    },
     {
       "pack": "20261216-05-great-pyramid-tallest",
       "service": "instagram",
       "sentAt": "2026-12-22T00:33:30.575Z",
       "link": "https://www.instagram.com/reel/DhOxgT0vjCf/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 2.7,
+        "views": 119,
+        "shares": 1,
+        "saves": 0,
+        "totalTimeWatched": 13.49,
+        "averageTimeWatched": 7.23,
+        "reach": 111
+      },
       "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P"
     },
     {
@@ -44,7 +79,17 @@
       "service": "instagram",
       "sentAt": "2026-12-21T17:36:33.581Z",
       "link": "https://www.instagram.com/reel/DhOBluyBdMY/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 163,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 11.58,
+        "averageTimeWatched": 4.66,
+        "reach": 148
+      },
       "text_start": "A newborn baby has around 300 bones, but an adult has only 206 \ud83d\udc76 So where do the"
     },
     {
@@ -70,14 +115,14 @@
       "sentAt": "2026-12-21T00:32:38.229Z",
       "link": "https://www.instagram.com/reel/DhMMoHBhBTE/",
       "metrics": {
-        "reactions": 2,
+        "reactions": 3,
         "comments": 0,
-        "engagementRate": 1.34,
-        "views": 163,
+        "engagementRate": 2.01,
+        "views": 164,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.93,
-        "averageTimeWatched": 7.17,
+        "totalTimeWatched": 18.55,
+        "averageTimeWatched": 7.32,
         "reach": 149
       },
       "text_start": "A board with just 64 squares beats the entire universe \u265f\ufe0f The numbers are wild.\n"
@@ -159,9 +204,9 @@
         "views": 893,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 538.89,
-        "averageTimeWatched": 40.07,
-        "reach": 802
+        "totalTimeWatched": 538.96,
+        "averageTimeWatched": 39.97,
+        "reach": 804
       },
       "text_start": "Nintendo was around before Ford made a single car \ud83c\udfae And it began with playing ca"
     },
@@ -194,8 +239,8 @@
         "views": 125,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.56,
-        "averageTimeWatched": 9.4,
+        "totalTimeWatched": 17.58,
+        "averageTimeWatched": 9.33,
         "reach": 112
       },
       "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was "
@@ -229,8 +274,8 @@
         "views": 178,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 18.14,
-        "averageTimeWatched": 6.8,
+        "totalTimeWatched": 18.25,
+        "averageTimeWatched": 6.76,
         "reach": 158
       },
       "text_start": "Oxford University was teaching students before the Aztecs founded their capital "
@@ -277,8 +322,8 @@
         "views": 112,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 11.8,
-        "averageTimeWatched": 6.5,
+        "totalTimeWatched": 11.85,
+        "averageTimeWatched": 6.4,
         "reach": 107
       },
       "text_start": "Saturn is so light for its size that it would float in water \ud83e\ude90 You'd just need a"
@@ -347,8 +392,8 @@
         "views": 110,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 10.79,
-        "averageTimeWatched": 6.28,
+        "totalTimeWatched": 10.8,
+        "averageTimeWatched": 6.23,
         "reach": 105
       },
       "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
@@ -382,8 +427,8 @@
         "views": 155,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 24.39,
-        "averageTimeWatched": 10.3,
+        "totalTimeWatched": 24.44,
+        "averageTimeWatched": 10.26,
         "reach": 138
       },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
@@ -465,8 +510,8 @@
         "views": 283,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 38.31,
-        "averageTimeWatched": 8.84,
+        "totalTimeWatched": 38.6,
+        "averageTimeWatched": 8.87,
         "reach": 259
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
@@ -609,8 +654,8 @@
         "views": 122,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 12.36,
-        "averageTimeWatched": 6.87,
+        "totalTimeWatched": 12.39,
+        "averageTimeWatched": 6.82,
         "reach": 107
       },
       "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy \ud83d\ude80 And it might"
@@ -705,7 +750,7 @@
         "views": 552,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 56.48,
+        "totalTimeWatched": 56.58,
         "averageTimeWatched": 6.5,
         "reach": 511
       },
@@ -1062,8 +1107,8 @@
         "views": 274,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 43.98,
-        "averageTimeWatched": 10.9,
+        "totalTimeWatched": 44.21,
+        "averageTimeWatched": 10.91,
         "reach": 236
       },
       "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma"
@@ -1137,8 +1182,8 @@
         "views": 213,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 41.17,
-        "averageTimeWatched": 12.67,
+        "totalTimeWatched": 41.19,
+        "averageTimeWatched": 12.61,
         "reach": 190
       },
       "text_start": "NASA's newest space telescope is about to show its very first pictures, and each"
@@ -1217,8 +1262,8 @@
         "views": 200,
         "shares": 0,
         "saves": 1,
-        "totalTimeWatched": 21.71,
-        "averageTimeWatched": 6.78,
+        "totalTimeWatched": 21.72,
+        "averageTimeWatched": 6.75,
         "reach": 186
       },
       "text_start": "On the night of December 13 to 14, you could see over 100 shooting stars an hour"
