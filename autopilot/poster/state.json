@@ -256,7 +256,8 @@
         "tiktok": "6b22a45c35f6c95246e6b604",
         "youtube": "6b22a45c35f6c95246e6b605",
         "instagram": "6b22a45dfa20e540a03734b9"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-20T17:30:00.000Z",
@@ -362,6 +363,27 @@
         "youtube": "6b2907d4e04394097d66a3b3",
         "instagram": "6b2907d4152e6e42663452a2"
       }
+    },
+    {
+      "slot": "2026-12-25T17:30:00.000Z",
+      "pack": "20261216-12-sunlight-is-ancient",
+      "repo_path": "v/20261216-12-sunlight-is-ancient.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-12-sunlight-is-ancient.mp4",
+      "post_ids": {
+        "tiktok": "6b2a5164e56eff1195a585e6",
+        "instagram": "6b2a5166824a0d9d527a734e"
+      }
+    },
+    {
+      "slot": "2026-12-26T00:30:00.000Z",
+      "pack": "20261216-13-shrew-new-mammal-colorado",
+      "repo_path": "v/20261216-13-shrew-new-mammal-colorado.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-13-shrew-new-mammal-colorado.mp4",
+      "post_ids": {
+        "tiktok": "6b2a53434922e6db937d8dd3",
+        "youtube": "6b2a53440a319e7d22875398",
+        "instagram": "6b2a5345706b0a7980843e85"
+      }
     }
   ],
   "tries": {
@@ -369,5 +391,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-21T22:40:53.213368+00:00"
+  "last_sync": "2026-12-22T10:22:42.823824+00:00"
 }
