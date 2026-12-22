@@ -15,6 +15,8 @@ secrets the thumbnails are still made and the run log links them, to upload by h
 Flags:  --dry-run  only log what it would pick
         --probe    render one video and upload it as the "cozy-probe" release, but post nothing
         --thumbs   only make missing thumbnails and set the ones that are due on YouTube (fast, no rendering)
+        --repost YYYY-MM-DD   that day's video never reached YouTube: show Buffer's status/error for its post and,
+                   unless it was sent, delete it and book the same video again (REPOST_AT env, default in 20 min)
 """
 import datetime as dt
 import json
@@ -46,6 +48,7 @@ API = "https://api.buffer.com"
 DRY = "--dry-run" in sys.argv
 PROBE = "--probe" in sys.argv
 THUMBS_ONLY = "--thumbs" in sys.argv
+REPOST = sys.argv[sys.argv.index("--repost") + 1] if "--repost" in sys.argv else None
 THUMB_DAYS = 2               # set thumbnails for videos posted at most this many days ago
 
 CHRISTMAS_WORDS = {"christmas", "xmas", "santa", "ornament", "ornaments", "advent", "holiday", "holidays",
@@ -631,14 +634,21 @@ class YouTube:
             raise RuntimeError(f"thumbnails.set {r.status_code}: {r.text[:300]}")
 
 
+def slot_when(d, slot):
+    """When the slot's video goes out: its own repost time if it was booked again, else POST_TIME that day."""
+    if slot.get("repost_at"):
+        return dt.datetime.fromisoformat(slot["repost_at"]).astimezone(TZ)
+    day = dt.date.fromisoformat(d)
+    return dt.datetime(day.year, day.month, day.day, *POST_TIME, tzinfo=TZ)
+
+
 def set_due_thumbnails(state, now):
     """After Buffer has published a video, put its thumbnail on YouTube."""
     due = []
     for d, slot in sorted(state["slots"].items()):
-        day = dt.date.fromisoformat(d)
-        when = dt.datetime(day.year, day.month, day.day, *POST_TIME, tzinfo=TZ)
+        when = slot_when(d, slot)
         if (slot.get("thumb") and slot.get("thumb_set") is None and now >= when
-                and day >= now.date() - dt.timedelta(days=THUMB_DAYS)):
+                and when.date() >= now.date() - dt.timedelta(days=THUMB_DAYS)):
             due.append((d, slot))
     if not due:
         return
@@ -667,6 +677,63 @@ def set_due_thumbnails(state, now):
         save_state(state)
 
 
+def buffer_post(key, pid):
+    last = None
+    for sel in ("id status text dueAt sentAt error { message }", "id status text dueAt sentAt error",
+                "id status text dueAt sentAt"):
+        try:
+            return gql(key, "query($input: PostInput!) { post(input: $input) { %s } }" % sel,
+                       {"input": {"id": pid}})["post"]
+        except RuntimeError as e:
+            last = e
+    raise last
+
+
+def delete_post(key, pid):
+    for q in ('mutation { deletePost(input: {id: %s}) { __typename } }',
+              'mutation { deletePost(id: %s) { __typename } }'):
+        try:
+            gql(key, q % json.dumps(pid))
+            return True
+        except Exception as e:
+            err = e
+    log(f"   could not delete Buffer post {pid}: {err}")
+    return False
+
+
+def repost(key, ch, state, d, now):
+    """A booked video never reached YouTube: find out why, then book the same video again."""
+    slot = state["slots"].get(d) or sys.exit(f"No video booked for {d}")
+    p = buffer_post(key, slot["post_id"])
+    log(f"{d}: Buffer post {slot['post_id']} status={p.get('status')} due={p.get('dueAt')} "
+        f"sent={p.get('sentAt')} error={json.dumps(p.get('error'))}")
+    if p.get("status") in ("sent", "sending"):
+        log("   Buffer says it was sent - not booking it again")
+        return
+    rel = Releases().get(slot["release"])
+    url = next((a["browser_download_url"] for a in (rel or {}).get("assets", []) if a["name"].endswith(".mp4")), None)
+    if not url:
+        sys.exit(f"   the hosted video for {d} is gone ({slot['release']}) - it would have to be rendered again")
+    text = p.get("text") or ""
+    when = (dt.datetime.fromisoformat(os.environ["REPOST_AT"]).astimezone(TZ) if os.environ.get("REPOST_AT")
+            else now + dt.timedelta(minutes=20))
+    delete_post(key, slot["post_id"])
+    for attempt in range(3):
+        try:
+            pid = schedule(key, ch, slot["title"], text, url, when)
+            break
+        except RuntimeError as e:
+            log(f"   booking for {when:%a %b %d %I:%M %p} CT refused: {e}")
+            if "limit" not in str(e).lower() or attempt == 2:
+                raise
+            nxt = (when + dt.timedelta(days=1)).date()
+            when = dt.datetime(nxt.year, nxt.month, nxt.day, 10, 0, tzinfo=TZ)
+    slot.update({"post_id": pid, "repost_at": when.isoformat(), "reposted_from": p.get("id")})
+    slot.pop("thumb_set", None)
+    save_state(state)
+    log(f"   booked again for {when:%a %b %d %I:%M %p} CT (Buffer post {pid})")
+
+
 def main():
     pix_key = os.environ.get("PIXABAY_API_KEY") or sys.exit("Add the PIXABAY_API_KEY secret.")
     state = load_state()
@@ -693,11 +760,15 @@ def main():
     if ch:
         log(f"Buffer channel: {ch.get('displayName') or ch['name']}")
 
+    if REPOST:
+        repost(key, ch, state, REPOST, now)
+        return
+
     # Clean up hosted files of videos that went out a while ago.
     if not DRY:
         rel = Releases()
         for d, slot in state["slots"].items():
-            if slot.get("release") and dt.date.fromisoformat(d) < now.date() - dt.timedelta(days=KEEP_RELEASE_DAYS):
+            if slot.get("release") and slot_when(d, slot).date() < now.date() - dt.timedelta(days=KEEP_RELEASE_DAYS):
                 rel.delete(slot["release"])
                 slot.pop("release")
                 log(f"{d}: removed hosted file")
