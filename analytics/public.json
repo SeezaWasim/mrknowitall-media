@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-21T21:16:43+00:00",
+  "updated": "2026-12-22T19:37:18+00:00",
   "profiles": {
     "youtube-ember-and-snowfall": {
       "url": "https://www.youtube.com/@EmberandSnowfall/videos",
       "followers": null,
-      "videos_listed": 4,
-      "views_listed": 18,
+      "videos_listed": 5,
+      "views_listed": 25,
       "videos": [
         {
+          "title": "Fireplace on Christmas Eve 🎄 Cozy Christmas Music & Ambience",
+          "views": 4,
+          "url": "https://www.youtube.com/watch?v=DHgzwyvPR98"
+        },
+        {
           "title": "Fall Asleep by the Snowy Window 🎄 Peaceful Christmas Ambience",
-          "views": 0,
+          "views": 2,
           "url": "https://www.youtube.com/watch?v=jneKcKltBZ8"
         },
         {
@@ -24,7 +29,7 @@
         },
         {
           "title": "Cozy Christmas Study Ambience 📚 Fireplace with Christmas Music",
-          "views": 10,
+          "views": 11,
           "url": "https://www.youtube.com/watch?v=iSig9dDxx7Y"
         }
       ]
@@ -32,9 +37,14 @@
     "youtube-mr-know-it-all": {
       "url": "https://www.youtube.com/@Mr.KnowItAll-j2x/shorts",
       "followers": null,
-      "videos_listed": 20,
+      "videos_listed": 21,
       "views_listed": 0,
       "videos": [
+        {
+          "title": "The Great Pyramid Was the Tallest Building for 3,800 Years 🔺 #Shorts",
+          "views": null,
+          "url": "https://www.youtube.com/shorts/uC32Sn7VacA"
+        },
         {
           "title": "There Are More Chess Games Than Atoms in the Universe ♟️ #Shorts",
           "views": null,

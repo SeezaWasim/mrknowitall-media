@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-21T21:16:47+00:00",
+  "updated": "2026-12-22T19:37:23+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -18,8 +18,21 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 4,
+  "scheduled_posts": 3,
   "posts": [
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-22T17:08:52.182Z",
+      "link": "https://www.youtube.com/shorts/7hsV1LiA5JA",
+      "text_start": "Immediately wrecking the car in the swamp 🚗 Have you gotten your ride stuck in t",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "youtube",
       "channelId": "6b1304598541f09ecb47434e",
@@ -30,7 +43,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 2
       }
     },
     {
@@ -43,7 +56,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       }
     },
     {
@@ -55,13 +68,13 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 1.82,
-        "views": 124,
+        "engagementRate": 1.79,
+        "views": 125,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.7,
-        "averageTimeWatched": 9.48,
-        "reach": 110
+        "totalTimeWatched": 17.92,
+        "averageTimeWatched": 9.35,
+        "reach": 112
       }
     },
     {
@@ -71,14 +84,14 @@
       "link": "https://tiktok.com/@gta6clips.luxdrop/video/7721402091557702925",
       "text_start": "Driving across the entire map by mistake 📍 Do you always miss your map markers t",
       "metrics": {
-        "reactions": 1,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 1,
-        "views": 100,
+        "engagementRate": 1.96,
+        "views": 102,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 13.05,
-        "averageTimeWatched": 7.83
+        "reach": 93,
+        "totalTimeWatched": 13.08,
+        "averageTimeWatched": 7.7
       }
     },
     {
@@ -90,13 +103,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 20,
-        "views": 6,
+        "engagementRate": 16.67,
+        "views": 7,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 0.93,
-        "averageTimeWatched": 11.14,
-        "reach": 5
+        "totalTimeWatched": 1.05,
+        "averageTimeWatched": 9,
+        "reach": 6
       }
     },
     {
@@ -111,7 +124,7 @@
         "engagementRate": 2.3,
         "views": 87,
         "shares": 0,
-        "reach": 0,
+        "reach": 87,
         "totalTimeWatched": 10.87,
         "averageTimeWatched": 7.01
       }
@@ -129,8 +142,8 @@
         "views": 143,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 20.83,
-        "averageTimeWatched": 11.26,
+        "totalTimeWatched": 21.47,
+        "averageTimeWatched": 11.5,
         "reach": 110
       }
     },
@@ -146,7 +159,7 @@
         "engagementRate": 1.04,
         "views": 96,
         "shares": 0,
-        "reach": 93,
+        "reach": 96,
         "totalTimeWatched": 18.95,
         "averageTimeWatched": 11.27
       }
@@ -164,8 +177,8 @@
         "views": 139,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 14.63,
-        "averageTimeWatched": 7.26,
+        "totalTimeWatched": 14.66,
+        "averageTimeWatched": 7.21,
         "reach": 121
       }
     },
@@ -178,12 +191,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.94,
-        "views": 106,
+        "engagementRate": 0.88,
+        "views": 113,
         "shares": 0,
-        "reach": 100,
-        "totalTimeWatched": 15.77,
-        "averageTimeWatched": 8.53
+        "reach": 103,
+        "totalTimeWatched": 16.05,
+        "averageTimeWatched": 8.23
       }
     },
     {
@@ -196,11 +209,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 110,
+        "views": 111,
         "shares": 0,
-        "reach": 97,
-        "totalTimeWatched": 14.9,
-        "averageTimeWatched": 8.06
+        "reach": 98,
+        "totalTimeWatched": 15.1,
+        "averageTimeWatched": 8.03
       }
     },
     {
@@ -264,8 +277,8 @@
         "views": 132,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 18.67,
-        "averageTimeWatched": 8.82,
+        "totalTimeWatched": 18.72,
+        "averageTimeWatched": 8.78,
         "reach": 123
       }
     },
@@ -295,13 +308,13 @@
       "metrics": {
         "reactions": 10,
         "comments": 0,
-        "engagementRate": 7.69,
-        "views": 149,
+        "engagementRate": 7.63,
+        "views": 151,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.76,
-        "averageTimeWatched": 7.95,
-        "reach": 130
+        "totalTimeWatched": 17.91,
+        "averageTimeWatched": 7.84,
+        "reach": 131
       }
     },
     {
@@ -313,12 +326,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.91,
-        "views": 110,
+        "engagementRate": 0.89,
+        "views": 112,
         "shares": 0,
         "reach": 105,
-        "totalTimeWatched": 15.57,
-        "averageTimeWatched": 7.99
+        "totalTimeWatched": 16.03,
+        "averageTimeWatched": 8.09
       }
     },
     {
@@ -447,8 +460,8 @@
         "views": 139,
         "shares": 0,
         "reach": 132,
-        "totalTimeWatched": 22.1,
-        "averageTimeWatched": 8.84
+        "totalTimeWatched": 22.12,
+        "averageTimeWatched": 8.79
       }
     },
     {
@@ -526,12 +539,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.57,
-        "views": 175,
+        "engagementRate": 0.56,
+        "views": 180,
         "shares": 0,
-        "reach": 150,
-        "totalTimeWatched": 30.93,
-        "averageTimeWatched": 10.49
+        "reach": 158,
+        "totalTimeWatched": 31.4,
+        "averageTimeWatched": 10.18
       }
     },
     {
@@ -761,9 +774,9 @@
         "engagementRate": 0,
         "views": 101,
         "shares": 0,
-        "reach": 89,
-        "totalTimeWatched": 24.6,
-        "averageTimeWatched": 14.19
+        "reach": 91,
+        "totalTimeWatched": 24.68,
+        "averageTimeWatched": 13.97
       }
     },
     {

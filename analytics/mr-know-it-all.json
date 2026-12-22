@@ -1,6 +1,6 @@
 {
   "account": "mr-know-it-all",
-  "updated": "2026-12-21T21:16:48+00:00",
+  "updated": "2026-12-22T19:37:24+00:00",
   "channels": [
     {
       "id": "6b157dda5ead0a865d338808",
@@ -23,17 +23,17 @@
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-21T17:36:33.581Z",
-      "link": "https://www.instagram.com/reel/DhOBluyBdMY/",
-      "text_start": "A newborn baby has around 300 bones, but an adult has only 206 👶 So where do the",
+      "sentAt": "2026-12-22T17:37:20.093Z",
+      "link": "https://www.instagram.com/reel/DhQmhf9SUtA/",
+      "text_start": "Sloths can hold their breath longer than dolphins 🦥 The slowest animal is a secr",
       "metrics": {}
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-21T17:33:38.444Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7721811622217403669",
-      "text_start": "A newborn baby has around 300 bones, but an adult has only 206 👶 So where do the",
+      "sentAt": "2026-12-22T17:33:44.447Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7722182639834189064",
+      "text_start": "Sloths can hold their breath longer than dolphins 🦥 The slowest animal is a secr",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -48,18 +48,101 @@
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-22T00:33:30.575Z",
+      "link": "https://www.instagram.com/reel/DhOxgT0vjCf/",
+      "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 2.7,
+        "views": 119,
+        "shares": 1,
+        "saves": 0,
+        "totalTimeWatched": 13.49,
+        "averageTimeWatched": 7.23,
+        "reach": 111
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-22T00:31:56.268Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7721919406196018453?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 13,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 3,
+        "averageTimeWatched": 9.47
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-22T00:31:08.717Z",
+      "link": "https://www.youtube.com/shorts/uC32Sn7VacA",
+      "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-21T17:36:33.581Z",
+      "link": "https://www.instagram.com/reel/DhOBluyBdMY/",
+      "text_start": "A newborn baby has around 300 bones, but an adult has only 206 👶 So where do the",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 163,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 11.58,
+        "averageTimeWatched": 4.66,
+        "reach": 148
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-21T17:33:38.444Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7721811622217403669?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "A newborn baby has around 300 bones, but an adult has only 206 👶 So where do the",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 3.23,
+        "views": 31,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 1.08,
+        "averageTimeWatched": 2.33
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
       "sentAt": "2026-12-21T00:32:38.229Z",
       "link": "https://www.instagram.com/reel/DhMMoHBhBTE/",
       "text_start": "A board with just 64 squares beats the entire universe ♟️ The numbers are wild.\n",
       "metrics": {
-        "reactions": 2,
+        "reactions": 3,
         "comments": 0,
-        "engagementRate": 1.34,
-        "views": 163,
+        "engagementRate": 2.01,
+        "views": 164,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.93,
-        "averageTimeWatched": 7.17,
+        "totalTimeWatched": 18.55,
+        "averageTimeWatched": 7.32,
         "reach": 149
       }
     },
@@ -67,17 +150,17 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-21T00:31:51.362Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7721548214087847176",
-      "text_start": "A board with just 64 squares beats the entire universe ♟️ The numbers are wild.\n",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7721548214087847176?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "A board with just 64 squares beats the entire universe ♟️ The numbers are wild. ",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 75,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 8.93,
+        "averageTimeWatched": 5.37
       }
     },
     {
@@ -90,7 +173,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       }
     },
     {
@@ -115,17 +198,17 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-20T17:32:56.277Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7721440204753489172",
-      "text_start": "The closest full moon since 2018 is almost here 🌕 Look up on December 23.\n\n💬 Wil",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7721440204753489172?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "The closest full moon since 2018 is almost here 🌕 Look up on December 23. 💬 Will",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 33,
+        "views": 81,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 1.72,
-        "averageTimeWatched": 2.25
+        "totalTimeWatched": 10.38,
+        "averageTimeWatched": 5.47
       }
     },
     {
@@ -141,16 +224,16 @@
         "views": 893,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 538.89,
-        "averageTimeWatched": 40.07,
-        "reach": 802
+        "totalTimeWatched": 538.96,
+        "averageTimeWatched": 39.97,
+        "reach": 804
       }
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-20T00:31:35.826Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7721177127458032902",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7721177127458032902?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Nintendo was around before Ford made a single car 🎮 And it began with playing ca",
       "metrics": {
         "reactions": 2,
@@ -176,8 +259,8 @@
         "views": 125,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 17.56,
-        "averageTimeWatched": 9.4,
+        "totalTimeWatched": 17.58,
+        "averageTimeWatched": 9.33,
         "reach": 112
       }
     },
@@ -185,7 +268,7 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-19T17:33:20.240Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7721069113912708373",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7721069113912708373?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was ",
       "metrics": {
         "reactions": 0,
@@ -193,7 +276,7 @@
         "engagementRate": 0,
         "views": 77,
         "shares": 0,
-        "reach": 0,
+        "reach": 50,
         "totalTimeWatched": 9.38,
         "averageTimeWatched": 5.87
       }
@@ -211,8 +294,8 @@
         "views": 178,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 18.14,
-        "averageTimeWatched": 6.8,
+        "totalTimeWatched": 18.25,
+        "averageTimeWatched": 6.76,
         "reach": 158
       }
     },
@@ -220,7 +303,7 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-19T00:32:28.446Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7720806263625403668",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720806263625403668?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Oxford University was teaching students before the Aztecs founded their capital ",
       "metrics": {
         "reactions": 2,
@@ -228,7 +311,7 @@
         "engagementRate": 3.08,
         "views": 65,
         "shares": 0,
-        "reach": 0,
+        "reach": 65,
         "totalTimeWatched": 7.8,
         "averageTimeWatched": 4.69
       }
@@ -259,8 +342,8 @@
         "views": 112,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 11.8,
-        "averageTimeWatched": 6.5,
+        "totalTimeWatched": 11.85,
+        "averageTimeWatched": 6.4,
         "reach": 107
       }
     },
@@ -268,7 +351,7 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-18T17:35:10.267Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7720698435338390804",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7720698435338390804?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Saturn is so light for its size that it would float in water 🪐 You'd just need a",
       "metrics": {
         "reactions": 0,
@@ -276,7 +359,7 @@
         "engagementRate": 0,
         "views": 71,
         "shares": 0,
-        "reach": 46,
+        "reach": 71,
         "totalTimeWatched": 5.82,
         "averageTimeWatched": 3.53
       }
@@ -311,9 +394,9 @@
         "engagementRate": 2.6,
         "views": 77,
         "shares": 0,
-        "reach": 26,
-        "totalTimeWatched": 7.9,
-        "averageTimeWatched": 3.92
+        "reach": 77,
+        "totalTimeWatched": 8.07,
+        "averageTimeWatched": 3.91
       }
     },
     {
@@ -329,8 +412,8 @@
         "views": 110,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 10.79,
-        "averageTimeWatched": 6.28,
+        "totalTimeWatched": 10.8,
+        "averageTimeWatched": 6.23,
         "reach": 105
       }
     },
@@ -364,8 +447,8 @@
         "views": 155,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 24.39,
-        "averageTimeWatched": 10.3,
+        "totalTimeWatched": 24.44,
+        "averageTimeWatched": 10.26,
         "reach": 138
       }
     },
@@ -383,7 +466,7 @@
         "shares": 0,
         "reach": 60,
         "totalTimeWatched": 9.95,
-        "averageTimeWatched": 6.35
+        "averageTimeWatched": 6.29
       }
     },
     {
@@ -447,8 +530,8 @@
         "views": 283,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 38.31,
-        "averageTimeWatched": 8.84,
+        "totalTimeWatched": 38.6,
+        "averageTimeWatched": 8.87,
         "reach": 259
       }
     },
@@ -465,8 +548,8 @@
         "views": 260,
         "shares": 0,
         "reach": 259,
-        "totalTimeWatched": 44.07,
-        "averageTimeWatched": 6.82
+        "totalTimeWatched": 44.17,
+        "averageTimeWatched": 6.79
       }
     },
     {
@@ -512,7 +595,7 @@
         "engagementRate": 3.17,
         "views": 63,
         "shares": 0,
-        "reach": 62,
+        "reach": 63,
         "totalTimeWatched": 6.22,
         "averageTimeWatched": 4.29
       }
@@ -530,8 +613,8 @@
         "views": 23,
         "shares": 0,
         "reach": 23,
-        "totalTimeWatched": 3,
-        "averageTimeWatched": 4.31
+        "totalTimeWatched": 3.03,
+        "averageTimeWatched": 4.24
       }
     },
     {
@@ -578,8 +661,8 @@
         "views": 86,
         "shares": 0,
         "reach": 86,
-        "totalTimeWatched": 13.18,
-        "averageTimeWatched": 6.88
+        "totalTimeWatched": 13.23,
+        "averageTimeWatched": 6.85
       }
     },
     {
@@ -595,8 +678,8 @@
         "views": 122,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 12.36,
-        "averageTimeWatched": 6.87,
+        "totalTimeWatched": 12.39,
+        "averageTimeWatched": 6.82,
         "reach": 107
       }
     },
@@ -674,7 +757,7 @@
         "views": 552,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 56.48,
+        "totalTimeWatched": 56.58,
         "averageTimeWatched": 6.5,
         "reach": 511
       }
@@ -1027,8 +1110,8 @@
         "views": 274,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 43.98,
-        "averageTimeWatched": 10.9,
+        "totalTimeWatched": 44.21,
+        "averageTimeWatched": 10.91,
         "reach": 236
       }
     },
@@ -1106,8 +1189,8 @@
         "views": 213,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 41.17,
-        "averageTimeWatched": 12.67,
+        "totalTimeWatched": 41.19,
+        "averageTimeWatched": 12.61,
         "reach": 190
       }
     },
@@ -1199,8 +1282,8 @@
         "views": 200,
         "shares": 0,
         "saves": 1,
-        "totalTimeWatched": 21.71,
-        "averageTimeWatched": 6.78,
+        "totalTimeWatched": 21.72,
+        "averageTimeWatched": 6.75,
         "reach": 186
       }
     },

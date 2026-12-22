@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-21T21:16:49+00:00",
+  "updated": "2026-12-22T19:37:25+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -23,6 +23,56 @@
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-22T01:07:09.514Z",
+      "link": "https://www.instagram.com/p/DhO1ZyeDPy4/",
+      "text_start": "A Little Toast to You ✨\nJam Toast Ceramic Mug\n\nMade to order, from $14.99. A tho",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 33.33,
+        "views": 10,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 3
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-22T01:05:50.781Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7721927876307651853?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "A Little Toast to You ✨ Jam Toast Ceramic Mug Made to order, from $14.99. A thou",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 2,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0.46
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-22T01:04:11.980Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122121466779543429",
+      "text_start": "A Little Toast to You ✨\nJam Toast Ceramic Mug\n\nMade to order, from $14.99. A tho",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
       "sentAt": "2026-12-21T18:18:39.629Z",
       "link": "https://www.instagram.com/p/DhOGIsPo5sN/",
       "text_start": "Just in for Christmas ✨\n\n• The Greatest Gift (from $12.99)\n• Crown of Christmas ",
@@ -30,11 +80,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 12,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 0
+        "reach": 4
       }
     },
     {
@@ -63,11 +113,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 8,
+        "views": 10,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 2
+        "reach": 3
       }
     },
     {
@@ -96,7 +146,7 @@
         "reactions": 2,
         "comments": 0,
         "engagementRate": 40,
-        "views": 17,
+        "views": 19,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -515,8 +565,8 @@
         "views": 73,
         "shares": 0,
         "reach": 68,
-        "totalTimeWatched": 2.15,
-        "averageTimeWatched": 1.77
+        "totalTimeWatched": 2.3,
+        "averageTimeWatched": 1.86
       }
     },
     {
