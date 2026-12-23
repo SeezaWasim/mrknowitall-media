@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-23T10:14:24.750768+00:00",
+  "updated": "2026-12-23T20:45:48.145000+00:00",
   "posts": [
+    {
+      "pack": "20261216-08-taller-in-the-morning",
+      "service": "instagram",
+      "sentAt": "2026-12-23T17:38:29.251Z",
+      "link": "https://www.instagram.com/reel/DhTLfIMvK_H/",
+      "metrics": {},
+      "text_start": "You're about a centimeter taller when you wake up than when you go to bed \ud83d\udccf Grav"
+    },
+    {
+      "pack": "20261216-08-taller-in-the-morning",
+      "service": "tiktok",
+      "sentAt": "2026-12-23T17:34:51.753Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7722553859251375380",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "You're about a centimeter taller when you wake up than when you go to bed \ud83d\udccf Grav"
+    },
     {
       "pack": "20261216-07-sound-faster-in-water",
       "service": "youtube",
@@ -10,7 +35,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
     },
@@ -19,7 +44,17 @@
       "service": "instagram",
       "sentAt": "2026-12-23T00:33:17.776Z",
       "link": "https://www.instagram.com/reel/DhRWKWSs2PH/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 132,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 219.24,
+        "averageTimeWatched": 112.43,
+        "reach": 117
+      },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
     },
     {
@@ -44,7 +79,17 @@
       "service": "instagram",
       "sentAt": "2026-12-22T17:37:20.093Z",
       "link": "https://www.instagram.com/reel/DhQmhf9SUtA/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.42,
+        "views": 261,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 31.25,
+        "averageTimeWatched": 7.88,
+        "reach": 238
+      },
       "text_start": "Sloths can hold their breath longer than dolphins \ud83e\udda5 The slowest animal is a secr"
     },
     {
@@ -70,15 +115,15 @@
       "sentAt": "2026-12-22T00:33:30.575Z",
       "link": "https://www.instagram.com/reel/DhOxgT0vjCf/",
       "metrics": {
-        "reactions": 2,
+        "reactions": 3,
         "comments": 0,
-        "engagementRate": 2.7,
-        "views": 119,
+        "engagementRate": 3.57,
+        "views": 123,
         "shares": 1,
         "saves": 0,
-        "totalTimeWatched": 13.49,
-        "averageTimeWatched": 7.23,
-        "reach": 111
+        "totalTimeWatched": 14.06,
+        "averageTimeWatched": 7.46,
+        "reach": 112
       },
       "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P"
     },
@@ -91,7 +136,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 2
       },
       "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P"
     },
@@ -155,13 +200,13 @@
       "metrics": {
         "reactions": 3,
         "comments": 0,
-        "engagementRate": 2.01,
+        "engagementRate": 2,
         "views": 164,
         "shares": 0,
         "saves": 0,
         "totalTimeWatched": 18.55,
         "averageTimeWatched": 7.32,
-        "reach": 149
+        "reach": 150
       },
       "text_start": "A board with just 64 squares beats the entire universe \u265f\ufe0f The numbers are wild.\n"
     },
@@ -1129,7 +1174,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 4
+        "views": 5
       },
       "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe"
     },
