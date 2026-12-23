@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-22T20:54:04.704744+00:00",
+  "updated": "2026-12-23T10:14:24.750768+00:00",
   "posts": [
+    {
+      "pack": "20261216-07-sound-faster-in-water",
+      "service": "youtube",
+      "sentAt": "2026-12-23T00:31:11.643Z",
+      "link": "https://www.youtube.com/shorts/q0IC5nbFr78",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      },
+      "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
+    },
+    {
+      "pack": "20261216-07-sound-faster-in-water",
+      "service": "instagram",
+      "sentAt": "2026-12-23T00:33:17.776Z",
+      "link": "https://www.instagram.com/reel/DhRWKWSs2PH/",
+      "metrics": {},
+      "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
+    },
+    {
+      "pack": "20261216-07-sound-faster-in-water",
+      "service": "tiktok",
+      "sentAt": "2026-12-23T00:32:58.009Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7722290529697877255",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
+    },
     {
       "pack": "20261216-06-sloth-holds-breath",
       "service": "instagram",
@@ -18,11 +56,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 64,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 5.25,
+        "averageTimeWatched": 3.62
       },
       "text_start": "Sloths can hold their breath longer than dolphins \ud83e\udda5 The slowest animal is a secr"
     },
@@ -66,11 +104,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 13,
+        "views": 33,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3,
-        "averageTimeWatched": 9.47
+        "totalTimeWatched": 4.13,
+        "averageTimeWatched": 5.4
       },
       "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P"
     },
@@ -100,12 +138,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 3.23,
-        "views": 31,
+        "engagementRate": 1.25,
+        "views": 80,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 1.08,
-        "averageTimeWatched": 2.33
+        "totalTimeWatched": 3.43,
+        "averageTimeWatched": 2.17
       },
       "text_start": "A newborn baby has around 300 bones, but an adult has only 206 \ud83d\udc76 So where do the"
     },
@@ -136,11 +174,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 75,
+        "views": 79,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 8.93,
-        "averageTimeWatched": 5.37
+        "totalTimeWatched": 10.1,
+        "averageTimeWatched": 5.57
       },
       "text_start": "A board with just 64 squares beats the entire universe \u265f\ufe0f The numbers are wild. "
     },
@@ -186,9 +224,9 @@
         "engagementRate": 0,
         "views": 81,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 10.38,
-        "averageTimeWatched": 5.47
+        "reach": 33,
+        "totalTimeWatched": 10.42,
+        "averageTimeWatched": 5.4
       },
       "text_start": "The closest full moon since 2018 is almost here \ud83c\udf15 Look up on December 23. \ud83d\udcac Will"
     },
@@ -221,7 +259,7 @@
         "engagementRate": 2.56,
         "views": 78,
         "shares": 0,
-        "reach": 0,
+        "reach": 78,
         "totalTimeWatched": 7.98,
         "averageTimeWatched": 4.8
       },
@@ -256,7 +294,7 @@
         "engagementRate": 0,
         "views": 77,
         "shares": 0,
-        "reach": 50,
+        "reach": 77,
         "totalTimeWatched": 9.38,
         "averageTimeWatched": 5.87
       },
@@ -375,8 +413,8 @@
         "views": 77,
         "shares": 0,
         "reach": 77,
-        "totalTimeWatched": 8.07,
-        "averageTimeWatched": 3.91
+        "totalTimeWatched": 8.1,
+        "averageTimeWatched": 3.86
       },
       "text_start": "A single bolt of lightning is about five times hotter than the surface of the Su"
     },
@@ -457,9 +495,9 @@
         "engagementRate": 1.64,
         "views": 61,
         "shares": 0,
-        "reach": 60,
-        "totalTimeWatched": 9.95,
-        "averageTimeWatched": 6.29
+        "reach": 61,
+        "totalTimeWatched": 10,
+        "averageTimeWatched": 6.26
       },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
     },
@@ -492,9 +530,9 @@
         "engagementRate": 1.45,
         "views": 69,
         "shares": 0,
-        "reach": 68,
-        "totalTimeWatched": 5.02,
-        "averageTimeWatched": 2.93
+        "reach": 69,
+        "totalTimeWatched": 5.18,
+        "averageTimeWatched": 2.81
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
     },
@@ -672,8 +710,8 @@
         "views": 86,
         "shares": 0,
         "reach": 86,
-        "totalTimeWatched": 13.23,
-        "averageTimeWatched": 6.85
+        "totalTimeWatched": 9.22,
+        "averageTimeWatched": 4.35
       },
       "text_start": "A spacecraft just grabbed a sample from Earth's tiny travel buddy \ud83d\ude80 And it might"
     },
@@ -720,8 +758,8 @@
         "views": 56,
         "shares": 0,
         "reach": 56,
-        "totalTimeWatched": 4.1,
-        "averageTimeWatched": 3.2
+        "totalTimeWatched": 2.95,
+        "averageTimeWatched": 1.95
       },
       "text_start": "Bananas are officially berries, and strawberries are not \ud83c\udf53 Science just ruined f"
     },
@@ -768,8 +806,8 @@
         "views": 85,
         "shares": 0,
         "reach": 85,
-        "totalTimeWatched": 7.68,
-        "averageTimeWatched": 4.97
+        "totalTimeWatched": 6.57,
+        "averageTimeWatched": 3.28
       },
       "text_start": "Sharks were swimming in the ocean before the first tree ever grew \ud83e\udd88 That's not a"
     },

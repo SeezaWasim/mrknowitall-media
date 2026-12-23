@@ -279,7 +279,8 @@
         "tiktok": "6b23b5ca8bfaf74cf5a71c67",
         "youtube": "6b23b5ca85b585f30fe7249f",
         "instagram": "6b23b5cbe686150189d52565"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-21T17:30:00.000Z",
@@ -385,6 +386,29 @@
         "youtube": "6b2a53440a319e7d22875398",
         "instagram": "6b2a5345706b0a7980843e85"
       }
+    },
+    {
+      "slot": "2026-12-26T17:30:00.000Z",
+      "pack": "20261216-13z-sharks-older-than-saturns-rings",
+      "repo_path": "v/20261216-13z-sharks-older-than-saturns-rings.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-13z-sharks-older-than-saturns-rings.mp4",
+      "post_ids": {
+        "tiktok": "6b2ba049d2c51bc382598bc3",
+        "instagram": "6b2ba049bb9e79a598e706ec"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2026-12-27T00:30:00.000Z",
+      "pack": "20261216-14-bamboo-grows-fast",
+      "repo_path": "v/20261216-14-bamboo-grows-fast.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-14-bamboo-grows-fast.mp4",
+      "post_ids": {
+        "tiktok": "6b2ba17db205fc5c2e37a96c",
+        "youtube": "6b2ba17ed2c51bc3825a03ba",
+        "instagram": "6b2ba17e17fd51e0afd040c6"
+      },
+      "layout": "full"
     }
   ],
   "tries": {
@@ -392,5 +416,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-22T20:54:04.705821+00:00"
+  "last_sync": "2026-12-23T10:14:24.752626+00:00"
 }
