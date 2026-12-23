@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-22T19:37:23+00:00",
+  "updated": "2026-12-23T19:17:43+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -18,8 +18,21 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 3,
+  "scheduled_posts": 2,
   "posts": [
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-23T17:09:10.671Z",
+      "link": "https://www.youtube.com/shorts/tcprGiraq5A",
+      "text_start": "Terrifying swamp sounds in GTA 6 🐊 Would you wander the Florida wetlands at nigh",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "youtube",
       "channelId": "6b1304598541f09ecb47434e",
@@ -30,7 +43,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       }
     },
     {
@@ -43,7 +56,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 2
+        "views": 5
       }
     },
     {
@@ -56,7 +69,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1
+        "views": 0
       }
     },
     {
@@ -121,12 +134,12 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 2.3,
-        "views": 87,
+        "engagementRate": 2.27,
+        "views": 88,
         "shares": 0,
         "reach": 87,
-        "totalTimeWatched": 10.87,
-        "averageTimeWatched": 7.01
+        "totalTimeWatched": 10.88,
+        "averageTimeWatched": 6.96
       }
     },
     {
@@ -156,12 +169,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.04,
-        "views": 96,
+        "engagementRate": 1.03,
+        "views": 97,
         "shares": 0,
         "reach": 96,
-        "totalTimeWatched": 18.95,
-        "averageTimeWatched": 11.27
+        "totalTimeWatched": 18.97,
+        "averageTimeWatched": 11.16
       }
     },
     {
@@ -191,12 +204,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.88,
-        "views": 113,
+        "engagementRate": 0.86,
+        "views": 116,
         "shares": 0,
         "reach": 103,
-        "totalTimeWatched": 16.05,
-        "averageTimeWatched": 8.23
+        "totalTimeWatched": 16.12,
+        "averageTimeWatched": 8
       }
     },
     {
@@ -209,11 +222,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 111,
+        "views": 113,
         "shares": 0,
         "reach": 98,
-        "totalTimeWatched": 15.1,
-        "averageTimeWatched": 8.03
+        "totalTimeWatched": 15.18,
+        "averageTimeWatched": 7.93
       }
     },
     {
@@ -326,12 +339,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.89,
-        "views": 112,
+        "engagementRate": 0.87,
+        "views": 115,
         "shares": 0,
         "reach": 105,
-        "totalTimeWatched": 16.03,
-        "averageTimeWatched": 8.09
+        "totalTimeWatched": 16.67,
+        "averageTimeWatched": 8.2
       }
     },
     {
@@ -539,8 +552,8 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.56,
-        "views": 180,
+        "engagementRate": 0.55,
+        "views": 181,
         "shares": 0,
         "reach": 158,
         "totalTimeWatched": 31.4,

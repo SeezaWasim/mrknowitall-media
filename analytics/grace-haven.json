@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-22T19:37:25+00:00",
+  "updated": "2026-12-23T19:17:45+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -23,6 +23,56 @@
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-23T01:07:19.322Z",
+      "link": "https://www.instagram.com/p/DhRaIAzjAvK/",
+      "text_start": "Christ Our Joy ✨\nGraphic Sweatshirt\n\nMade to order, from $34.99. A thoughtful gi",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 2
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-23T01:05:04.166Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7722298757332684045",
+      "text_start": "Christ Our Joy ✨\nGraphic Sweatshirt\n\nMade to order, from $34.99. A thoughtful gi",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-23T01:03:27.704Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122121728553543429",
+      "text_start": "Christ Our Joy ✨\nGraphic Sweatshirt\n\nMade to order, from $34.99. A thoughtful gi",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
       "sentAt": "2026-12-22T01:07:09.514Z",
       "link": "https://www.instagram.com/p/DhO1ZyeDPy4/",
       "text_start": "A Little Toast to You ✨\nJam Toast Ceramic Mug\n\nMade to order, from $14.99. A tho",
@@ -30,7 +80,7 @@
         "reactions": 1,
         "comments": 0,
         "engagementRate": 33.33,
-        "views": 10,
+        "views": 11,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -44,14 +94,14 @@
       "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7721927876307651853?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "A Little Toast to You ✨ Jam Toast Ceramic Mug Made to order, from $14.99. A thou",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 2,
+        "engagementRate": 2.17,
+        "views": 46,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0.46
+        "totalTimeWatched": 1.75,
+        "averageTimeWatched": 2.24
       }
     },
     {
@@ -80,7 +130,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 12,
+        "views": 13,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -562,7 +612,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 73,
+        "views": 74,
         "shares": 0,
         "reach": 68,
         "totalTimeWatched": 2.3,

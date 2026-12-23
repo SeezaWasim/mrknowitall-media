@@ -1,6 +1,6 @@
 {
   "account": "ember-and-snowfall",
-  "updated": "2026-12-22T19:37:22+00:00",
+  "updated": "2026-12-23T19:17:42+00:00",
   "channels": [
     {
       "id": "6b2158d8b77058c040d28b3a",
@@ -13,6 +13,19 @@
     {
       "service": "youtube",
       "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-23T00:02:47.079Z",
+      "link": "https://www.youtube.com/watch?v=uQe-t729M3o",
+      "text_start": "A cozy Christmas snowy window to keep you company while you study, work or read,",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
       "sentAt": "2026-12-22T00:03:09.631Z",
       "link": "https://www.youtube.com/watch?v=DHgzwyvPR98",
       "text_start": "Settle into a cozy Christmas fireplace with soft Christmas music playing in the ",
@@ -20,7 +33,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1
+        "views": 4
       }
     },
     {
@@ -33,7 +46,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 2
       }
     },
     {
@@ -71,8 +84,8 @@
       "metrics": {
         "reactions": 5,
         "comments": 0,
-        "engagementRate": 50,
-        "views": 10
+        "engagementRate": 45.45,
+        "views": 11
       }
     }
   ]
