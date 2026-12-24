@@ -302,7 +302,8 @@
         "tiktok": "6b2504bb528dc8e768444d35",
         "youtube": "6b2504bbca3630c14d752b88",
         "instagram": "6b2504bc528dc8e768444d37"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-22T17:30:00.000Z",
@@ -410,6 +411,29 @@
         "instagram": "6b2ba17e17fd51e0afd040c6"
       },
       "layout": "full"
+    },
+    {
+      "slot": "2026-12-27T17:30:00.000Z",
+      "pack": "20261216-15-koala-fingerprints",
+      "repo_path": "v/20261216-15-koala-fingerprints.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-15-koala-fingerprints.mp4",
+      "post_ids": {
+        "tiktok": "6b2cf57aa67e7d5caa87766e",
+        "instagram": "6b2cf57ba67e7d5caa87766f"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2026-12-28T00:30:00.000Z",
+      "pack": "20261216-15z-pringles-inventor-buried-in-can",
+      "repo_path": "v/20261216-15z-pringles-inventor-buried-in-can.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261216-15z-pringles-inventor-buried-in-can.mp4",
+      "post_ids": {
+        "tiktok": "6b2cf6c019ced2050aabb536",
+        "youtube": "6b2cf6c0b187c1e57cb56b0b",
+        "instagram": "6b2cf6c1a67e7d5caa87ccfe"
+      },
+      "layout": "full"
     }
   ],
   "tries": {
@@ -417,5 +441,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-23T20:45:48.146033+00:00"
+  "last_sync": "2026-12-24T10:30:08.168426+00:00"
 }
