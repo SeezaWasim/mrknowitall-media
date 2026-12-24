@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-24T10:30:08.167249+00:00",
+  "updated": "2026-12-24T20:43:04.865983+00:00",
   "posts": [
+    {
+      "pack": "20261216-10-moon-footprints-last",
+      "service": "tiktok",
+      "sentAt": "2026-12-24T17:33:47.960Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7722924818349231361",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 14,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.57,
+        "averageTimeWatched": 2.17
+      },
+      "text_start": "The astronaut footprints on the Moon are probably still there \ud83d\udc63 And they could l"
+    },
+    {
+      "pack": "20261216-10-moon-footprints-last",
+      "service": "instagram",
+      "sentAt": "2026-12-24T17:35:10.650Z",
+      "link": "https://www.instagram.com/reel/DhVv1kURfgL/",
+      "metrics": {},
+      "text_start": "The astronaut footprints on the Moon are probably still there \ud83d\udc63 And they could l"
+    },
     {
       "pack": "20261216-09-pando-one-tree-forest",
       "service": "instagram",
       "sentAt": "2026-12-24T00:33:30.546Z",
       "link": "https://www.instagram.com/reel/DhT7Aj3ssbe/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 118,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 22.82,
+        "averageTimeWatched": 13.04,
+        "reach": 105
+      },
       "text_start": "A forest in Utah is actually one giant living thing \ud83c\udf33 Tens of thousands of trees"
     },
     {
@@ -18,7 +53,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 5
       },
       "text_start": "A forest in Utah is actually one giant living thing \ud83c\udf33 Tens of thousands of trees"
     },
@@ -28,14 +63,14 @@
       "sentAt": "2026-12-24T00:32:03.564Z",
       "link": "https://tiktok.com/@mr.knowitall_45/video/7722661552934980865",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 1.43,
+        "views": 70,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 6.15,
+        "averageTimeWatched": 3.74
       },
       "text_start": "A forest in Utah is actually one giant living thing \ud83c\udf33 Tens of thousands of trees"
     },
@@ -44,7 +79,17 @@
       "service": "instagram",
       "sentAt": "2026-12-23T17:38:29.251Z",
       "link": "https://www.instagram.com/reel/DhTLfIMvK_H/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 3.7,
+        "views": 34,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 2.35,
+        "averageTimeWatched": 4.69,
+        "reach": 27
+      },
       "text_start": "You're about a centimeter taller when you wake up than when you go to bed \ud83d\udccf Grav"
     },
     {
@@ -56,11 +101,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 11,
+        "views": 36,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.8,
-        "averageTimeWatched": 2.86
+        "totalTimeWatched": 3.08,
+        "averageTimeWatched": 3.51
       },
       "text_start": "You're about a centimeter taller when you wake up than when you go to bed \ud83d\udccf Grav"
     },
@@ -73,7 +118,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1
+        "views": 2
       },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
     },
@@ -86,12 +131,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 132,
+        "views": 135,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 219.24,
-        "averageTimeWatched": 112.43,
-        "reach": 117
+        "totalTimeWatched": 219.83,
+        "averageTimeWatched": 109.01,
+        "reach": 121
       },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
     },
@@ -101,14 +146,14 @@
       "sentAt": "2026-12-23T00:32:58.009Z",
       "link": "https://tiktok.com/@mr.knowitall_45/video/7722290529697877255",
       "metrics": {
-        "reactions": 0,
+        "reactions": 3,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 41,
+        "engagementRate": 1.71,
+        "views": 175,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 4.53,
-        "averageTimeWatched": 4.95
+        "totalTimeWatched": 23.62,
+        "averageTimeWatched": 5.65
       },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
     },
@@ -139,11 +184,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 72,
+        "views": 73,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 6,
-        "averageTimeWatched": 3.64
+        "reach": 66,
+        "totalTimeWatched": 6.05,
+        "averageTimeWatched": 3.6
       },
       "text_start": "Sloths can hold their breath longer than dolphins \ud83e\udda5 The slowest animal is a secr"
     },
@@ -155,13 +200,13 @@
       "metrics": {
         "reactions": 3,
         "comments": 0,
-        "engagementRate": 3.57,
-        "views": 123,
+        "engagementRate": 3.54,
+        "views": 125,
         "shares": 1,
         "saves": 0,
-        "totalTimeWatched": 14.06,
-        "averageTimeWatched": 7.46,
-        "reach": 112
+        "totalTimeWatched": 14.15,
+        "averageTimeWatched": 7.45,
+        "reach": 113
       },
       "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P"
     },
@@ -189,9 +234,9 @@
         "engagementRate": 0,
         "views": 39,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 4.47,
-        "averageTimeWatched": 5.06
+        "reach": 33,
+        "totalTimeWatched": 4.53,
+        "averageTimeWatched": 5.04
       },
       "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P"
     },
@@ -224,7 +269,7 @@
         "engagementRate": 1.25,
         "views": 80,
         "shares": 0,
-        "reach": 25,
+        "reach": 80,
         "totalTimeWatched": 3.52,
         "averageTimeWatched": 2.18
       },
@@ -259,7 +304,7 @@
         "engagementRate": 0,
         "views": 79,
         "shares": 0,
-        "reach": 73,
+        "reach": 79,
         "totalTimeWatched": 10.1,
         "averageTimeWatched": 5.57
       },
@@ -614,8 +659,8 @@
         "views": 69,
         "shares": 0,
         "reach": 69,
-        "totalTimeWatched": 5.18,
-        "averageTimeWatched": 2.81
+        "totalTimeWatched": 3.17,
+        "averageTimeWatched": 1.71
       },
       "text_start": "The year's final meteor shower peaks on the longest night of the year \ud83c\udf20 Here's h"
     },
@@ -662,8 +707,8 @@
         "views": 260,
         "shares": 0,
         "reach": 259,
-        "totalTimeWatched": 44.17,
-        "averageTimeWatched": 6.79
+        "totalTimeWatched": 28.97,
+        "averageTimeWatched": 4.46
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
     },
@@ -890,7 +935,7 @@
         "shares": 0,
         "reach": 85,
         "totalTimeWatched": 6.57,
-        "averageTimeWatched": 3.28
+        "averageTimeWatched": 3.23
       },
       "text_start": "Sharks were swimming in the ocean before the first tree ever grew \ud83e\udd88 That's not a"
     },
