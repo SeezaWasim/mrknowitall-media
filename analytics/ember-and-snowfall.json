@@ -1,6 +1,6 @@
 {
   "account": "ember-and-snowfall",
-  "updated": "2026-12-23T19:17:42+00:00",
+  "updated": "2026-12-24T19:14:19+00:00",
   "channels": [
     {
       "id": "6b2158d8b77058c040d28b3a",
@@ -13,6 +13,19 @@
     {
       "service": "youtube",
       "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-24T00:02:25.537Z",
+      "link": "https://www.youtube.com/watch?v=13B1Yo5R43U",
+      "text_start": "Wind down on a quiet Christmas night: a cozy christmas tree and calm Christmas m",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
       "sentAt": "2026-12-23T00:02:47.079Z",
       "link": "https://www.youtube.com/watch?v=uQe-t729M3o",
       "text_start": "A cozy Christmas snowy window to keep you company while you study, work or read,",
@@ -20,7 +33,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       }
     },
     {
@@ -33,7 +46,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 4
+        "views": 5
       }
     },
     {
@@ -56,9 +69,9 @@
       "link": "https://www.youtube.com/watch?v=Dim3a8-it8I",
       "text_start": "Settle into a cozy Christmas fireplace with soft Christmas music playing in the ",
       "metrics": {
-        "reactions": 4,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 400,
+        "engagementRate": 200,
         "views": 1
       }
     },
@@ -69,9 +82,9 @@
       "link": "https://www.youtube.com/watch?v=rpBmVd_hcTc",
       "text_start": "Wind down on a quiet Christmas night: a cozy christmas tree and calm Christmas m",
       "metrics": {
-        "reactions": 4,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 57.14,
+        "engagementRate": 28.57,
         "views": 7
       }
     },
@@ -82,10 +95,10 @@
       "link": "https://www.youtube.com/watch?v=iSig9dDxx7Y",
       "text_start": "A cozy Christmas fireplace to keep you company while you study, work or read, wi",
       "metrics": {
-        "reactions": 5,
+        "reactions": 3,
         "comments": 0,
-        "engagementRate": 45.45,
-        "views": 11
+        "engagementRate": 23.08,
+        "views": 13
       }
     }
   ]

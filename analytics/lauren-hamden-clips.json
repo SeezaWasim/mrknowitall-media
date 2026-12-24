@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-23T19:17:43+00:00",
+  "updated": "2026-12-24T19:14:26+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -18,8 +18,21 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 2,
+  "scheduled_posts": 1,
   "posts": [
+    {
+      "service": "youtube",
+      "channelId": "6b1304598541f09ecb47434e",
+      "sentAt": "2026-12-24T17:07:51.018Z",
+      "link": "https://www.youtube.com/shorts/_fp8aS9XfHQ",
+      "text_start": "Failing to reverse a massive semi truck 🤦‍♀️ Can you actually back up a trailer ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "youtube",
       "channelId": "6b1304598541f09ecb47434e",
@@ -30,7 +43,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       }
     },
     {
@@ -56,7 +69,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 5
+        "views": 4
       }
     },
     {
@@ -94,17 +107,17 @@
       "service": "tiktok",
       "channelId": "6b12e4ff8541f09ecb4537d0",
       "sentAt": "2026-12-20T15:05:16.026Z",
-      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7721402091557702925",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7721402091557702925?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Driving across the entire map by mistake 📍 Do you always miss your map markers t",
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 1.96,
-        "views": 102,
+        "engagementRate": 1.92,
+        "views": 104,
         "shares": 0,
-        "reach": 93,
-        "totalTimeWatched": 13.08,
-        "averageTimeWatched": 7.7
+        "reach": 95,
+        "totalTimeWatched": 13.12,
+        "averageTimeWatched": 7.57
       }
     },
     {
@@ -129,17 +142,17 @@
       "service": "tiktok",
       "channelId": "6b12e4ff8541f09ecb4537d0",
       "sentAt": "2026-12-20T13:04:29.212Z",
-      "link": "https://tiktok.com/@gta6clips.luxdrop/video/7721370979376581902",
+      "link": "https://www.tiktok.com/@gta6clips.autofeed/video/7721370979376581902?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Failing to reverse a massive semi truck 🤦‍♀️ Can you actually back up a trailer ",
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 2.27,
-        "views": 88,
+        "engagementRate": 2.25,
+        "views": 89,
         "shares": 0,
-        "reach": 87,
-        "totalTimeWatched": 10.88,
-        "averageTimeWatched": 6.96
+        "reach": 88,
+        "totalTimeWatched": 10.9,
+        "averageTimeWatched": 6.89
       }
     },
     {
@@ -169,12 +182,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.03,
-        "views": 97,
+        "engagementRate": 1,
+        "views": 100,
         "shares": 0,
-        "reach": 96,
-        "totalTimeWatched": 18.97,
-        "averageTimeWatched": 11.16
+        "reach": 97,
+        "totalTimeWatched": 19.05,
+        "averageTimeWatched": 10.89
       }
     },
     {
@@ -204,12 +217,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.86,
-        "views": 116,
+        "engagementRate": 0.79,
+        "views": 127,
         "shares": 0,
-        "reach": 103,
-        "totalTimeWatched": 16.12,
-        "averageTimeWatched": 8
+        "reach": 113,
+        "totalTimeWatched": 16.28,
+        "averageTimeWatched": 7.4
       }
     },
     {
@@ -222,11 +235,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 113,
+        "views": 114,
         "shares": 0,
         "reach": 98,
-        "totalTimeWatched": 15.18,
-        "averageTimeWatched": 7.93
+        "totalTimeWatched": 15.2,
+        "averageTimeWatched": 7.86
       }
     },
     {
@@ -257,11 +270,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 97,
+        "views": 98,
         "shares": 0,
-        "reach": 94,
-        "totalTimeWatched": 15.88,
-        "averageTimeWatched": 9.35
+        "reach": 95,
+        "totalTimeWatched": 15.93,
+        "averageTimeWatched": 9.28
       }
     },
     {
@@ -304,12 +317,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.99,
-        "views": 101,
+        "engagementRate": 0.98,
+        "views": 102,
         "shares": 0,
         "reach": 94,
-        "totalTimeWatched": 10.1,
-        "averageTimeWatched": 5.89
+        "totalTimeWatched": 10.12,
+        "averageTimeWatched": 5.84
       }
     },
     {
@@ -342,7 +355,7 @@
         "engagementRate": 0.87,
         "views": 115,
         "shares": 0,
-        "reach": 105,
+        "reach": 109,
         "totalTimeWatched": 16.67,
         "averageTimeWatched": 8.2
       }
@@ -374,7 +387,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 96,
+        "views": 97,
         "shares": 0,
         "reach": 88,
         "totalTimeWatched": 15.1,
@@ -470,7 +483,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 139,
+        "views": 140,
         "shares": 0,
         "reach": 132,
         "totalTimeWatched": 22.12,
@@ -552,12 +565,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.55,
-        "views": 181,
+        "engagementRate": 0.52,
+        "views": 193,
         "shares": 0,
-        "reach": 158,
-        "totalTimeWatched": 31.4,
-        "averageTimeWatched": 10.18
+        "reach": 163,
+        "totalTimeWatched": 32.65,
+        "averageTimeWatched": 10.1
       }
     },
     {
@@ -785,7 +798,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 101,
+        "views": 102,
         "shares": 0,
         "reach": 91,
         "totalTimeWatched": 24.68,

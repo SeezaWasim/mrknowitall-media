@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-23T19:17:45+00:00",
+  "updated": "2026-12-24T19:14:41+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -18,8 +18,108 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 15,
+  "scheduled_posts": 12,
   "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-24T18:14:15.002Z",
+      "link": "https://www.instagram.com/p/DhV0MfxG3_6/",
+      "text_start": "Just in for Christmas ✨\n\n• O Holy Night (from $14.99)\n• Glory in the Quiet (from",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 100,
+        "views": 6,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-24T18:06:10.869Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7722933132923587853",
+      "text_start": "Just in for Christmas ✨\n\n• O Holy Night (from $14.99)\n• Glory in the Quiet (from",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-24T18:04:53.707Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122122205901543429",
+      "text_start": "Just in for Christmas ✨\n\n• O Holy Night (from $14.99)\n• Glory in the Quiet (from",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-24T01:07:10.053Z",
+      "link": "https://www.instagram.com/p/DhT-4NRIDDV/",
+      "text_start": "Serve the Lord with Gladness ✨\nChurch Volunteer Tote Bag\n\nMade to order, from $1",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-24T01:05:03.644Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7722669827046903053",
+      "text_start": "Serve the Lord with Gladness ✨\nChurch Volunteer Tote Bag\n\nMade to order, from $1",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-24T01:03:17.148Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122122029675543429",
+      "text_start": "Serve the Lord with Gladness ✨\nChurch Volunteer Tote Bag\n\nMade to order, from $1",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
@@ -27,10 +127,10 @@
       "link": "https://www.instagram.com/p/DhRaIAzjAvK/",
       "text_start": "Christ Our Joy ✨\nGraphic Sweatshirt\n\nMade to order, from $34.99. A thoughtful gi",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 5,
+        "engagementRate": 50,
+        "views": 6,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -47,11 +147,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 6,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 0.18,
+        "averageTimeWatched": 1.88
       }
     },
     {
@@ -64,8 +164,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 2,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -99,7 +199,7 @@
         "engagementRate": 2.17,
         "views": 46,
         "shares": 0,
-        "reach": 0,
+        "reach": 41,
         "totalTimeWatched": 1.75,
         "averageTimeWatched": 2.24
       }
@@ -114,8 +214,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 1,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -147,8 +247,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 1,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -180,8 +280,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 1,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -213,8 +313,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 2,
-        "reach": 1,
+        "impressions": 3,
+        "reach": 2,
         "shares": 0,
         "clicks": 0
       }
@@ -246,8 +346,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 1,
-        "reach": 1,
+        "impressions": 2,
+        "reach": 2,
         "shares": 0,
         "clicks": 0
       }
@@ -296,8 +396,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 2,
-        "reach": 2,
+        "impressions": 3,
+        "reach": 3,
         "shares": 0,
         "clicks": 0
       }
@@ -346,8 +446,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 1,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -396,8 +496,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 1,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -446,8 +546,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 1,
-        "reach": 1,
+        "impressions": 2,
+        "reach": 2,
         "shares": 0,
         "clicks": 0
       }
@@ -496,8 +596,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 2,
-        "reach": 2,
+        "impressions": 3,
+        "reach": 3,
         "shares": 0,
         "clicks": 0
       }
@@ -615,8 +715,8 @@
         "views": 74,
         "shares": 0,
         "reach": 68,
-        "totalTimeWatched": 2.3,
-        "averageTimeWatched": 1.86
+        "totalTimeWatched": 2.32,
+        "averageTimeWatched": 1.85
       }
     },
     {
@@ -729,8 +829,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 11,
-        "reach": 11,
+        "impressions": 12,
+        "reach": 12,
         "shares": 0,
         "clicks": 0
       }
@@ -762,8 +862,8 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 2.33,
-        "views": 43,
+        "engagementRate": 2.27,
+        "views": 44,
         "shares": 0,
         "reach": 43,
         "totalTimeWatched": 1.35,
