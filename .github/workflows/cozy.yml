@@ -14,8 +14,16 @@ on:
       mode:
         description: "run = schedule videos, dry_run = only show picks, probe = render one test video, post nothing, thumbs = only make/set thumbnails"
         type: choice
-        options: [run, dry_run, probe, thumbs]
+        options: [run, dry_run, probe, thumbs, repost]
         default: run
+      repost_date:
+        description: "repost mode only: the day (YYYY-MM-DD) whose video never reached YouTube"
+        type: string
+        default: ""
+      repost_at:
+        description: "repost mode only, optional: when to post it, e.g. 2026-12-22T12:00:00-06:00 (default: in 20 minutes)"
+        type: string
+        default: ""
   push:
     branches: [main]
     paths:
@@ -51,12 +59,15 @@ jobs:
           COZY_YT_CLIENT_ID: ${{ secrets.YT_THUMBNAILS_CLIENT_ID || secrets.COZY_YT_CLIENT_ID }}
           COZY_YT_CLIENT_SECRET: ${{ secrets.YT_THUMBNAILS_CLIENT_SECRET || secrets.COZY_YT_CLIENT_SECRET }}
           COZY_YT_REFRESH_TOKEN: ${{ secrets.YT_THUMNAILS_REFRESH_TOKEN || secrets.YT_THUMBNAILS_REFRESH_TOKEN || secrets.COZY_YT_REFRESH_TOKEN }}
+          REPOST_DATE: ${{ inputs.repost_date }}
+          REPOST_AT: ${{ inputs.repost_at }}
           MODE: ${{ inputs.mode || (github.event_name == 'schedule' && github.event.schedule != '23 10 * * *' && 'thumbs') || 'run' }}
         run: |
           case "$MODE" in
             probe) python cozy/poster.py --probe ;;
             dry_run) python cozy/poster.py --dry-run ;;
             thumbs) python cozy/poster.py --thumbs ;;
+            repost) python cozy/poster.py --repost "$REPOST_DATE" ;;
             *) python cozy/poster.py ;;
           esac
       - name: Save state
