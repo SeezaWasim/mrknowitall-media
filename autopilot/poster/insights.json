@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-25T10:42:24.740431+00:00",
+  "updated": "2026-12-25T20:37:36.945965+00:00",
   "posts": [
+    {
+      "pack": "20261216-12-sunlight-is-ancient",
+      "service": "instagram",
+      "sentAt": "2026-12-25T17:35:32.008Z",
+      "link": "https://www.instagram.com/reel/DhYUtnAht_j/",
+      "metrics": {},
+      "text_start": "The light hitting your face is 8 minutes old\u2026 but its energy started its journey"
+    },
+    {
+      "pack": "20261216-12-sunlight-is-ancient",
+      "service": "tiktok",
+      "sentAt": "2026-12-25T17:33:19.660Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7723295612237516050",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 37,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 2.1,
+        "averageTimeWatched": 3.01
+      },
+      "text_start": "The light hitting your face is 8 minutes old\u2026 but its energy started its journey"
+    },
     {
       "pack": "20261216-11-flamingos-pink-food",
       "service": "youtube",
@@ -10,7 +35,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       },
       "text_start": "Flamingos aren't born pink \ud83e\udda9 Their color comes from their food.\n\n\ud83d\udcac Did you know "
     },
@@ -19,7 +44,17 @@
       "service": "instagram",
       "sentAt": "2026-12-25T00:32:52.692Z",
       "link": "https://www.instagram.com/reel/DhWfyuAiQYS/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 112,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 10.2,
+        "averageTimeWatched": 5.89,
+        "reach": 104
+      },
       "text_start": "Flamingos aren't born pink \ud83e\udda9 Their color comes from their food.\n\n\ud83d\udcac Did you know "
     },
     {
@@ -31,11 +66,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 56,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 10.05,
+        "averageTimeWatched": 6.49
       },
       "text_start": "Flamingos aren't born pink \ud83e\udda9 Their color comes from their food.\n\n\ud83d\udcac Did you know "
     },
@@ -48,11 +83,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 14,
+        "views": 34,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.57,
-        "averageTimeWatched": 2.17
+        "totalTimeWatched": 2.2,
+        "averageTimeWatched": 3.23
       },
       "text_start": "The astronaut footprints on the Moon are probably still there \ud83d\udc63 And they could l"
     },
@@ -61,7 +96,17 @@
       "service": "instagram",
       "sentAt": "2026-12-24T17:35:10.650Z",
       "link": "https://www.instagram.com/reel/DhVv1kURfgL/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.85,
+        "views": 116,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 12.08,
+        "averageTimeWatched": 6.65,
+        "reach": 108
+      },
       "text_start": "The astronaut footprints on the Moon are probably still there \ud83d\udc63 And they could l"
     },
     {
@@ -73,12 +118,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 118,
+        "views": 120,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 22.82,
-        "averageTimeWatched": 13.04,
-        "reach": 105
+        "totalTimeWatched": 22.86,
+        "averageTimeWatched": 12.94,
+        "reach": 106
       },
       "text_start": "A forest in Utah is actually one giant living thing \ud83c\udf33 Tens of thousands of trees"
     },
@@ -91,7 +136,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 5
+        "views": 9
       },
       "text_start": "A forest in Utah is actually one giant living thing \ud83c\udf33 Tens of thousands of trees"
     },
@@ -120,13 +165,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 3.7,
-        "views": 34,
+        "engagementRate": 3.57,
+        "views": 35,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 2.35,
-        "averageTimeWatched": 4.69,
-        "reach": 27
+        "totalTimeWatched": 2.38,
+        "averageTimeWatched": 4.61,
+        "reach": 28
       },
       "text_start": "You're about a centimeter taller when you wake up than when you go to bed \ud83d\udccf Grav"
     },
@@ -139,11 +184,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 36,
+        "views": 56,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 3.08,
-        "averageTimeWatched": 3.51
+        "reach": 11,
+        "totalTimeWatched": 4.23,
+        "averageTimeWatched": 3.1
       },
       "text_start": "You're about a centimeter taller when you wake up than when you go to bed \ud83d\udccf Grav"
     },
@@ -156,7 +201,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 2
+        "views": 1
       },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
     },
@@ -166,14 +211,14 @@
       "sentAt": "2026-12-23T00:33:17.776Z",
       "link": "https://www.instagram.com/reel/DhRWKWSs2PH/",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 135,
+        "engagementRate": 0.83,
+        "views": 137,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 219.83,
-        "averageTimeWatched": 109.01,
+        "totalTimeWatched": 219.94,
+        "averageTimeWatched": 108.17,
         "reach": 121
       },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
@@ -189,9 +234,9 @@
         "engagementRate": 1.71,
         "views": 175,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 23.62,
-        "averageTimeWatched": 5.65
+        "reach": 42,
+        "totalTimeWatched": 23.65,
+        "averageTimeWatched": 5.63
       },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
     },
@@ -224,7 +269,7 @@
         "engagementRate": 0,
         "views": 73,
         "shares": 0,
-        "reach": 66,
+        "reach": 72,
         "totalTimeWatched": 6.05,
         "averageTimeWatched": 3.6
       },
@@ -272,7 +317,7 @@
         "engagementRate": 0,
         "views": 39,
         "shares": 0,
-        "reach": 33,
+        "reach": 39,
         "totalTimeWatched": 4.53,
         "averageTimeWatched": 5.04
       },
@@ -388,11 +433,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 81,
+        "views": 83,
         "shares": 0,
         "reach": 81,
-        "totalTimeWatched": 10.42,
-        "averageTimeWatched": 5.4
+        "totalTimeWatched": 10.47,
+        "averageTimeWatched": 5.32
       },
       "text_start": "The closest full moon since 2018 is almost here \ud83c\udf15 Look up on December 23. \ud83d\udcac Will"
     },
@@ -614,8 +659,8 @@
         "views": 72,
         "shares": 0,
         "reach": 72,
-        "totalTimeWatched": 10.05,
-        "averageTimeWatched": 6.16
+        "totalTimeWatched": 7.22,
+        "averageTimeWatched": 4.25
       },
       "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
     },
@@ -662,8 +707,8 @@
         "views": 61,
         "shares": 0,
         "reach": 61,
-        "totalTimeWatched": 10,
-        "averageTimeWatched": 6.26
+        "totalTimeWatched": 5.95,
+        "averageTimeWatched": 3.5
       },
       "text_start": "Cleopatra lived closer in time to the Moon landing than to the building of the G"
     },
