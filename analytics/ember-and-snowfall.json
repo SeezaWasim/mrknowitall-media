@@ -1,6 +1,6 @@
 {
   "account": "ember-and-snowfall",
-  "updated": "2026-12-24T19:14:19+00:00",
+  "updated": "2026-12-25T18:58:55+00:00",
   "channels": [
     {
       "id": "6b2158d8b77058c040d28b3a",
@@ -10,6 +10,19 @@
   ],
   "scheduled_posts": 3,
   "posts": [
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-25T00:02:27.227Z",
+      "link": "https://www.youtube.com/watch?v=y3jdHZIGMUE",
+      "text_start": "Settle into a cozy Christmas fireplace with soft Christmas music playing in the ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "youtube",
       "channelId": "6b2158d8b77058c040d28b3a",

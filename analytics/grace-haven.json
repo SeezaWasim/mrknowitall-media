@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-24T19:14:41+00:00",
+  "updated": "2026-12-25T18:58:58+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -18,8 +18,49 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 12,
+  "scheduled_posts": 15,
   "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-25T01:06:04.483Z",
+      "link": "https://www.instagram.com/p/DhWjoaZDgSL/",
+      "text_start": "O Holy Night ✨\nAccent Coffee Mug\n\nMade to order, from $14.99. A thoughtful gift ",
+      "metrics": {}
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-25T01:04:48.272Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7723040792104799501",
+      "text_start": "O Holy Night ✨\nAccent Coffee Mug\n\nMade to order, from $14.99. A thoughtful gift ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-25T01:03:00.484Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122122255281543429",
+      "text_start": "O Holy Night ✨\nAccent Coffee Mug\n\nMade to order, from $14.99. A thoughtful gift ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
@@ -29,12 +70,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 100,
-        "views": 6,
+        "engagementRate": 50,
+        "views": 10,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 1
+        "reach": 2
       }
     },
     {
@@ -47,11 +88,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 10,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 0.17,
+        "averageTimeWatched": 1.5
       }
     },
     {
@@ -80,7 +121,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1,
+        "views": 2,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -97,11 +138,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 10,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 1.6,
+        "averageTimeWatched": 8.8
       }
     },
     {
@@ -149,7 +190,7 @@
         "engagementRate": 0,
         "views": 6,
         "shares": 0,
-        "reach": 0,
+        "reach": 5,
         "totalTimeWatched": 0.18,
         "averageTimeWatched": 1.88
       }
@@ -199,7 +240,7 @@
         "engagementRate": 2.17,
         "views": 46,
         "shares": 0,
-        "reach": 41,
+        "reach": 44,
         "totalTimeWatched": 1.75,
         "averageTimeWatched": 2.24
       }
@@ -482,8 +523,8 @@
         "views": 20,
         "shares": 0,
         "reach": 19,
-        "totalTimeWatched": 0.32,
-        "averageTimeWatched": 0.99
+        "totalTimeWatched": 0.3,
+        "averageTimeWatched": 0.9
       }
     },
     {
@@ -865,8 +906,8 @@
         "engagementRate": 2.27,
         "views": 44,
         "shares": 0,
-        "reach": 43,
-        "totalTimeWatched": 1.35,
+        "reach": 44,
+        "totalTimeWatched": 1.37,
         "averageTimeWatched": 0.95
       }
     },

@@ -1,12 +1,17 @@
 {
-  "updated": "2026-12-24T19:13:58+00:00",
+  "updated": "2026-12-25T18:58:52+00:00",
   "profiles": {
     "youtube-ember-and-snowfall": {
       "url": "https://www.youtube.com/@EmberandSnowfall/videos",
       "followers": null,
-      "videos_listed": 7,
+      "videos_listed": 8,
       "views_listed": 29,
       "videos": [
+        {
+          "title": "Cozy Christmas Fireplace Ambience 🎄 Relaxing Christmas Music",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=y3jdHZIGMUE"
+        },
         {
           "title": "Cozy Christmas Night Ambience 🌙 Christmas Tree & Soft Christmas Music",
           "views": 0,
@@ -47,9 +52,14 @@
     "youtube-mr-know-it-all": {
       "url": "https://www.youtube.com/@Mr.KnowItAll-j2x/shorts",
       "followers": null,
-      "videos_listed": 23,
+      "videos_listed": 24,
       "views_listed": 0,
       "videos": [
+        {
+          "title": "Flamingos Are Pink Because of What They Eat 🦩 #Shorts",
+          "views": null,
+          "url": "https://www.youtube.com/shorts/vUfIyJFiZKk"
+        },
         {
           "title": "This Whole Forest Is One Single Tree 🌳 #Shorts",
           "views": null,
