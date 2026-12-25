@@ -99,7 +99,6 @@
         "https://pixabay.com/videos/id-143498/"
       ],
       "post_id": "6b26a3e3f5ecdd771cd1d070",
-      "release": "cozy-20261221-s",
       "theme": "christmas",
       "thumb": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-20261221-s/thumb.jpg",
       "thumb_set": "DHgzwyvPR98",
@@ -202,12 +201,32 @@
       "theme": "christmas-sleep",
       "thumb": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-20261226-s/thumb.jpg",
       "title": "Cozy Christmas Night Ambience \ud83c\udf19 Christmas Tree & Soft Christmas Music"
+    },
+    "2026-12-27": {
+      "clips": [
+        "https://pixabay.com/videos/id-98983/",
+        "https://pixabay.com/videos/id-45338/",
+        "https://pixabay.com/videos/id-150154/",
+        "https://pixabay.com/videos/id-103801/",
+        "https://pixabay.com/videos/id-202877/",
+        "https://pixabay.com/videos/id-137671/",
+        "https://pixabay.com/videos/id-7070/",
+        "https://pixabay.com/videos/id-98979/",
+        "https://pixabay.com/videos/id-63973/",
+        "https://pixabay.com/videos/id-223112/"
+      ],
+      "post_id": "6b2ea5ac6a8dfd2bf7dc6300",
+      "release": "cozy-20261227-s",
+      "theme": "winter",
+      "thumb": "https://github.com/SeezaWasim/mrknowitall-media/releases/download/cozy-20261227-s/thumb.jpg",
+      "title": "Cozy Winter Snowy Window \u2744\ufe0f Calm Music & Snowy Ambience"
     }
   },
   "used": {
     "100056": "2026-12-19",
     "100057": "2026-12-21",
     "100317": "2026-12-18",
+    "103801": "2026-12-27",
     "11474": "2026-12-25",
     "11798": "2026-12-17",
     "12938": "2026-12-19",
@@ -216,6 +235,7 @@
     "137614": "2026-12-19",
     "137660": "2026-12-23",
     "137662": "2026-12-17",
+    "137671": "2026-12-27",
     "138200": "2026-12-17",
     "139834": "2026-12-18",
     "140476": "2026-12-17",
@@ -245,6 +265,7 @@
     "143882": "2026-12-23",
     "143971": "2026-12-25",
     "144217": "2026-12-25",
+    "150154": "2026-12-27",
     "16659": "2026-12-26",
     "179453": "2026-12-22",
     "183485": "2026-12-18",
@@ -274,7 +295,9 @@
     "19936": "2026-12-19",
     "19940": "2026-12-19",
     "20194": "2026-12-17",
+    "202877": "2026-12-27",
     "21061": "2026-12-18",
+    "223112": "2026-12-27",
     "238833": "2026-12-18",
     "239373": "2026-12-24",
     "239376": "2026-12-25",
@@ -308,6 +331,7 @@
     "385133": "2026-12-26",
     "385360": "2026-12-25",
     "44263": "2026-12-23",
+    "45338": "2026-12-27",
     "51717": "2026-12-21",
     "51818": "2026-12-24",
     "53298": "2026-12-20",
@@ -318,6 +342,8 @@
     "58522": "2026-12-17",
     "59893": "2026-12-21",
     "6310": "2026-12-19",
+    "63973": "2026-12-27",
+    "7070": "2026-12-27",
     "71710": "2026-12-21",
     "74718": "2026-12-18",
     "8119": "2026-12-19",
@@ -337,7 +363,9 @@
     "98390": "2026-12-20",
     "98956": "2026-12-17",
     "98977": "2026-12-17",
+    "98979": "2026-12-27",
     "98981": "2026-12-19",
+    "98983": "2026-12-27",
     "99438": "2026-12-17"
   }
 }
