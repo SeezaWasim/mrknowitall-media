@@ -1,20 +1,25 @@
 {
-  "updated": "2026-12-23T19:17:34+00:00",
+  "updated": "2026-12-24T19:13:58+00:00",
   "profiles": {
     "youtube-ember-and-snowfall": {
       "url": "https://www.youtube.com/@EmberandSnowfall/videos",
       "followers": null,
-      "videos_listed": 6,
-      "views_listed": 25,
+      "videos_listed": 7,
+      "views_listed": 29,
       "videos": [
         {
-          "title": "Christmas Snowy Window for Studying & Focus 🎄 Cozy Ambience",
+          "title": "Cozy Christmas Night Ambience 🌙 Christmas Tree & Soft Christmas Music",
           "views": 0,
+          "url": "https://www.youtube.com/watch?v=13B1Yo5R43U"
+        },
+        {
+          "title": "Christmas Snowy Window for Studying & Focus 🎄 Cozy Ambience",
+          "views": 1,
           "url": "https://www.youtube.com/watch?v=uQe-t729M3o"
         },
         {
           "title": "Fireplace on Christmas Eve 🎄 Cozy Christmas Music & Ambience",
-          "views": 4,
+          "views": 5,
           "url": "https://www.youtube.com/watch?v=DHgzwyvPR98"
         },
         {
@@ -34,7 +39,7 @@
         },
         {
           "title": "Cozy Christmas Study Ambience 📚 Fireplace with Christmas Music",
-          "views": 11,
+          "views": 13,
           "url": "https://www.youtube.com/watch?v=iSig9dDxx7Y"
         }
       ]
@@ -42,9 +47,14 @@
     "youtube-mr-know-it-all": {
       "url": "https://www.youtube.com/@Mr.KnowItAll-j2x/shorts",
       "followers": null,
-      "videos_listed": 22,
+      "videos_listed": 23,
       "views_listed": 0,
       "videos": [
+        {
+          "title": "This Whole Forest Is One Single Tree 🌳 #Shorts",
+          "views": null,
+          "url": "https://www.youtube.com/shorts/53TVAGcx3sI"
+        },
         {
           "title": "Sound Travels 4x Faster in Water 🌊 #Shorts",
           "views": null,

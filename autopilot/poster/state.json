@@ -313,7 +313,8 @@
       "post_ids": {
         "tiktok": "6b264e2687352906be137402",
         "instagram": "6b264e2787352906be13740b"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-23T00:30:00.000Z",
@@ -324,7 +325,8 @@
         "tiktok": "6b26502da35e6e409db4c249",
         "youtube": "6b26502e87352906be142389",
         "instagram": "6b26502e26775268ff4004e8"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-23T17:30:00.000Z",
@@ -434,6 +436,29 @@
         "instagram": "6b2cf6c1a67e7d5caa87ccfe"
       },
       "layout": "full"
+    },
+    {
+      "slot": "2026-12-28T17:30:00.000Z",
+      "pack": "20261220-00-trex-closer-to-us",
+      "repo_path": "v/20261220-00-trex-closer-to-us.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261220-00-trex-closer-to-us.mp4",
+      "post_ids": {
+        "tiktok": "6b2e4a0f20526577bb4d2a42",
+        "instagram": "6b2e4a109150bd720a347e10"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2026-12-29T00:30:00.000Z",
+      "pack": "20261220-01-harvard-older-than-calculus",
+      "repo_path": "v/20261220-01-harvard-older-than-calculus.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261220-01-harvard-older-than-calculus.mp4",
+      "post_ids": {
+        "tiktok": "6b2e4b8d6a8dfd2bf7bc0c81",
+        "youtube": "6b2e4b8e3b7750b7ea836c8a",
+        "instagram": "6b2e4b8e6a8dfd2bf7bc0ec9"
+      },
+      "layout": "full"
     }
   ],
   "tries": {
@@ -441,5 +466,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-24T10:30:08.168426+00:00"
+  "last_sync": "2026-12-25T10:42:24.741848+00:00"
 }

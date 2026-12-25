@@ -1,6 +1,6 @@
 {
   "account": "mr-know-it-all",
-  "updated": "2026-12-23T19:17:44+00:00",
+  "updated": "2026-12-24T19:14:38+00:00",
   "channels": [
     {
       "id": "6b157dda5ead0a865d338808",
@@ -23,17 +23,17 @@
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-23T17:38:29.251Z",
-      "link": "https://www.instagram.com/reel/DhTLfIMvK_H/",
-      "text_start": "You're about a centimeter taller when you wake up than when you go to bed 📏 Grav",
+      "sentAt": "2026-12-24T17:35:10.650Z",
+      "link": "https://www.instagram.com/reel/DhVv1kURfgL/",
+      "text_start": "The astronaut footprints on the Moon are probably still there 👣 And they could l",
       "metrics": {}
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-23T17:34:51.753Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722553859251375380",
-      "text_start": "You're about a centimeter taller when you wake up than when you go to bed 📏 Grav",
+      "sentAt": "2026-12-24T17:33:47.960Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7722924818349231361",
+      "text_start": "The astronaut footprints on the Moon are probably still there 👣 And they could l",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -48,27 +48,27 @@
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-23T00:33:17.776Z",
-      "link": "https://www.instagram.com/reel/DhRWKWSs2PH/",
-      "text_start": "Sound moves more than four times faster through water than through air 🌊 Whales ",
+      "sentAt": "2026-12-24T00:33:30.546Z",
+      "link": "https://www.instagram.com/reel/DhT7Aj3ssbe/",
+      "text_start": "A forest in Utah is actually one giant living thing 🌳 Tens of thousands of trees",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 132,
+        "views": 118,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 219.24,
-        "averageTimeWatched": 112.43,
-        "reach": 117
+        "totalTimeWatched": 22.82,
+        "averageTimeWatched": 13.04,
+        "reach": 105
       }
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-23T00:32:58.009Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722290529697877255",
-      "text_start": "Sound moves more than four times faster through water than through air 🌊 Whales ",
+      "sentAt": "2026-12-24T00:32:03.564Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7722661552934980865",
+      "text_start": "A forest in Utah is actually one giant living thing 🌳 Tens of thousands of trees",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -83,6 +83,89 @@
     {
       "service": "youtube",
       "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-24T00:31:20.549Z",
+      "link": "https://www.youtube.com/shorts/53TVAGcx3sI",
+      "text_start": "A forest in Utah is actually one giant living thing 🌳 Tens of thousands of trees",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-23T17:38:29.251Z",
+      "link": "https://www.instagram.com/reel/DhTLfIMvK_H/",
+      "text_start": "You're about a centimeter taller when you wake up than when you go to bed 📏 Grav",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 3.7,
+        "views": 34,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 2.35,
+        "averageTimeWatched": 4.69,
+        "reach": 27
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-23T17:34:51.753Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7722553859251375380",
+      "text_start": "You're about a centimeter taller when you wake up than when you go to bed 📏 Grav",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 11,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.8,
+        "averageTimeWatched": 2.86
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-23T00:33:17.776Z",
+      "link": "https://www.instagram.com/reel/DhRWKWSs2PH/",
+      "text_start": "Sound moves more than four times faster through water than through air 🌊 Whales ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 135,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 219.83,
+        "averageTimeWatched": 109.01,
+        "reach": 121
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-23T00:32:58.009Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7722290529697877255",
+      "text_start": "Sound moves more than four times faster through water than through air 🌊 Whales ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 41,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 4.53,
+        "averageTimeWatched": 4.95
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
       "sentAt": "2026-12-23T00:31:11.643Z",
       "link": "https://www.youtube.com/shorts/q0IC5nbFr78",
       "text_start": "Sound moves more than four times faster through water than through air 🌊 Whales ",
@@ -90,7 +173,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1
+        "views": 2
       }
     },
     {
@@ -121,11 +204,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 64,
+        "views": 72,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 5.25,
-        "averageTimeWatched": 3.62
+        "totalTimeWatched": 6,
+        "averageTimeWatched": 3.64
       }
     },
     {
@@ -137,13 +220,13 @@
       "metrics": {
         "reactions": 3,
         "comments": 0,
-        "engagementRate": 3.57,
-        "views": 123,
+        "engagementRate": 3.54,
+        "views": 125,
         "shares": 1,
         "saves": 0,
-        "totalTimeWatched": 14.06,
-        "averageTimeWatched": 7.46,
-        "reach": 112
+        "totalTimeWatched": 14.15,
+        "averageTimeWatched": 7.45,
+        "reach": 113
       }
     },
     {
@@ -156,11 +239,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 33,
+        "views": 39,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 4.13,
-        "averageTimeWatched": 5.4
+        "totalTimeWatched": 4.47,
+        "averageTimeWatched": 5.06
       }
     },
     {
@@ -206,9 +289,9 @@
         "engagementRate": 1.25,
         "views": 80,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 3.43,
-        "averageTimeWatched": 2.17
+        "reach": 25,
+        "totalTimeWatched": 3.52,
+        "averageTimeWatched": 2.18
       }
     },
     {
@@ -241,7 +324,7 @@
         "engagementRate": 0,
         "views": 79,
         "shares": 0,
-        "reach": 0,
+        "reach": 73,
         "totalTimeWatched": 10.1,
         "averageTimeWatched": 5.57
       }
@@ -289,7 +372,7 @@
         "engagementRate": 0,
         "views": 81,
         "shares": 0,
-        "reach": 33,
+        "reach": 81,
         "totalTimeWatched": 10.42,
         "averageTimeWatched": 5.4
       }
@@ -513,8 +596,8 @@
         "views": 72,
         "shares": 0,
         "reach": 72,
-        "totalTimeWatched": 9.97,
-        "averageTimeWatched": 6.17
+        "totalTimeWatched": 10.05,
+        "averageTimeWatched": 6.16
       }
     },
     {
@@ -679,8 +762,8 @@
         "views": 63,
         "shares": 0,
         "reach": 63,
-        "totalTimeWatched": 6.22,
-        "averageTimeWatched": 4.29
+        "totalTimeWatched": 4.32,
+        "averageTimeWatched": 2.73
       }
     },
     {
@@ -696,8 +779,8 @@
         "views": 23,
         "shares": 0,
         "reach": 23,
-        "totalTimeWatched": 3.03,
-        "averageTimeWatched": 4.24
+        "totalTimeWatched": 1.63,
+        "averageTimeWatched": 2.28
       }
     },
     {
@@ -745,7 +828,7 @@
         "shares": 0,
         "reach": 86,
         "totalTimeWatched": 9.22,
-        "averageTimeWatched": 4.35
+        "averageTimeWatched": 4.32
       }
     },
     {
@@ -811,7 +894,7 @@
         "shares": 0,
         "reach": 56,
         "totalTimeWatched": 2.95,
-        "averageTimeWatched": 1.95
+        "averageTimeWatched": 1.92
       }
     },
     {
