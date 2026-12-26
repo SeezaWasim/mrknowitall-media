@@ -1,12 +1,17 @@
 {
-  "updated": "2026-12-25T18:58:52+00:00",
+  "updated": "2026-12-26T17:50:06+00:00",
   "profiles": {
     "youtube-ember-and-snowfall": {
       "url": "https://www.youtube.com/@EmberandSnowfall/videos",
       "followers": null,
-      "videos_listed": 8,
+      "videos_listed": 9,
       "views_listed": 29,
       "videos": [
+        {
+          "title": "Christmas Fireplace for Studying & Focus 🎄 Cozy Ambience",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=DPwXc3kxaYw"
+        },
         {
           "title": "Cozy Christmas Fireplace Ambience 🎄 Relaxing Christmas Music",
           "views": 0,
@@ -52,9 +57,14 @@
     "youtube-mr-know-it-all": {
       "url": "https://www.youtube.com/@Mr.KnowItAll-j2x/shorts",
       "followers": null,
-      "videos_listed": 24,
+      "videos_listed": 25,
       "views_listed": 0,
       "videos": [
+        {
+          "title": "Scientists Found a New Mammal in Colorado Lighter Than a Dime 🔍 #Shorts",
+          "views": null,
+          "url": "https://www.youtube.com/shorts/6t3I1cVQo3I"
+        },
         {
           "title": "Flamingos Are Pink Because of What They Eat 🦩 #Shorts",
           "views": null,

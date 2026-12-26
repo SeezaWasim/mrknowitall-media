@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-25T18:58:56+00:00",
+  "updated": "2026-12-26T17:50:09+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -43,7 +43,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 3
       }
     },
     {
@@ -82,7 +82,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 4
+        "views": 5
       }
     },
     {
@@ -142,13 +142,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 16.67,
-        "views": 7,
+        "engagementRate": 14.29,
+        "views": 8,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 1.05,
-        "averageTimeWatched": 9,
-        "reach": 6
+        "totalTimeWatched": 1.41,
+        "averageTimeWatched": 10.55,
+        "reach": 7
       }
     },
     {
@@ -198,7 +198,7 @@
         "engagementRate": 0.99,
         "views": 101,
         "shares": 0,
-        "reach": 97,
+        "reach": 98,
         "totalTimeWatched": 19.53,
         "averageTimeWatched": 11.06
       }
@@ -248,11 +248,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 114,
+        "views": 115,
         "shares": 0,
         "reach": 98,
         "totalTimeWatched": 15.2,
-        "averageTimeWatched": 7.86
+        "averageTimeWatched": 7.8
       }
     },
     {
@@ -312,13 +312,13 @@
       "metrics": {
         "reactions": 10,
         "comments": 0,
-        "engagementRate": 8.13,
-        "views": 132,
+        "engagementRate": 8.06,
+        "views": 133,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 18.72,
-        "averageTimeWatched": 8.78,
-        "reach": 123
+        "totalTimeWatched": 18.73,
+        "averageTimeWatched": 8.71,
+        "reach": 124
       }
     },
     {
@@ -448,7 +448,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 108,
+        "views": 109,
         "shares": 0,
         "reach": 87,
         "totalTimeWatched": 13.18,
@@ -531,7 +531,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 52,
+        "views": 54,
         "shares": 0,
         "reach": 49,
         "totalTimeWatched": 7.63,
@@ -578,12 +578,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.5,
-        "views": 202,
+        "engagementRate": 0.49,
+        "views": 204,
         "shares": 0,
-        "reach": 171,
-        "totalTimeWatched": 33.13,
-        "averageTimeWatched": 9.75
+        "reach": 175,
+        "totalTimeWatched": 33.23,
+        "averageTimeWatched": 9.59
       }
     },
     {
