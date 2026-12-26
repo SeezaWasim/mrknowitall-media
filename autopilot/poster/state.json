@@ -348,7 +348,8 @@
         "tiktok": "6b27a445544619e160fa5c6b",
         "youtube": "6b27a446425e7504c4963601",
         "instagram": "6b27a446ba690c34a1361cd1"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-24T17:30:00.000Z",
@@ -460,6 +461,29 @@
         "instagram": "6b2e4b8e6a8dfd2bf7bc0ec9"
       },
       "layout": "full"
+    },
+    {
+      "slot": "2026-12-29T17:30:00.000Z",
+      "pack": "20261220-02-fax-older-than-telephone",
+      "repo_path": "v/20261220-02-fax-older-than-telephone.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261220-02-fax-older-than-telephone.mp4",
+      "post_ids": {
+        "tiktok": "6b2f94193b7750b7eaf0820b",
+        "instagram": "6b2f941a73b72b98a40fd284"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2026-12-30T00:30:00.000Z",
+      "pack": "20261220-03-lighter-older-than-match",
+      "repo_path": "v/20261220-03-lighter-older-than-match.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261220-03-lighter-older-than-match.mp4",
+      "post_ids": {
+        "tiktok": "6b2f959d9150bd720aa287b6",
+        "youtube": "6b2f959e73b72b98a4104f2f",
+        "instagram": "6b2f959e20526577bbbc7083"
+      },
+      "layout": "full"
     }
   ],
   "tries": {
@@ -467,5 +491,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-25T20:37:36.947705+00:00"
+  "last_sync": "2026-12-26T10:09:47.875392+00:00"
 }

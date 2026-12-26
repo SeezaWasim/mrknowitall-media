@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-25T20:37:36.945965+00:00",
+  "updated": "2026-12-26T10:09:47.873168+00:00",
   "posts": [
+    {
+      "pack": "20261216-13-shrew-new-mammal-colorado",
+      "service": "instagram",
+      "sentAt": "2026-12-26T00:32:10.646Z",
+      "link": "https://www.instagram.com/reel/DhZEiroCqeH/",
+      "metrics": {},
+      "text_start": "America just got a brand new mammal \ud83d\udc3e And it weighs less than a dime.\n\n\ud83d\udcac Have yo"
+    },
+    {
+      "pack": "20261216-13-shrew-new-mammal-colorado",
+      "service": "youtube",
+      "sentAt": "2026-12-26T00:30:46.235Z",
+      "link": "https://www.youtube.com/shorts/6t3I1cVQo3I",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      },
+      "text_start": "America just got a brand new mammal \ud83d\udc3e And it weighs less than a dime.\n\n\ud83d\udcac Have yo"
+    },
+    {
+      "pack": "20261216-13-shrew-new-mammal-colorado",
+      "service": "tiktok",
+      "sentAt": "2026-12-26T00:31:34.283Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723403630186892550?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.69,
+        "views": 59,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 5.12,
+        "averageTimeWatched": 3.61
+      },
+      "text_start": "America just got a brand new mammal \ud83d\udc3e And it weighs less than a dime. \ud83d\udcac Have you"
+    },
     {
       "pack": "20261216-12-sunlight-is-ancient",
       "service": "instagram",
@@ -13,16 +51,16 @@
       "pack": "20261216-12-sunlight-is-ancient",
       "service": "tiktok",
       "sentAt": "2026-12-25T17:33:19.660Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7723295612237516050",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723295612237516050?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 37,
+        "views": 72,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 2.1,
-        "averageTimeWatched": 3.01
+        "totalTimeWatched": 4.63,
+        "averageTimeWatched": 2.96
       },
       "text_start": "The light hitting your face is 8 minutes old\u2026 but its energy started its journey"
     },
@@ -61,7 +99,7 @@
       "pack": "20261216-11-flamingos-pink-food",
       "service": "tiktok",
       "sentAt": "2026-12-25T00:31:43.341Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7723032581540777268",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723032581540777268?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -72,20 +110,20 @@
         "totalTimeWatched": 10.05,
         "averageTimeWatched": 6.49
       },
-      "text_start": "Flamingos aren't born pink \ud83e\udda9 Their color comes from their food.\n\n\ud83d\udcac Did you know "
+      "text_start": "Flamingos aren't born pink \ud83e\udda9 Their color comes from their food. \ud83d\udcac Did you know t"
     },
     {
       "pack": "20261216-10-moon-footprints-last",
       "service": "tiktok",
       "sentAt": "2026-12-24T17:33:47.960Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722924818349231361",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722924818349231361?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 34,
         "shares": 0,
-        "reach": 0,
+        "reach": 23,
         "totalTimeWatched": 2.2,
         "averageTimeWatched": 3.23
       },
@@ -144,14 +182,14 @@
       "pack": "20261216-09-pando-one-tree-forest",
       "service": "tiktok",
       "sentAt": "2026-12-24T00:32:03.564Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722661552934980865",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722661552934980865?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 1,
         "comments": 0,
         "engagementRate": 1.43,
         "views": 70,
         "shares": 0,
-        "reach": 0,
+        "reach": 70,
         "totalTimeWatched": 6.15,
         "averageTimeWatched": 3.74
       },
@@ -179,14 +217,14 @@
       "pack": "20261216-08-taller-in-the-morning",
       "service": "tiktok",
       "sentAt": "2026-12-23T17:34:51.753Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722553859251375380",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722553859251375380?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 56,
         "shares": 0,
-        "reach": 11,
+        "reach": 46,
         "totalTimeWatched": 4.23,
         "averageTimeWatched": 3.1
       },
@@ -227,14 +265,14 @@
       "pack": "20261216-07-sound-faster-in-water",
       "service": "tiktok",
       "sentAt": "2026-12-23T00:32:58.009Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722290529697877255",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722290529697877255?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 3,
         "comments": 0,
         "engagementRate": 1.71,
         "views": 175,
         "shares": 0,
-        "reach": 42,
+        "reach": 175,
         "totalTimeWatched": 23.65,
         "averageTimeWatched": 5.63
       },
@@ -262,14 +300,14 @@
       "pack": "20261216-06-sloth-holds-breath",
       "service": "tiktok",
       "sentAt": "2026-12-22T17:33:44.447Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722182639834189064",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722182639834189064?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 73,
         "shares": 0,
-        "reach": 72,
+        "reach": 73,
         "totalTimeWatched": 6.05,
         "averageTimeWatched": 3.6
       },
@@ -659,8 +697,8 @@
         "views": 72,
         "shares": 0,
         "reach": 72,
-        "totalTimeWatched": 7.22,
-        "averageTimeWatched": 4.25
+        "totalTimeWatched": 10.05,
+        "averageTimeWatched": 6.16
       },
       "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
     },
