@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-26T10:09:47.873168+00:00",
+  "updated": "2026-12-26T19:29:02.348633+00:00",
   "posts": [
+    {
+      "pack": "20261216-13z-sharks-older-than-saturns-rings",
+      "service": "tiktok",
+      "sentAt": "2026-12-26T17:32:45.713Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7723666753372392756",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 4.35,
+        "views": 23,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.7,
+        "averageTimeWatched": 2.84
+      },
+      "text_start": "Sharks were here before trees, and maybe before Saturn even had its rings \ud83e\udd88 Spac"
+    },
+    {
+      "pack": "20261216-13z-sharks-older-than-saturns-rings",
+      "service": "instagram",
+      "sentAt": "2026-12-26T17:35:33.785Z",
+      "link": "https://www.instagram.com/reel/Dha5d1hgKzO/",
+      "metrics": {},
+      "text_start": "Sharks were here before trees, and maybe before Saturn even had its rings \ud83e\udd88 Spac"
+    },
     {
       "pack": "20261216-13-shrew-new-mammal-colorado",
       "service": "instagram",
       "sentAt": "2026-12-26T00:32:10.646Z",
       "link": "https://www.instagram.com/reel/DhZEiroCqeH/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 155,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 15.84,
+        "averageTimeWatched": 6.6,
+        "reach": 146
+      },
       "text_start": "America just got a brand new mammal \ud83d\udc3e And it weighs less than a dime.\n\n\ud83d\udcac Have yo"
     },
     {
@@ -30,12 +65,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.69,
-        "views": 59,
+        "engagementRate": 1.59,
+        "views": 63,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 5.12,
-        "averageTimeWatched": 3.61
+        "totalTimeWatched": 5.8,
+        "averageTimeWatched": 3.75
       },
       "text_start": "America just got a brand new mammal \ud83d\udc3e And it weighs less than a dime. \ud83d\udcac Have you"
     },
@@ -44,7 +79,17 @@
       "service": "instagram",
       "sentAt": "2026-12-25T17:35:32.008Z",
       "link": "https://www.instagram.com/reel/DhYUtnAht_j/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 110,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 6.89,
+        "averageTimeWatched": 3.94,
+        "reach": 104
+      },
       "text_start": "The light hitting your face is 8 minutes old\u2026 but its energy started its journey"
     },
     {
@@ -56,11 +101,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 72,
+        "views": 75,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 4.63,
-        "averageTimeWatched": 2.96
+        "totalTimeWatched": 4.93,
+        "averageTimeWatched": 2.97
       },
       "text_start": "The light hitting your face is 8 minutes old\u2026 but its energy started its journey"
     },
@@ -86,12 +131,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 112,
+        "views": 116,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 10.2,
+        "totalTimeWatched": 10.31,
         "averageTimeWatched": 5.89,
-        "reach": 104
+        "reach": 105
       },
       "text_start": "Flamingos aren't born pink \ud83e\udda9 Their color comes from their food.\n\n\ud83d\udcac Did you know "
     },
@@ -107,8 +152,8 @@
         "views": 56,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 10.05,
-        "averageTimeWatched": 6.49
+        "totalTimeWatched": 10.07,
+        "averageTimeWatched": 6.43
       },
       "text_start": "Flamingos aren't born pink \ud83e\udda9 Their color comes from their food. \ud83d\udcac Did you know t"
     },
@@ -697,8 +742,8 @@
         "views": 72,
         "shares": 0,
         "reach": 72,
-        "totalTimeWatched": 10.05,
-        "averageTimeWatched": 6.16
+        "totalTimeWatched": 7.22,
+        "averageTimeWatched": 4.25
       },
       "text_start": "The Eiffel Tower gets taller every summer \u2600\ufe0f Up to 15 cm, and then it shrinks ba"
     },
