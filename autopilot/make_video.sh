@@ -55,6 +55,14 @@ else
 fi
 
 FF="$(uv run python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')"
+# The ffmpeg bundled with imageio has no drawtext filter on Linux (the cloud runner), which silently
+# dropped the hook, dates and recap card. Use the installed ffmpeg when only that one can draw text.
+can_draw_text() { case "$("$1" -hide_banner -filters 2>/dev/null)" in *" drawtext "*) return 0;; esac; return 1; }
+if ! can_draw_text "$FF"; then
+  SYSFF="$(command -v ffmpeg || true)"
+  if [ -n "$SYSFF" ] && can_draw_text "$SYSFF"; then FF="$SYSFF"
+  else echo "::warning::No ffmpeg with drawtext found - the hook, dates and recap card will be missing"; fi
+fi
 BASE="$HERE/MoneyPrinterTurbo/storage/_base_tmp.mp4"
 rm -f "$BASE"
 
@@ -110,7 +118,7 @@ if [ -n "$GP" ]; then
     if "$FF" -v error -y -i "$RAW" -ss "$OFF" -stream_loop -1 -i "$GP" -filter_complex \
     "[0:v]scale=1080:1080,setsar=1[story];[1:v]crop=iw:ih*0.78:0:ih*0.06,scale=1080:840:force_original_aspect_ratio=increase,crop=1080:840,setsar=1[game];[game][story]vstack=inputs=2$(H="${HOOKF//HOOKY/$SPLIT_HOOKY}"; echo "${H//VSY/840-text_h-60}")${ENDF//HOOKY/(840-text_h)/2},format=yuv420p[v]" \
     -map "[v]" -map 0:a -shortest -c:v libx264 -preset veryfast -crf 20 -c:a aac -b:a 192k "$BASE"; then break; fi
-    echo ">> text overlays not supported here - making the video without them"; HOOKF=""; ENDF=""
+    echo "::warning::Text overlays failed - making the video without the hook, dates and recap card"; HOOKF=""; ENDF=""
   done
 else
   # no gameplay: put the square story in the middle of a 9:16 frame over a blurred copy
@@ -119,7 +127,7 @@ else
     if "$FF" -v error -y -i "$RAW" -filter_complex \
     "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=20[bg];[0:v]scale=1080:1080[fg];[bg][fg]overlay=0:420$(H="${HOOKF//HOOKY/(420-text_h)/2}"; echo "${H//VSY/500}")${ENDF//HOOKY/(420-text_h)/2},format=yuv420p[v]" \
     -map "[v]" -map 0:a -c:v libx264 -preset veryfast -crf 20 -c:a aac -b:a 192k "$BASE"; then break; fi
-    echo ">> text overlays not supported here - making the video without them"; HOOKF=""; ENDF=""
+    echo "::warning::Text overlays failed - making the video without the hook, dates and recap card"; HOOKF=""; ENDF=""
   done
 fi
 

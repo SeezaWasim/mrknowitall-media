@@ -4,10 +4,12 @@
 - save_insights():    pulls metrics for sent posts into poster/insights.json (no keys inside)
 - run_jobs():         one-off jobs Claude drops into poster/jobs.json, e.g.
                       {"retag": true, "tiktok_backfill": true}
+                      {"swap_video": ["<pack name>", ...]} after replacing v/<pack name>.mp4
 """
 import datetime as dt
 import json
 import pathlib
+import time
 
 import requests
 
@@ -109,6 +111,35 @@ def edit_post(key, inp):
         raise RuntimeError(f"{res['__typename']}: {res.get('message')}")
 
 
+def swap_video(key, state_row, pack, metadata, log):
+    """Point an already scheduled post at the replaced v/<name>.mp4. Same post, same slot, no new post."""
+    local = ROOT.parent / state_row["repo_path"]
+    size = str(local.stat().st_size)
+    url = f"{state_row['url']}?v={size}"          # new address, so nobody serves a cached old copy
+    for _ in range(30):                            # wait until GitHub Pages serves the new file
+        r = requests.head(url, timeout=30, headers={"Accept-Encoding": "identity"})
+        if r.status_code == 200 and r.headers.get("content-length") == size:
+            break
+        time.sleep(20)
+    else:
+        raise RuntimeError(f"{url} is not serving the new file yet")
+    failed = []
+    for plat, pid in state_row.get("post_ids", {}).items():
+        inp = {"id": pid, "assets": [{"video": {"url": url, "metadata": {
+            "thumbnailOffset": 1500, "title": pack["youtube_title"][:100]}}}]}
+        md = metadata(pack, plat)
+        if md:
+            inp["metadata"] = md
+        try:
+            edit_post(key, inp)
+            log(f"   new video set on {plat} for {state_row['pack']} (post {pid})")
+        except Exception as e:
+            log(f"   could not swap the {plat} video for {state_row['pack']}: {e}")
+            failed.append(plat)
+    if failed:
+        raise RuntimeError(f"not swapped on {', '.join(failed)}")
+
+
 def run_jobs(key, state, channels, find_pack, build_caption, platform_metadata, create_post, log):
     """Run one-off jobs from jobs.json, then mark it done."""
     if not JOBS.exists():
@@ -147,5 +178,20 @@ def run_jobs(key, state, channels, find_pack, build_caption, platform_metadata, 
                 b["post_ids"]["tiktok"] = create_post(by_service["tiktok"], pack, b["url"], slot)
             except Exception as e:
                 log(f"   could not add TikTok post for {b['pack']}: {e}")
+
+    retry = []
+    for name in jobs.get("swap_video", []):
+        row = next((b for b in future if b["pack"] == name), None)
+        if not row:
+            log(f"   swap_video: {name} is no longer waiting to post - skipped")
+            continue
+        try:
+            swap_video(key, row, find_pack(name), platform_metadata, log)
+        except Exception as e:
+            log(f"   swap_video: {name} will be tried again next run: {e}")
+            retry.append(name)
+    if retry:
+        JOBS.write_text(json.dumps({"swap_video": retry}, indent=2))
+        return
 
     JOBS.rename(HERE / f"jobs_done_{now:%Y%m%d-%H%M}.json")
