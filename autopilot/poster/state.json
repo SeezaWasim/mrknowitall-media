@@ -371,7 +371,8 @@
         "tiktok": "6b2907d3815e6951b49094c7",
         "youtube": "6b2907d4e04394097d66a3b3",
         "instagram": "6b2907d4152e6e42663452a2"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-25T17:30:00.000Z",
@@ -485,6 +486,29 @@
         "instagram": "6b2f959e20526577bbbc7083"
       },
       "layout": "full"
+    },
+    {
+      "slot": "2026-12-30T17:30:00.000Z",
+      "pack": "20261222-00-coke-older-than-eiffel-tower",
+      "repo_path": "v/20261222-00-coke-older-than-eiffel-tower.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-00-coke-older-than-eiffel-tower.mp4",
+      "post_ids": {
+        "tiktok": "6b30e8923e18cd5004a06438",
+        "instagram": "6b30e8937b4f623d925f8a46"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2026-12-31T00:30:00.000Z",
+      "pack": "20261222-01-disney-older-than-sliced-bread",
+      "repo_path": "v/20261222-01-disney-older-than-sliced-bread.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-01-disney-older-than-sliced-bread.mp4",
+      "post_ids": {
+        "tiktok": "6b30e9a3bdeb193644a6ccb2",
+        "youtube": "6b30e9a4e1a66c0620b45151",
+        "instagram": "6b30e9a4cd21efd26281d2e9"
+      },
+      "layout": "full"
     }
   ],
   "tries": {
@@ -492,5 +516,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-26T19:29:02.350290+00:00"
+  "last_sync": "2026-12-27T10:24:39.054637+00:00"
 }
