@@ -1,6 +1,6 @@
 {
   "account": "ember-and-snowfall",
-  "updated": "2026-12-26T17:50:09+00:00",
+  "updated": "2026-12-27T18:14:15+00:00",
   "channels": [
     {
       "id": "6b2158d8b77058c040d28b3a",
@@ -10,6 +10,19 @@
   ],
   "scheduled_posts": 3,
   "posts": [
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-27T00:02:24.119Z",
+      "link": "https://www.youtube.com/watch?v=iFY7lvu7BL0",
+      "text_start": "Wind down on a quiet Christmas night: a cozy christmas tree and calm Christmas m",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "youtube",
       "channelId": "6b2158d8b77058c040d28b3a",

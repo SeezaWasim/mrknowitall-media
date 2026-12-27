@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-26T17:50:11+00:00",
+  "updated": "2026-12-27T18:14:18+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -23,10 +23,60 @@
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-27T01:06:46.391Z",
+      "link": "https://www.instagram.com/p/DhbtSrajZvl/",
+      "text_start": "A Cord of Three Strands ✨\nChristian Couple Mug\n\nMade to order, from $16.99. A th",
+      "metrics": {}
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-27T01:03:54.493Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7723782940173389070",
+      "text_start": "A Cord of Three Strands ✨\nChristian Couple Mug\n\nMade to order, from $16.99. A th",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-27T01:02:51.850Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122122703859543429",
+      "text_start": "A Cord of Three Strands ✨\nChristian Couple Mug\n\nMade to order, from $16.99. A th",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
       "sentAt": "2026-12-26T01:05:40.120Z",
       "link": "https://www.instagram.com/p/DhZIa-6lCVH/",
       "text_start": "Near to the Brokenhearted ✨\nKintsugi Heart Sympathy Mug\n\nMade to order, from $16",
-      "metrics": {}
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 25,
+        "views": 6,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 4
+      }
     },
     {
       "service": "tiktok",
@@ -38,11 +88,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1,
+        "views": 12,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.13,
-        "averageTimeWatched": 8.04
+        "totalTimeWatched": 0.5,
+        "averageTimeWatched": 2.53
       }
     },
     {
@@ -71,11 +121,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 2,
+        "views": 3,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 1
+        "reach": 2
       }
     },
     {
@@ -120,12 +170,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 25,
-        "views": 13,
+        "engagementRate": 20,
+        "views": 14,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 4
+        "reach": 5
       }
     },
     {
@@ -171,11 +221,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 2,
+        "views": 3,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 1
+        "reach": 2
       }
     },
     {
@@ -220,12 +270,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 50,
-        "views": 6,
+        "engagementRate": 33.33,
+        "views": 7,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 2
+        "reach": 3
       }
     },
     {
@@ -354,7 +404,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 10,
+        "views": 11,
         "shares": 0,
         "saves": 0,
         "follows": 0,
@@ -473,8 +523,8 @@
         "views": 30,
         "shares": 0,
         "reach": 28,
-        "totalTimeWatched": 0.65,
-        "averageTimeWatched": 1.23
+        "totalTimeWatched": 0.6,
+        "averageTimeWatched": 1.13
       }
     },
     {
@@ -1139,13 +1189,13 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 28.57,
+        "engagementRate": 25,
         "views": 14,
         "shares": 0,
         "saves": 0,
         "totalTimeWatched": 0.88,
         "averageTimeWatched": 5.28,
-        "reach": 7
+        "reach": 8
       }
     },
     {
@@ -1240,12 +1290,12 @@
       "metrics": {
         "reactions": 14,
         "comments": 0,
-        "engagementRate": 190.91,
-        "views": 22,
+        "engagementRate": 175,
+        "views": 23,
         "shares": 1,
         "saves": 0,
         "follows": 0,
-        "reach": 11
+        "reach": 12
       }
     },
     {
@@ -1257,12 +1307,12 @@
       "metrics": {
         "reactions": 14,
         "comments": 0,
-        "engagementRate": 142.86,
-        "views": 24,
+        "engagementRate": 133.33,
+        "views": 26,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 14
+        "reach": 15
       }
     },
     {
@@ -1274,12 +1324,12 @@
       "metrics": {
         "reactions": 14,
         "comments": 0,
-        "engagementRate": 117.65,
-        "views": 26,
+        "engagementRate": 111.11,
+        "views": 28,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 17
+        "reach": 18
       }
     },
     {

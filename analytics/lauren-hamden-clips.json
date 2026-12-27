@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-26T17:50:09+00:00",
+  "updated": "2026-12-27T18:14:16+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -30,7 +30,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       }
     },
     {
@@ -56,7 +56,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1
+        "views": 2
       }
     },
     {
@@ -142,13 +142,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 14.29,
-        "views": 8,
+        "engagementRate": 12.5,
+        "views": 9,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 1.41,
-        "averageTimeWatched": 10.55,
-        "reach": 7
+        "totalTimeWatched": 1.42,
+        "averageTimeWatched": 9.47,
+        "reach": 8
       }
     },
     {
@@ -283,7 +283,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 98,
+        "views": 99,
         "shares": 0,
         "reach": 95,
         "totalTimeWatched": 15.93,
@@ -334,8 +334,8 @@
         "views": 104,
         "shares": 0,
         "reach": 95,
-        "totalTimeWatched": 10.17,
-        "averageTimeWatched": 5.82
+        "totalTimeWatched": 10.35,
+        "averageTimeWatched": 5.8
       }
     },
     {
@@ -369,8 +369,8 @@
         "views": 115,
         "shares": 0,
         "reach": 109,
-        "totalTimeWatched": 16.67,
-        "averageTimeWatched": 8.2
+        "totalTimeWatched": 15.65,
+        "averageTimeWatched": 7.7
       }
     },
     {
@@ -578,12 +578,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.49,
-        "views": 204,
+        "engagementRate": 0.48,
+        "views": 208,
         "shares": 0,
-        "reach": 175,
-        "totalTimeWatched": 33.23,
-        "averageTimeWatched": 9.59
+        "reach": 180,
+        "totalTimeWatched": 33.55,
+        "averageTimeWatched": 9.41
       }
     },
     {
@@ -859,7 +859,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 98,
+        "views": 100,
         "shares": 0,
         "reach": 85,
         "totalTimeWatched": 15.72,

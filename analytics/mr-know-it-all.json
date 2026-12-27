@@ -1,6 +1,6 @@
 {
   "account": "mr-know-it-all",
-  "updated": "2026-12-26T17:50:10+00:00",
+  "updated": "2026-12-27T18:14:17+00:00",
   "channels": [
     {
       "id": "6b157dda5ead0a865d338808",
@@ -23,10 +23,93 @@
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-27T17:37:33.426Z",
+      "link": "https://www.instagram.com/reel/DhdeZc0BnHw/",
+      "text_start": "Koala fingerprints look so much like human ones that they're hard to tell apart ",
+      "metrics": {}
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-27T17:33:38.133Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724037875544673557",
+      "text_start": "Koala fingerprints look so much like human ones that they're hard to tell apart ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-27T00:32:48.554Z",
+      "link": "https://www.instagram.com/reel/DhbpWI2MH15/",
+      "text_start": "Some bamboo can grow about 90 cm in a single day 🎋 You could almost watch it hap",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 203,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 27.11,
+        "averageTimeWatched": 8.43,
+        "reach": 197
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-27T00:31:46.607Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7723774797703810325",
+      "text_start": "Some bamboo can grow about 90 cm in a single day 🎋 You could almost watch it hap",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 77,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 9.58,
+        "averageTimeWatched": 5.38
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-27T00:30:54.404Z",
+      "link": "https://www.youtube.com/shorts/EqrUHXBti7o",
+      "text_start": "Some bamboo can grow about 90 cm in a single day 🎋 You could almost watch it hap",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
       "sentAt": "2026-12-26T17:35:33.785Z",
       "link": "https://www.instagram.com/reel/Dha5d1hgKzO/",
       "text_start": "Sharks were here before trees, and maybe before Saturn even had its rings 🦈 Spac",
-      "metrics": {}
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 43,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 2.81,
+        "averageTimeWatched": 4.22,
+        "reach": 39
+      }
     },
     {
       "service": "tiktok",
@@ -35,14 +118,14 @@
       "link": "https://tiktok.com/@mr.knowitall_45/video/7723666753372392756",
       "text_start": "Sharks were here before trees, and maybe before Saturn even had its rings 🦈 Spac",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 1.43,
+        "views": 70,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 4.93,
+        "averageTimeWatched": 3.26
       }
     },
     {
@@ -55,12 +138,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 155,
+        "views": 158,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 15.84,
-        "averageTimeWatched": 6.6,
-        "reach": 146
+        "totalTimeWatched": 16.05,
+        "averageTimeWatched": 6.64,
+        "reach": 147
       }
     },
     {
@@ -72,12 +155,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.69,
-        "views": 59,
+        "engagementRate": 1.59,
+        "views": 63,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 5.12,
-        "averageTimeWatched": 3.61
+        "totalTimeWatched": 5.8,
+        "averageTimeWatched": 3.75
       }
     },
     {
@@ -103,12 +186,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 110,
+        "views": 111,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 6.89,
-        "averageTimeWatched": 3.94,
-        "reach": 104
+        "totalTimeWatched": 6.93,
+        "averageTimeWatched": 3.92,
+        "reach": 105
       }
     },
     {
@@ -121,11 +204,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 72,
+        "views": 75,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 4.63,
-        "averageTimeWatched": 2.96
+        "totalTimeWatched": 4.93,
+        "averageTimeWatched": 2.97
       }
     },
     {
@@ -159,8 +242,8 @@
         "views": 56,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 10.05,
-        "averageTimeWatched": 6.49
+        "totalTimeWatched": 10.1,
+        "averageTimeWatched": 6.38
       }
     },
     {
@@ -339,7 +422,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1
+        "views": 2
       }
     },
     {
@@ -692,8 +775,8 @@
         "views": 71,
         "shares": 0,
         "reach": 71,
-        "totalTimeWatched": 5.82,
-        "averageTimeWatched": 3.53
+        "totalTimeWatched": 4.05,
+        "averageTimeWatched": 2.45
       }
     },
     {
@@ -727,8 +810,8 @@
         "views": 77,
         "shares": 0,
         "reach": 77,
-        "totalTimeWatched": 8.1,
-        "averageTimeWatched": 3.86
+        "totalTimeWatched": 4.87,
+        "averageTimeWatched": 2.32
       }
     },
     {
@@ -762,8 +845,8 @@
         "views": 72,
         "shares": 0,
         "reach": 72,
-        "totalTimeWatched": 10.05,
-        "averageTimeWatched": 6.16
+        "totalTimeWatched": 7.22,
+        "averageTimeWatched": 4.25
       }
     },
     {
@@ -1568,68 +1651,6 @@
         "comments": 0,
         "engagementRate": 0,
         "views": 0
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-05T00:32:15.920Z",
-      "link": "https://www.instagram.com/reel/Dgi_xQGKfIh/",
-      "text_start": "Three hearts, blue blood, and one of them stops beating when it swims. The octop",
-      "metrics": {
-        "reactions": 2,
-        "comments": 0,
-        "engagementRate": 1.23,
-        "views": 168,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 18.6,
-        "averageTimeWatched": 6.85,
-        "reach": 162
-      }
-    },
-    {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-05T00:30:11.458Z",
-      "link": "https://www.youtube.com/shorts/WGFj60AplRA",
-      "text_start": "Three hearts, blue blood, and one of them stops beating when it swims. The octop",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 33.33,
-        "views": 3
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-04T17:31:29.191Z",
-      "link": "https://www.instagram.com/reel/DgiPr1lPXSp/",
-      "text_start": "On the night of December 13 to 14, you could see over 100 shooting stars an hour",
-      "metrics": {
-        "reactions": 7,
-        "comments": 0,
-        "engagementRate": 4.3,
-        "views": 200,
-        "shares": 0,
-        "saves": 1,
-        "totalTimeWatched": 21.72,
-        "averageTimeWatched": 6.75,
-        "reach": 186
-      }
-    },
-    {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-04T17:30:34.174Z",
-      "link": "https://www.youtube.com/shorts/nfYPgEVWde8",
-      "text_start": "On the night of December 13 to 14, you could see over 100 shooting stars an hour",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 20,
-        "views": 5
       }
     }
   ]
