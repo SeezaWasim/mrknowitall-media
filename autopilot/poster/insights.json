@@ -1,12 +1,70 @@
 {
-  "updated": "2026-12-27T19:52:40.026909+00:00",
+  "updated": "2026-12-28T11:41:57.109665+00:00",
   "posts": [
+    {
+      "pack": "20261216-15z-pringles-inventor-buried-in-can",
+      "service": "instagram",
+      "sentAt": "2026-12-28T00:32:54.654Z",
+      "link": "https://www.instagram.com/reel/DheOJabh_in/",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.56,
+        "views": 74,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 7.9,
+        "averageTimeWatched": 7.29,
+        "reach": 64
+      },
+      "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
+    },
+    {
+      "pack": "20261216-15z-pringles-inventor-buried-in-can",
+      "service": "youtube",
+      "sentAt": "2026-12-28T00:31:05.637Z",
+      "link": "https://www.youtube.com/shorts/ydvZXPx4Ao4",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      },
+      "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
+    },
+    {
+      "pack": "20261216-15z-pringles-inventor-buried-in-can",
+      "service": "tiktok",
+      "sentAt": "2026-12-28T00:31:47.026Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724145844580060468",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
+    },
     {
       "pack": "20261216-15-koala-fingerprints",
       "service": "instagram",
       "sentAt": "2026-12-27T17:37:33.426Z",
       "link": "https://www.instagram.com/reel/DhdeZc0BnHw/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 3.45,
+        "views": 34,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 3.56,
+        "averageTimeWatched": 7.37,
+        "reach": 29
+      },
       "text_start": "Koala fingerprints look so much like human ones that they're hard to tell apart "
     },
     {
@@ -48,12 +106,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 203,
+        "views": 215,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 27.11,
-        "averageTimeWatched": 8.43,
-        "reach": 197
+        "totalTimeWatched": 28.34,
+        "averageTimeWatched": 8.21,
+        "reach": 211
       },
       "text_start": "Some bamboo can grow about 90 cm in a single day \ud83c\udf8b You could almost watch it hap"
     },
@@ -100,12 +158,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 43,
+        "views": 45,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 2.81,
-        "averageTimeWatched": 4.22,
-        "reach": 39
+        "totalTimeWatched": 3.11,
+        "averageTimeWatched": 4.44,
+        "reach": 41
       },
       "text_start": "Sharks were here before trees, and maybe before Saturn even had its rings \ud83e\udd88 Spac"
     },
@@ -619,8 +677,8 @@
         "views": 893,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 538.96,
-        "averageTimeWatched": 39.97,
+        "totalTimeWatched": 538.99,
+        "averageTimeWatched": 39.92,
         "reach": 804
       },
       "text_start": "Nintendo was around before Ford made a single car \ud83c\udfae And it began with playing ca"
@@ -925,8 +983,8 @@
         "views": 283,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 38.6,
-        "averageTimeWatched": 8.87,
+        "totalTimeWatched": 38.65,
+        "averageTimeWatched": 8.85,
         "reach": 259
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
@@ -1165,8 +1223,8 @@
         "views": 552,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 56.58,
-        "averageTimeWatched": 6.5,
+        "totalTimeWatched": 56.6,
+        "averageTimeWatched": 6.49,
         "reach": 511
       },
       "text_start": "Sharks were swimming in the ocean before the first tree ever grew \ud83e\udd88 That's not a"
@@ -1584,55 +1642,6 @@
         "views": 12
       },
       "text_start": "NASA's newest space telescope is about to show its very first pictures, and each"
-    },
-    {
-      "pack": "20261203-00-roman-first-images",
-      "service": "instagram",
-      "sentAt": "2026-12-06T00:31:20.726Z",
-      "link": "https://www.instagram.com/reel/DglkkVGocwB/",
-      "metrics": {
-        "reactions": 4,
-        "comments": 0,
-        "engagementRate": 2.11,
-        "views": 213,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 41.19,
-        "averageTimeWatched": 12.61,
-        "reach": 190
-      },
-      "text_start": "NASA's newest space telescope is about to show its very first pictures, and each"
-    },
-    {
-      "pack": "20261202-03-honey",
-      "service": "instagram",
-      "sentAt": "2026-12-05T17:32:49.286Z",
-      "link": "https://www.instagram.com/reel/Dgk0jJuCydU/",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 146,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 20,
-        "averageTimeWatched": 8.82,
-        "reach": 133
-      },
-      "text_start": "Archaeologists have found honey in ancient Egyptian tombs that's thousands of ye"
-    },
-    {
-      "pack": "20261202-03-honey",
-      "service": "youtube",
-      "sentAt": "2026-12-05T17:30:45.811Z",
-      "link": "https://www.youtube.com/shorts/5srCABm7r1w",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "text_start": "Archaeologists have found honey in ancient Egyptian tombs that's thousands of ye"
     }
   ]
 }

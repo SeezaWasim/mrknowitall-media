@@ -394,7 +394,8 @@
         "tiktok": "6b2a53434922e6db937d8dd3",
         "youtube": "6b2a53440a319e7d22875398",
         "instagram": "6b2a5345706b0a7980843e85"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-26T17:30:00.000Z",
@@ -510,6 +511,29 @@
         "instagram": "6b30e9a4cd21efd26281d2e9"
       },
       "layout": "full"
+    },
+    {
+      "slot": "2026-12-31T17:30:00.000Z",
+      "pack": "20261222-02-cans-before-can-openers",
+      "repo_path": "v/20261222-02-cans-before-can-openers.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-02-cans-before-can-openers.mp4",
+      "post_ids": {
+        "tiktok": "6b324c682947d60420590d01",
+        "instagram": "6b324c69b98ff4fe264ddca2"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2027-01-01T00:30:00.000Z",
+      "pack": "20261222-02z-quadrantids-meteor-shower-jan-3",
+      "repo_path": "v/20261222-02z-quadrantids-meteor-shower-jan-3.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-02z-quadrantids-meteor-shower-jan-3.mp4",
+      "post_ids": {
+        "tiktok": "6b324dae2947d60420599305",
+        "youtube": "6b324daf2947d60420599308",
+        "instagram": "6b324daf2947d6042059930a"
+      },
+      "layout": "full"
     }
   ],
   "tries": {
@@ -517,5 +541,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-27T19:52:40.028357+00:00"
+  "last_sync": "2026-12-28T11:41:57.112307+00:00"
 }
