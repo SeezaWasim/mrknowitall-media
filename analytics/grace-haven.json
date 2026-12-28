@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-27T18:14:18+00:00",
+  "updated": "2026-12-28T22:57:44+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -23,10 +23,119 @@
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-28T18:19:35.154Z",
+      "link": "https://www.instagram.com/p/DhgHzr1ic68/",
+      "text_start": "Just in for New Year ✨\n\n• Thus Far (from $24.99)\n• Made New (from $24.99)\n• Stil",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 100,
+        "views": 6,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-28T18:08:13.586Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724417831386860814",
+      "text_start": "Just in for New Year ✨\n\n• Thus Far (from $24.99)\n• Made New (from $24.99)\n• Stil",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0.94
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-28T18:06:03.290Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122123113353543429",
+      "text_start": "Just in for New Year ✨\n\n• Thus Far (from $24.99)\n• Made New (from $24.99)\n• Stil",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-28T01:07:46.622Z",
+      "link": "https://www.instagram.com/p/DheSN9nEclO/",
+      "text_start": "Rooted in Grace ✨\nCushion Cover\n\nMade to order, from $29.99. A thoughtful gift f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 8,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 2
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-28T01:04:02.790Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724154099972738334",
+      "text_start": "Rooted in Grace ✨\nCushion Cover\n\nMade to order, from $29.99. A thoughtful gift f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 33,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.6,
+        "averageTimeWatched": 1.04
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-28T01:03:18.874Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122122934283543429",
+      "text_start": "Rooted in Grace ✨\nCushion Cover\n\nMade to order, from $29.99. A thoughtful gift f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
       "sentAt": "2026-12-27T01:06:46.391Z",
       "link": "https://www.instagram.com/p/DhbtSrajZvl/",
       "text_start": "A Cord of Three Strands ✨\nChristian Couple Mug\n\nMade to order, from $16.99. A th",
-      "metrics": {}
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
     },
     {
       "service": "tiktok",
@@ -38,11 +147,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 9,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "reach": 8,
+        "totalTimeWatched": 0.23,
+        "averageTimeWatched": 1.6
       }
     },
     {
@@ -88,11 +197,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 12,
+        "views": 13,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0.5,
-        "averageTimeWatched": 2.53
+        "reach": 12,
+        "totalTimeWatched": 0.53,
+        "averageTimeWatched": 2.52
       }
     },
     {
@@ -121,11 +230,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 3,
+        "views": 9,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 2
+        "reach": 3
       }
     },
     {
@@ -140,7 +249,7 @@
         "engagementRate": 0,
         "views": 71,
         "shares": 0,
-        "reach": 0,
+        "reach": 71,
         "totalTimeWatched": 1.72,
         "averageTimeWatched": 1.37
       }
@@ -190,7 +299,7 @@
         "engagementRate": 0,
         "views": 21,
         "shares": 0,
-        "reach": 8,
+        "reach": 19,
         "totalTimeWatched": 0.45,
         "averageTimeWatched": 1.27
       }
@@ -408,7 +517,7 @@
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 3
+        "reach": 4
       }
     },
     {
@@ -772,9 +881,9 @@
         "engagementRate": 0,
         "views": 19,
         "shares": 0,
-        "reach": 13,
+        "reach": 14,
         "totalTimeWatched": 0.35,
-        "averageTimeWatched": 1.11
+        "averageTimeWatched": 1.05
       }
     },
     {
@@ -1003,8 +1112,8 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 2.27,
-        "views": 44,
+        "engagementRate": 2.22,
+        "views": 45,
         "shares": 0,
         "reach": 44,
         "totalTimeWatched": 1.37,
