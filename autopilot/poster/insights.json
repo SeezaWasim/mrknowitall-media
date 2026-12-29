@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-29T11:09:52.086423+00:00",
+  "updated": "2026-12-29T21:53:18.987983+00:00",
   "posts": [
+    {
+      "pack": "20261220-02-fax-older-than-telephone",
+      "service": "instagram",
+      "sentAt": "2026-12-29T17:43:53.556Z",
+      "link": "https://www.instagram.com/reel/Dhiok-CBgTv/",
+      "metrics": {},
+      "text_start": "The fax machine was invented more than thirty years before the telephone \ud83d\udce0 Histo"
+    },
+    {
+      "pack": "20261220-02-fax-older-than-telephone",
+      "service": "tiktok",
+      "sentAt": "2026-12-29T17:34:43.960Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724780515445804308",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "The fax machine was invented more than thirty years before the telephone \ud83d\udce0 Histo"
+    },
     {
       "pack": "20261220-01-harvard-older-than-calculus",
       "service": "instagram",
@@ -9,13 +34,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 11.11,
-        "views": 16,
+        "engagementRate": 9.09,
+        "views": 18,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 1.06,
-        "averageTimeWatched": 7.09,
-        "reach": 9
+        "totalTimeWatched": 1.57,
+        "averageTimeWatched": 8.57,
+        "reach": 11
       },
       "text_start": "Harvard was already teaching students before calculus even existed \ud83c\udf93 Your hardes"
     },
@@ -28,11 +53,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 67,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 6.65,
+        "averageTimeWatched": 3.74
       },
       "text_start": "Harvard was already teaching students before calculus even existed \ud83c\udf93 Your hardes"
     },
@@ -45,12 +70,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 16,
+        "views": 25,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 2.68,
-        "averageTimeWatched": 14.62,
-        "reach": 11
+        "totalTimeWatched": 4.64,
+        "averageTimeWatched": 13.92,
+        "reach": 20
       },
       "text_start": "T. rex lived closer in time to you than to Stegosaurus \ud83e\udd96 The dinosaur age was wa"
     },
@@ -63,11 +88,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 50,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 4.98,
+        "averageTimeWatched": 3.49
       },
       "text_start": "T. rex lived closer in time to you than to Stegosaurus \ud83e\udd96 The dinosaur age was wa"
     },
@@ -114,8 +139,8 @@
         "views": 66,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 8.38,
-        "averageTimeWatched": 5.35
+        "totalTimeWatched": 8.43,
+        "averageTimeWatched": 5.27
       },
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
     },
@@ -148,7 +173,7 @@
         "engagementRate": 0,
         "views": 63,
         "shares": 0,
-        "reach": 0,
+        "reach": 59,
         "totalTimeWatched": 5.7,
         "averageTimeWatched": 3.68
       },
@@ -196,9 +221,9 @@
         "engagementRate": 0,
         "views": 77,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 9.58,
-        "averageTimeWatched": 5.38
+        "reach": 77,
+        "totalTimeWatched": 9.62,
+        "averageTimeWatched": 5.35
       },
       "text_start": "Some bamboo can grow about 90 cm in a single day \ud83c\udf8b You could almost watch it hap"
     },
@@ -279,7 +304,7 @@
         "engagementRate": 1.59,
         "views": 63,
         "shares": 0,
-        "reach": 0,
+        "reach": 63,
         "totalTimeWatched": 5.8,
         "averageTimeWatched": 3.75
       },
@@ -314,7 +339,7 @@
         "engagementRate": 0,
         "views": 75,
         "shares": 0,
-        "reach": 69,
+        "reach": 75,
         "totalTimeWatched": 4.93,
         "averageTimeWatched": 2.97
       },
@@ -529,8 +554,8 @@
         "views": 175,
         "shares": 0,
         "reach": 175,
-        "totalTimeWatched": 23.65,
-        "averageTimeWatched": 5.63
+        "totalTimeWatched": 23.67,
+        "averageTimeWatched": 5.62
       },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
     },
@@ -612,7 +637,7 @@
         "views": 39,
         "shares": 0,
         "reach": 39,
-        "totalTimeWatched": 4.53,
+        "totalTimeWatched": 4.62,
         "averageTimeWatched": 5.04
       },
       "text_start": "For nearly four thousand years, nothing humans built was taller than the Great P"
@@ -765,8 +790,8 @@
         "views": 78,
         "shares": 0,
         "reach": 78,
-        "totalTimeWatched": 7.98,
-        "averageTimeWatched": 4.8
+        "totalTimeWatched": 6.2,
+        "averageTimeWatched": 3.72
       },
       "text_start": "Nintendo was around before Ford made a single car \ud83c\udfae And it began with playing ca"
     },
@@ -800,8 +825,8 @@
         "views": 77,
         "shares": 0,
         "reach": 77,
-        "totalTimeWatched": 9.38,
-        "averageTimeWatched": 5.87
+        "totalTimeWatched": 7.47,
+        "averageTimeWatched": 4.67
       },
       "text_start": "Woolly mammoths were still walking the Earth when the Great Pyramid of Giza was "
     },
@@ -1360,7 +1385,7 @@
         "shares": 0,
         "reach": 60,
         "totalTimeWatched": 2.53,
-        "averageTimeWatched": 1.77
+        "averageTimeWatched": 1.75
       },
       "text_start": "Winter begins on December 21st, but Earth is almost as close to the Sun as it ev"
     },
@@ -1624,37 +1649,6 @@
         "reach": 124
       },
       "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe"
-    },
-    {
-      "pack": "20261205-00-ship-of-theseus",
-      "service": "youtube",
-      "sentAt": "2026-12-07T17:31:05.046Z",
-      "link": "https://www.youtube.com/shorts/24sXqvfP_gc",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 5
-      },
-      "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe"
-    },
-    {
-      "pack": "20261203-02-trees-vs-stars",
-      "service": "instagram",
-      "sentAt": "2026-12-07T00:33:42.274Z",
-      "link": "https://www.instagram.com/reel/DgoJlN6uYwW/",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 0.42,
-        "views": 274,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 44.21,
-        "averageTimeWatched": 10.91,
-        "reach": 236
-      },
-      "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma"
     }
   ]
 }
