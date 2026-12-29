@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-28T11:41:57.109665+00:00",
+  "updated": "2026-12-29T00:15:01.084977+00:00",
   "posts": [
+    {
+      "pack": "20261220-00-trex-closer-to-us",
+      "service": "instagram",
+      "sentAt": "2026-12-28T17:43:51.395Z",
+      "link": "https://www.instagram.com/reel/DhgDn3WTCj0/",
+      "metrics": {},
+      "text_start": "T. rex lived closer in time to you than to Stegosaurus \ud83e\udd96 The dinosaur age was wa"
+    },
+    {
+      "pack": "20261220-00-trex-closer-to-us",
+      "service": "tiktok",
+      "sentAt": "2026-12-28T17:34:01.329Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724409253737417991",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "T. rex lived closer in time to you than to Stegosaurus \ud83e\udd96 The dinosaur age was wa"
+    },
     {
       "pack": "20261216-15z-pringles-inventor-buried-in-can",
       "service": "instagram",
@@ -9,13 +34,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.56,
-        "views": 74,
+        "engagementRate": 1.49,
+        "views": 77,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 7.9,
-        "averageTimeWatched": 7.29,
-        "reach": 64
+        "totalTimeWatched": 8.21,
+        "averageTimeWatched": 7.24,
+        "reach": 67
       },
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
     },
@@ -41,11 +66,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 66,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 8.38,
+        "averageTimeWatched": 5.35
       },
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
     },
@@ -57,13 +82,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 3.45,
-        "views": 34,
+        "engagementRate": 3.13,
+        "views": 36,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 3.56,
-        "averageTimeWatched": 7.37,
-        "reach": 29
+        "totalTimeWatched": 3.68,
+        "averageTimeWatched": 6.9,
+        "reach": 32
       },
       "text_start": "Koala fingerprints look so much like human ones that they're hard to tell apart "
     },
@@ -76,11 +101,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1,
+        "views": 63,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 5.7,
+        "averageTimeWatched": 3.68
       },
       "text_start": "Koala fingerprints look so much like human ones that they're hard to tell apart "
     },
@@ -143,7 +168,7 @@
         "engagementRate": 1.43,
         "views": 70,
         "shares": 0,
-        "reach": 0,
+        "reach": 68,
         "totalTimeWatched": 4.93,
         "averageTimeWatched": 3.26
       },
@@ -244,7 +269,7 @@
         "engagementRate": 0,
         "views": 75,
         "shares": 0,
-        "reach": 0,
+        "reach": 69,
         "totalTimeWatched": 4.93,
         "averageTimeWatched": 2.97
       },
@@ -292,7 +317,7 @@
         "engagementRate": 0,
         "views": 56,
         "shares": 0,
-        "reach": 0,
+        "reach": 56,
         "totalTimeWatched": 10.1,
         "averageTimeWatched": 6.38
       },
@@ -309,7 +334,7 @@
         "engagementRate": 0,
         "views": 34,
         "shares": 0,
-        "reach": 23,
+        "reach": 34,
         "totalTimeWatched": 2.2,
         "averageTimeWatched": 3.23
       },
@@ -410,7 +435,7 @@
         "engagementRate": 0,
         "views": 56,
         "shares": 0,
-        "reach": 46,
+        "reach": 56,
         "totalTimeWatched": 4.23,
         "averageTimeWatched": 3.1
       },
@@ -659,7 +684,7 @@
         "engagementRate": 0,
         "views": 83,
         "shares": 0,
-        "reach": 81,
+        "reach": 83,
         "totalTimeWatched": 10.47,
         "averageTimeWatched": 5.32
       },
@@ -778,8 +803,8 @@
         "views": 65,
         "shares": 0,
         "reach": 65,
-        "totalTimeWatched": 7.8,
-        "averageTimeWatched": 4.69
+        "totalTimeWatched": 5.03,
+        "averageTimeWatched": 3.02
       },
       "text_start": "Oxford University was teaching students before the Aztecs founded their capital "
     },
@@ -1616,32 +1641,6 @@
         "reach": 10
       },
       "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u"
-    },
-    {
-      "pack": "20261203-01-closest-black-hole",
-      "service": "youtube",
-      "sentAt": "2026-12-06T17:30:45.686Z",
-      "link": "https://www.youtube.com/shorts/FRK7zT2XSJc",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u"
-    },
-    {
-      "pack": "20261203-00-roman-first-images",
-      "service": "youtube",
-      "sentAt": "2026-12-06T00:30:24.209Z",
-      "link": "https://www.youtube.com/shorts/rWcFQ8BE5Jw",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 12
-      },
-      "text_start": "NASA's newest space telescope is about to show its very first pictures, and each"
     }
   ]
 }
