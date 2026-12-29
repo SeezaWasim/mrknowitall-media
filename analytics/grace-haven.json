@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-28T22:57:44+00:00",
+  "updated": "2026-12-29T20:26:47+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -23,18 +23,68 @@
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-29T01:09:33.925Z",
+      "link": "https://www.instagram.com/p/Dhg3IkPDUp8/",
+      "text_start": "Thus Far ✨\nEbenezer Answered-Prayer Journal\n\nMade to order, from $24.99. A thoug",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-29T01:04:22.572Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724525247768104223",
+      "text_start": "Thus Far ✨\nEbenezer Answered-Prayer Journal\n\nMade to order, from $24.99. A thoug",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.13,
+        "averageTimeWatched": 1.66
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-29T01:03:09.447Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122123183673543429",
+      "text_start": "Thus Far ✨\nEbenezer Answered-Prayer Journal\n\nMade to order, from $24.99. A thoug",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
       "sentAt": "2026-12-28T18:19:35.154Z",
       "link": "https://www.instagram.com/p/DhgHzr1ic68/",
       "text_start": "Just in for New Year ✨\n\n• Thus Far (from $24.99)\n• Made New (from $24.99)\n• Stil",
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 100,
-        "views": 6,
+        "engagementRate": 50,
+        "views": 7,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 1
+        "reach": 2
       }
     },
     {
@@ -47,11 +97,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1,
+        "views": 19,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0.94
+        "reach": 2,
+        "totalTimeWatched": 0.27,
+        "averageTimeWatched": 0.83
       }
     },
     {
@@ -97,11 +147,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 33,
+        "views": 42,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0.6,
-        "averageTimeWatched": 1.04
+        "reach": 38,
+        "totalTimeWatched": 0.85,
+        "averageTimeWatched": 1.11
       }
     },
     {
@@ -149,7 +199,7 @@
         "engagementRate": 0,
         "views": 9,
         "shares": 0,
-        "reach": 8,
+        "reach": 9,
         "totalTimeWatched": 0.23,
         "averageTimeWatched": 1.6
       }
@@ -1115,9 +1165,9 @@
         "engagementRate": 2.22,
         "views": 45,
         "shares": 0,
-        "reach": 44,
+        "reach": 45,
         "totalTimeWatched": 1.37,
-        "averageTimeWatched": 0.95
+        "averageTimeWatched": 0.94
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "account": "mr-know-it-all",
-  "updated": "2026-12-28T22:57:43+00:00",
+  "updated": "2026-12-29T20:26:46+00:00",
   "channels": [
     {
       "id": "6b157dda5ead0a865d338808",
@@ -18,22 +18,22 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 18,
+  "scheduled_posts": 17,
   "posts": [
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-28T17:43:51.395Z",
-      "link": "https://www.instagram.com/reel/DhgDn3WTCj0/",
-      "text_start": "T. rex lived closer in time to you than to Stegosaurus 🦖 The dinosaur age was wa",
+      "sentAt": "2026-12-29T17:43:53.556Z",
+      "link": "https://www.instagram.com/reel/Dhiok-CBgTv/",
+      "text_start": "The fax machine was invented more than thirty years before the telephone 📠 Histo",
       "metrics": {}
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-28T17:34:01.329Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724409253737417991",
-      "text_start": "T. rex lived closer in time to you than to Stegosaurus 🦖 The dinosaur age was wa",
+      "sentAt": "2026-12-29T17:34:43.960Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724780515445804308",
+      "text_start": "The fax machine was invented more than thirty years before the telephone 📠 Histo",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -48,19 +48,89 @@
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-29T00:33:43.110Z",
+      "link": "https://www.instagram.com/reel/Dhgy-nWhpod/",
+      "text_start": "Harvard was already teaching students before calculus even existed 🎓 Your hardes",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 9.09,
+        "views": 18,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 1.57,
+        "averageTimeWatched": 8.57,
+        "reach": 11
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-29T00:31:48.651Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724516871612976402",
+      "text_start": "Harvard was already teaching students before calculus even existed 🎓 Your hardes",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 67,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 6.65,
+        "averageTimeWatched": 3.74
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-28T17:43:51.395Z",
+      "link": "https://www.instagram.com/reel/DhgDn3WTCj0/",
+      "text_start": "T. rex lived closer in time to you than to Stegosaurus 🦖 The dinosaur age was wa",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 25,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 4.64,
+        "averageTimeWatched": 13.92,
+        "reach": 20
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-28T17:34:01.329Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724409253737417991",
+      "text_start": "T. rex lived closer in time to you than to Stegosaurus 🦖 The dinosaur age was wa",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 50,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 4.98,
+        "averageTimeWatched": 3.49
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
       "sentAt": "2026-12-28T00:32:54.654Z",
       "link": "https://www.instagram.com/reel/DheOJabh_in/",
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam",
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.49,
-        "views": 77,
+        "engagementRate": 0.99,
+        "views": 111,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 8.21,
-        "averageTimeWatched": 7.24,
-        "reach": 67
+        "totalTimeWatched": 11.33,
+        "averageTimeWatched": 6.73,
+        "reach": 101
       }
     },
     {
@@ -76,8 +146,8 @@
         "views": 66,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 8.38,
-        "averageTimeWatched": 5.35
+        "totalTimeWatched": 8.43,
+        "averageTimeWatched": 5.27
       }
     },
     {
@@ -90,7 +160,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 3
       }
     },
     {
@@ -123,7 +193,7 @@
         "engagementRate": 0,
         "views": 63,
         "shares": 0,
-        "reach": 0,
+        "reach": 59,
         "totalTimeWatched": 5.7,
         "averageTimeWatched": 3.68
       }
@@ -158,9 +228,9 @@
         "engagementRate": 0,
         "views": 77,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 9.58,
-        "averageTimeWatched": 5.38
+        "reach": 77,
+        "totalTimeWatched": 9.62,
+        "averageTimeWatched": 5.35
       }
     },
     {
@@ -241,7 +311,7 @@
         "engagementRate": 1.59,
         "views": 63,
         "shares": 0,
-        "reach": 0,
+        "reach": 63,
         "totalTimeWatched": 5.8,
         "averageTimeWatched": 3.75
       }
@@ -289,7 +359,7 @@
         "engagementRate": 0,
         "views": 75,
         "shares": 0,
-        "reach": 69,
+        "reach": 75,
         "totalTimeWatched": 4.93,
         "averageTimeWatched": 2.97
       }
@@ -336,10 +406,10 @@
       "link": "https://www.youtube.com/shorts/vUfIyJFiZKk",
       "text_start": "Flamingos aren't born pink 🦩 Their color comes from their food.\n\n💬 Did you know ",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 1
+        "engagementRate": 20,
+        "views": 5
       }
     },
     {
@@ -491,8 +561,8 @@
         "views": 175,
         "shares": 0,
         "reach": 175,
-        "totalTimeWatched": 23.65,
-        "averageTimeWatched": 5.63
+        "totalTimeWatched": 23.67,
+        "averageTimeWatched": 5.62
       }
     },
     {
@@ -574,7 +644,7 @@
         "views": 39,
         "shares": 0,
         "reach": 39,
-        "totalTimeWatched": 4.53,
+        "totalTimeWatched": 4.62,
         "averageTimeWatched": 5.04
       }
     },
@@ -740,8 +810,8 @@
         "views": 78,
         "shares": 0,
         "reach": 78,
-        "totalTimeWatched": 7.98,
-        "averageTimeWatched": 4.8
+        "totalTimeWatched": 6.2,
+        "averageTimeWatched": 3.72
       }
     },
     {
@@ -775,8 +845,8 @@
         "views": 77,
         "shares": 0,
         "reach": 77,
-        "totalTimeWatched": 9.38,
-        "averageTimeWatched": 5.87
+        "totalTimeWatched": 7.47,
+        "averageTimeWatched": 4.67
       }
     },
     {
@@ -1322,7 +1392,7 @@
         "shares": 0,
         "reach": 60,
         "totalTimeWatched": 2.53,
-        "averageTimeWatched": 1.77
+        "averageTimeWatched": 1.75
       }
     },
     {
@@ -1566,19 +1636,6 @@
       }
     },
     {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-07T17:31:05.046Z",
-      "link": "https://www.youtube.com/shorts/24sXqvfP_gc",
-      "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 5
-      }
-    },
-    {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-07T00:33:56.170Z",
@@ -1593,55 +1650,6 @@
         "reach": 35,
         "totalTimeWatched": 3.23,
         "averageTimeWatched": 3.96
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-07T00:33:42.274Z",
-      "link": "https://www.instagram.com/reel/DgoJlN6uYwW/",
-      "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 0.42,
-        "views": 274,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 44.21,
-        "averageTimeWatched": 10.91,
-        "reach": 236
-      }
-    },
-    {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-07T00:32:47.265Z",
-      "link": "https://www.youtube.com/shorts/J5ceJNaVTe4",
-      "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-06T17:31:49.745Z",
-      "link": "https://www.instagram.com/reel/DgnZUzaAbpN/",
-      "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 10,
-        "views": 11,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 1.48,
-        "averageTimeWatched": 7.4,
-        "reach": 10
       }
     },
     {

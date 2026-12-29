@@ -1,6 +1,6 @@
 {
   "account": "ember-and-snowfall",
-  "updated": "2026-12-28T22:57:41+00:00",
+  "updated": "2026-12-29T20:26:44+00:00",
   "channels": [
     {
       "id": "6b2158d8b77058c040d28b3a",
@@ -8,7 +8,7 @@
       "service": "youtube"
     }
   ],
-  "scheduled_posts": 2,
+  "scheduled_posts": 1,
   "posts": [
     {
       "service": "youtube",
@@ -20,7 +20,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 7
       }
     },
     {
