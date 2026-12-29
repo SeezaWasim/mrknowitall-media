@@ -1,12 +1,57 @@
 {
-  "updated": "2026-12-29T00:15:01.084977+00:00",
+  "updated": "2026-12-29T11:09:52.086423+00:00",
   "posts": [
+    {
+      "pack": "20261220-01-harvard-older-than-calculus",
+      "service": "instagram",
+      "sentAt": "2026-12-29T00:33:43.110Z",
+      "link": "https://www.instagram.com/reel/Dhgy-nWhpod/",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 11.11,
+        "views": 16,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 1.06,
+        "averageTimeWatched": 7.09,
+        "reach": 9
+      },
+      "text_start": "Harvard was already teaching students before calculus even existed \ud83c\udf93 Your hardes"
+    },
+    {
+      "pack": "20261220-01-harvard-older-than-calculus",
+      "service": "tiktok",
+      "sentAt": "2026-12-29T00:31:48.651Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724516871612976402",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "Harvard was already teaching students before calculus even existed \ud83c\udf93 Your hardes"
+    },
     {
       "pack": "20261220-00-trex-closer-to-us",
       "service": "instagram",
       "sentAt": "2026-12-28T17:43:51.395Z",
       "link": "https://www.instagram.com/reel/DhgDn3WTCj0/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 16,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 2.68,
+        "averageTimeWatched": 14.62,
+        "reach": 11
+      },
       "text_start": "T. rex lived closer in time to you than to Stegosaurus \ud83e\udd96 The dinosaur age was wa"
     },
     {
@@ -34,13 +79,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.49,
-        "views": 77,
+        "engagementRate": 0.99,
+        "views": 111,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 8.21,
-        "averageTimeWatched": 7.24,
-        "reach": 67
+        "totalTimeWatched": 11.33,
+        "averageTimeWatched": 6.73,
+        "reach": 101
       },
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
     },
@@ -53,7 +98,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 3
       },
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
     },
@@ -281,10 +326,10 @@
       "sentAt": "2026-12-25T00:30:47.308Z",
       "link": "https://www.youtube.com/shorts/vUfIyJFiZKk",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 1
+        "engagementRate": 20,
+        "views": 5
       },
       "text_start": "Flamingos aren't born pink \ud83e\udda9 Their color comes from their food.\n\n\ud83d\udcac Did you know "
     },
@@ -1610,37 +1655,6 @@
         "reach": 236
       },
       "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma"
-    },
-    {
-      "pack": "20261203-02-trees-vs-stars",
-      "service": "youtube",
-      "sentAt": "2026-12-07T00:32:47.265Z",
-      "link": "https://www.youtube.com/shorts/J5ceJNaVTe4",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma"
-    },
-    {
-      "pack": "20261203-01-closest-black-hole",
-      "service": "instagram",
-      "sentAt": "2026-12-06T17:31:49.745Z",
-      "link": "https://www.instagram.com/reel/DgnZUzaAbpN/",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 10,
-        "views": 11,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 1.48,
-        "averageTimeWatched": 7.4,
-        "reach": 10
-      },
-      "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u"
     }
   ]
 }

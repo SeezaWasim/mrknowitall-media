@@ -419,7 +419,8 @@
         "youtube": "6b2ba17ed2c51bc3825a03ba",
         "instagram": "6b2ba17e17fd51e0afd040c6"
       },
-      "layout": "full"
+      "layout": "full",
+      "cleaned": true
     },
     {
       "slot": "2026-12-27T17:30:00.000Z",
@@ -535,6 +536,28 @@
         "instagram": "6b324daf2947d6042059930a"
       },
       "layout": "full"
+    },
+    {
+      "slot": "2027-01-01T17:30:00.000Z",
+      "pack": "20261222-03-horseshoe-crabs-older-than-dinosaurs",
+      "repo_path": "v/20261222-03-horseshoe-crabs-older-than-dinosaurs.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-03-horseshoe-crabs-older-than-dinosaurs.mp4",
+      "post_ids": {
+        "tiktok": "6b3396957e0aa6b99b21e5e3",
+        "instagram": "6b33969608b98c8bb3f60bd2"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2027-01-02T00:30:00.000Z",
+      "pack": "20261222-04-tiffany-older-than-italy",
+      "repo_path": "v/20261222-04-tiffany-older-than-italy.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-04-tiffany-older-than-italy.mp4",
+      "post_ids": {
+        "tiktok": "6b3397ebfca14a42e2e3f4ab",
+        "instagram": "6b3397ecfca14a42e2e3f4ac"
+      },
+      "layout": "full"
     }
   ],
   "tries": {
@@ -542,5 +565,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-29T00:15:01.086179+00:00"
+  "last_sync": "2026-12-29T11:09:52.088126+00:00"
 }
