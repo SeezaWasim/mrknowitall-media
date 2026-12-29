@@ -336,7 +336,8 @@
       "post_ids": {
         "tiktok": "6b27a1e5425e7504c49576e5",
         "instagram": "6b27a1e5544619e160f96ba6"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-24T00:30:00.000Z",
@@ -347,7 +348,8 @@
         "tiktok": "6b27a445544619e160fa5c6b",
         "youtube": "6b27a446425e7504c4963601",
         "instagram": "6b27a446ba690c34a1361cd1"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-24T17:30:00.000Z",
@@ -357,7 +359,8 @@
       "post_ids": {
         "tiktok": "6b29051921e861b85b24ec9b",
         "instagram": "6b29051918b726ae31c951fa"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-25T00:30:00.000Z",
@@ -368,7 +371,8 @@
         "tiktok": "6b2907d3815e6951b49094c7",
         "youtube": "6b2907d4e04394097d66a3b3",
         "instagram": "6b2907d4152e6e42663452a2"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-25T17:30:00.000Z",
@@ -378,7 +382,8 @@
       "post_ids": {
         "tiktok": "6b2a5164e56eff1195a585e6",
         "instagram": "6b2a5166824a0d9d527a734e"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-26T00:30:00.000Z",
@@ -389,7 +394,8 @@
         "tiktok": "6b2a53434922e6db937d8dd3",
         "youtube": "6b2a53440a319e7d22875398",
         "instagram": "6b2a5345706b0a7980843e85"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-26T17:30:00.000Z",
@@ -400,7 +406,8 @@
         "tiktok": "6b2ba049d2c51bc382598bc3",
         "instagram": "6b2ba049bb9e79a598e706ec"
       },
-      "layout": "full"
+      "layout": "full",
+      "cleaned": true
     },
     {
       "slot": "2026-12-27T00:30:00.000Z",
@@ -459,6 +466,75 @@
         "instagram": "6b2e4b8e6a8dfd2bf7bc0ec9"
       },
       "layout": "full"
+    },
+    {
+      "slot": "2026-12-29T17:30:00.000Z",
+      "pack": "20261220-02-fax-older-than-telephone",
+      "repo_path": "v/20261220-02-fax-older-than-telephone.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261220-02-fax-older-than-telephone.mp4",
+      "post_ids": {
+        "tiktok": "6b2f94193b7750b7eaf0820b",
+        "instagram": "6b2f941a73b72b98a40fd284"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2026-12-30T00:30:00.000Z",
+      "pack": "20261220-03-lighter-older-than-match",
+      "repo_path": "v/20261220-03-lighter-older-than-match.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261220-03-lighter-older-than-match.mp4",
+      "post_ids": {
+        "tiktok": "6b2f959d9150bd720aa287b6",
+        "youtube": "6b2f959e73b72b98a4104f2f",
+        "instagram": "6b2f959e20526577bbbc7083"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2026-12-30T17:30:00.000Z",
+      "pack": "20261222-00-coke-older-than-eiffel-tower",
+      "repo_path": "v/20261222-00-coke-older-than-eiffel-tower.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-00-coke-older-than-eiffel-tower.mp4",
+      "post_ids": {
+        "tiktok": "6b30e8923e18cd5004a06438",
+        "instagram": "6b30e8937b4f623d925f8a46"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2026-12-31T00:30:00.000Z",
+      "pack": "20261222-01-disney-older-than-sliced-bread",
+      "repo_path": "v/20261222-01-disney-older-than-sliced-bread.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-01-disney-older-than-sliced-bread.mp4",
+      "post_ids": {
+        "tiktok": "6b30e9a3bdeb193644a6ccb2",
+        "youtube": "6b30e9a4e1a66c0620b45151",
+        "instagram": "6b30e9a4cd21efd26281d2e9"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2026-12-31T17:30:00.000Z",
+      "pack": "20261222-02-cans-before-can-openers",
+      "repo_path": "v/20261222-02-cans-before-can-openers.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-02-cans-before-can-openers.mp4",
+      "post_ids": {
+        "tiktok": "6b324c682947d60420590d01",
+        "instagram": "6b324c69b98ff4fe264ddca2"
+      },
+      "layout": "full"
+    },
+    {
+      "slot": "2027-01-01T00:30:00.000Z",
+      "pack": "20261222-02z-quadrantids-meteor-shower-jan-3",
+      "repo_path": "v/20261222-02z-quadrantids-meteor-shower-jan-3.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-02z-quadrantids-meteor-shower-jan-3.mp4",
+      "post_ids": {
+        "tiktok": "6b324dae2947d60420599305",
+        "youtube": "6b324daf2947d60420599308",
+        "instagram": "6b324daf2947d6042059930a"
+      },
+      "layout": "full"
     }
   ],
   "tries": {
@@ -466,5 +542,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-25T10:42:24.741848+00:00"
+  "last_sync": "2026-12-29T00:15:01.086179+00:00"
 }

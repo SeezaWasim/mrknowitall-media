@@ -1,6 +1,6 @@
 {
   "account": "ember-and-snowfall",
-  "updated": "2026-12-24T19:14:19+00:00",
+  "updated": "2026-12-28T22:57:41+00:00",
   "channels": [
     {
       "id": "6b2158d8b77058c040d28b3a",
@@ -8,8 +8,60 @@
       "service": "youtube"
     }
   ],
-  "scheduled_posts": 3,
+  "scheduled_posts": 2,
   "posts": [
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-28T00:02:31.809Z",
+      "link": "https://www.youtube.com/watch?v=ipx5R3erlsA",
+      "text_start": "Stay warm in a cozy winter snowy window while the snow falls outside, with soft ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-27T00:02:24.119Z",
+      "link": "https://www.youtube.com/watch?v=iFY7lvu7BL0",
+      "text_start": "Wind down on a quiet Christmas night: a cozy christmas tree and calm Christmas m",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-26T00:02:23.223Z",
+      "link": "https://www.youtube.com/watch?v=DPwXc3kxaYw",
+      "text_start": "A cozy Christmas fireplace to keep you company while you study, work or read, wi",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b2158d8b77058c040d28b3a",
+      "sentAt": "2026-12-25T00:02:27.227Z",
+      "link": "https://www.youtube.com/watch?v=y3jdHZIGMUE",
+      "text_start": "Settle into a cozy Christmas fireplace with soft Christmas music playing in the ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "youtube",
       "channelId": "6b2158d8b77058c040d28b3a",

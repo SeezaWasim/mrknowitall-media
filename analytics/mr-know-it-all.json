@@ -1,6 +1,6 @@
 {
   "account": "mr-know-it-all",
-  "updated": "2026-12-24T19:14:38+00:00",
+  "updated": "2026-12-28T22:57:43+00:00",
   "channels": [
     {
       "id": "6b157dda5ead0a865d338808",
@@ -23,17 +23,17 @@
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-24T17:35:10.650Z",
-      "link": "https://www.instagram.com/reel/DhVv1kURfgL/",
-      "text_start": "The astronaut footprints on the Moon are probably still there 👣 And they could l",
+      "sentAt": "2026-12-28T17:43:51.395Z",
+      "link": "https://www.instagram.com/reel/DhgDn3WTCj0/",
+      "text_start": "T. rex lived closer in time to you than to Stegosaurus 🦖 The dinosaur age was wa",
       "metrics": {}
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-24T17:33:47.960Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722924818349231361",
-      "text_start": "The astronaut footprints on the Moon are probably still there 👣 And they could l",
+      "sentAt": "2026-12-28T17:34:01.329Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724409253737417991",
+      "text_start": "T. rex lived closer in time to you than to Stegosaurus 🦖 The dinosaur age was wa",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -43,6 +43,338 @@
         "reach": 0,
         "totalTimeWatched": 0,
         "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-28T00:32:54.654Z",
+      "link": "https://www.instagram.com/reel/DheOJabh_in/",
+      "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.49,
+        "views": 77,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 8.21,
+        "averageTimeWatched": 7.24,
+        "reach": 67
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-28T00:31:47.026Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724145844580060468",
+      "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 66,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 8.38,
+        "averageTimeWatched": 5.35
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-28T00:31:05.637Z",
+      "link": "https://www.youtube.com/shorts/ydvZXPx4Ao4",
+      "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-27T17:37:33.426Z",
+      "link": "https://www.instagram.com/reel/DhdeZc0BnHw/",
+      "text_start": "Koala fingerprints look so much like human ones that they're hard to tell apart ",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 3.13,
+        "views": 36,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 3.68,
+        "averageTimeWatched": 6.9,
+        "reach": 32
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-27T17:33:38.133Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724037875544673557",
+      "text_start": "Koala fingerprints look so much like human ones that they're hard to tell apart ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 63,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 5.7,
+        "averageTimeWatched": 3.68
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-27T00:32:48.554Z",
+      "link": "https://www.instagram.com/reel/DhbpWI2MH15/",
+      "text_start": "Some bamboo can grow about 90 cm in a single day 🎋 You could almost watch it hap",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 215,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 28.34,
+        "averageTimeWatched": 8.21,
+        "reach": 211
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-27T00:31:46.607Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7723774797703810325",
+      "text_start": "Some bamboo can grow about 90 cm in a single day 🎋 You could almost watch it hap",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 77,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 9.58,
+        "averageTimeWatched": 5.38
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-27T00:30:54.404Z",
+      "link": "https://www.youtube.com/shorts/EqrUHXBti7o",
+      "text_start": "Some bamboo can grow about 90 cm in a single day 🎋 You could almost watch it hap",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-26T17:35:33.785Z",
+      "link": "https://www.instagram.com/reel/Dha5d1hgKzO/",
+      "text_start": "Sharks were here before trees, and maybe before Saturn even had its rings 🦈 Spac",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 45,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 3.11,
+        "averageTimeWatched": 4.44,
+        "reach": 41
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-26T17:32:45.713Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7723666753372392756",
+      "text_start": "Sharks were here before trees, and maybe before Saturn even had its rings 🦈 Spac",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.43,
+        "views": 70,
+        "shares": 0,
+        "reach": 68,
+        "totalTimeWatched": 4.93,
+        "averageTimeWatched": 3.26
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-26T00:32:10.646Z",
+      "link": "https://www.instagram.com/reel/DhZEiroCqeH/",
+      "text_start": "America just got a brand new mammal 🐾 And it weighs less than a dime.\n\n💬 Have yo",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 158,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 16.05,
+        "averageTimeWatched": 6.64,
+        "reach": 147
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-26T00:31:34.283Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723403630186892550?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "America just got a brand new mammal 🐾 And it weighs less than a dime. 💬 Have you",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.59,
+        "views": 63,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 5.8,
+        "averageTimeWatched": 3.75
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-26T00:30:46.235Z",
+      "link": "https://www.youtube.com/shorts/6t3I1cVQo3I",
+      "text_start": "America just got a brand new mammal 🐾 And it weighs less than a dime.\n\n💬 Have yo",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-25T17:35:32.008Z",
+      "link": "https://www.instagram.com/reel/DhYUtnAht_j/",
+      "text_start": "The light hitting your face is 8 minutes old… but its energy started its journey",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 111,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 6.93,
+        "averageTimeWatched": 3.92,
+        "reach": 105
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-25T17:33:19.660Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723295612237516050?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "The light hitting your face is 8 minutes old… but its energy started its journey",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 75,
+        "shares": 0,
+        "reach": 69,
+        "totalTimeWatched": 4.93,
+        "averageTimeWatched": 2.97
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-25T00:32:52.692Z",
+      "link": "https://www.instagram.com/reel/DhWfyuAiQYS/",
+      "text_start": "Flamingos aren't born pink 🦩 Their color comes from their food.\n\n💬 Did you know ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 116,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 10.31,
+        "averageTimeWatched": 5.89,
+        "reach": 105
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-25T00:31:43.341Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723032581540777268?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Flamingos aren't born pink 🦩 Their color comes from their food. 💬 Did you know t",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 56,
+        "shares": 0,
+        "reach": 56,
+        "totalTimeWatched": 10.1,
+        "averageTimeWatched": 6.38
+      }
+    },
+    {
+      "service": "youtube",
+      "channelId": "6b101bce8541f09ecb1c6993",
+      "sentAt": "2026-12-25T00:30:47.308Z",
+      "link": "https://www.youtube.com/shorts/vUfIyJFiZKk",
+      "text_start": "Flamingos aren't born pink 🦩 Their color comes from their food.\n\n💬 Did you know ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-24T17:35:10.650Z",
+      "link": "https://www.instagram.com/reel/DhVv1kURfgL/",
+      "text_start": "The astronaut footprints on the Moon are probably still there 👣 And they could l",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.85,
+        "views": 116,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 12.08,
+        "averageTimeWatched": 6.65,
+        "reach": 108
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-24T17:33:47.960Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722924818349231361?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "The astronaut footprints on the Moon are probably still there 👣 And they could l",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 34,
+        "shares": 0,
+        "reach": 34,
+        "totalTimeWatched": 2.2,
+        "averageTimeWatched": 3.23
       }
     },
     {
@@ -55,29 +387,29 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 118,
+        "views": 120,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 22.82,
-        "averageTimeWatched": 13.04,
-        "reach": 105
+        "totalTimeWatched": 22.86,
+        "averageTimeWatched": 12.94,
+        "reach": 106
       }
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-24T00:32:03.564Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722661552934980865",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722661552934980865?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "A forest in Utah is actually one giant living thing 🌳 Tens of thousands of trees",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 1.43,
+        "views": 70,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "reach": 70,
+        "totalTimeWatched": 6.15,
+        "averageTimeWatched": 3.74
       }
     },
     {
@@ -90,7 +422,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 5
+        "views": 9
       }
     },
     {
@@ -102,30 +434,30 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 3.7,
-        "views": 34,
+        "engagementRate": 3.57,
+        "views": 35,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 2.35,
-        "averageTimeWatched": 4.69,
-        "reach": 27
+        "totalTimeWatched": 2.38,
+        "averageTimeWatched": 4.61,
+        "reach": 28
       }
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-23T17:34:51.753Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722553859251375380",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722553859251375380?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "You're about a centimeter taller when you wake up than when you go to bed 📏 Grav",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 11,
+        "views": 56,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0.8,
-        "averageTimeWatched": 2.86
+        "reach": 56,
+        "totalTimeWatched": 4.23,
+        "averageTimeWatched": 3.1
       }
     },
     {
@@ -135,14 +467,14 @@
       "link": "https://www.instagram.com/reel/DhRWKWSs2PH/",
       "text_start": "Sound moves more than four times faster through water than through air 🌊 Whales ",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 135,
+        "engagementRate": 0.83,
+        "views": 137,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 219.83,
-        "averageTimeWatched": 109.01,
+        "totalTimeWatched": 219.94,
+        "averageTimeWatched": 108.17,
         "reach": 121
       }
     },
@@ -150,17 +482,17 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-23T00:32:58.009Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722290529697877255",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722290529697877255?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Sound moves more than four times faster through water than through air 🌊 Whales ",
       "metrics": {
-        "reactions": 0,
+        "reactions": 3,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 41,
+        "engagementRate": 1.71,
+        "views": 175,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 4.53,
-        "averageTimeWatched": 4.95
+        "reach": 175,
+        "totalTimeWatched": 23.65,
+        "averageTimeWatched": 5.63
       }
     },
     {
@@ -198,17 +530,17 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-22T17:33:44.447Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7722182639834189064",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7722182639834189064?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Sloths can hold their breath longer than dolphins 🦥 The slowest animal is a secr",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 72,
+        "views": 73,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 6,
-        "averageTimeWatched": 3.64
+        "reach": 73,
+        "totalTimeWatched": 6.05,
+        "averageTimeWatched": 3.6
       }
     },
     {
@@ -241,9 +573,9 @@
         "engagementRate": 0,
         "views": 39,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 4.47,
-        "averageTimeWatched": 5.06
+        "reach": 39,
+        "totalTimeWatched": 4.53,
+        "averageTimeWatched": 5.04
       }
     },
     {
@@ -289,7 +621,7 @@
         "engagementRate": 1.25,
         "views": 80,
         "shares": 0,
-        "reach": 25,
+        "reach": 80,
         "totalTimeWatched": 3.52,
         "averageTimeWatched": 2.18
       }
@@ -324,7 +656,7 @@
         "engagementRate": 0,
         "views": 79,
         "shares": 0,
-        "reach": 73,
+        "reach": 79,
         "totalTimeWatched": 10.1,
         "averageTimeWatched": 5.57
       }
@@ -370,11 +702,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 81,
+        "views": 83,
         "shares": 0,
-        "reach": 81,
-        "totalTimeWatched": 10.42,
-        "averageTimeWatched": 5.4
+        "reach": 83,
+        "totalTimeWatched": 10.47,
+        "averageTimeWatched": 5.32
       }
     },
     {
@@ -390,8 +722,8 @@
         "views": 893,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 538.96,
-        "averageTimeWatched": 39.97,
+        "totalTimeWatched": 538.99,
+        "averageTimeWatched": 39.92,
         "reach": 804
       }
     },
@@ -478,8 +810,8 @@
         "views": 65,
         "shares": 0,
         "reach": 65,
-        "totalTimeWatched": 7.8,
-        "averageTimeWatched": 4.69
+        "totalTimeWatched": 5.03,
+        "averageTimeWatched": 3.02
       }
     },
     {
@@ -526,8 +858,8 @@
         "views": 71,
         "shares": 0,
         "reach": 71,
-        "totalTimeWatched": 5.82,
-        "averageTimeWatched": 3.53
+        "totalTimeWatched": 4.05,
+        "averageTimeWatched": 2.45
       }
     },
     {
@@ -561,8 +893,8 @@
         "views": 77,
         "shares": 0,
         "reach": 77,
-        "totalTimeWatched": 8.1,
-        "averageTimeWatched": 3.86
+        "totalTimeWatched": 4.87,
+        "averageTimeWatched": 2.32
       }
     },
     {
@@ -596,8 +928,8 @@
         "views": 72,
         "shares": 0,
         "reach": 72,
-        "totalTimeWatched": 10.05,
-        "averageTimeWatched": 6.16
+        "totalTimeWatched": 7.22,
+        "averageTimeWatched": 4.25
       }
     },
     {
@@ -631,8 +963,8 @@
         "views": 61,
         "shares": 0,
         "reach": 61,
-        "totalTimeWatched": 10,
-        "averageTimeWatched": 6.26
+        "totalTimeWatched": 5.95,
+        "averageTimeWatched": 3.5
       }
     },
     {
@@ -679,8 +1011,8 @@
         "views": 69,
         "shares": 0,
         "reach": 69,
-        "totalTimeWatched": 5.18,
-        "averageTimeWatched": 2.81
+        "totalTimeWatched": 3.17,
+        "averageTimeWatched": 1.71
       }
     },
     {
@@ -696,8 +1028,8 @@
         "views": 283,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 38.6,
-        "averageTimeWatched": 8.87,
+        "totalTimeWatched": 38.65,
+        "averageTimeWatched": 8.85,
         "reach": 259
       }
     },
@@ -714,8 +1046,8 @@
         "views": 260,
         "shares": 0,
         "reach": 259,
-        "totalTimeWatched": 44.17,
-        "averageTimeWatched": 6.79
+        "totalTimeWatched": 28.97,
+        "averageTimeWatched": 4.46
       }
     },
     {
@@ -923,8 +1255,8 @@
         "views": 552,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 56.58,
-        "averageTimeWatched": 6.5,
+        "totalTimeWatched": 56.6,
+        "averageTimeWatched": 6.49,
         "reach": 511
       }
     },
@@ -942,7 +1274,7 @@
         "shares": 0,
         "reach": 85,
         "totalTimeWatched": 6.57,
-        "averageTimeWatched": 3.28
+        "averageTimeWatched": 3.23
       }
     },
     {
@@ -1327,143 +1659,6 @@
         "reach": 70,
         "totalTimeWatched": 5.07,
         "averageTimeWatched": 2.81
-      }
-    },
-    {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-06T17:30:45.686Z",
-      "link": "https://www.youtube.com/shorts/FRK7zT2XSJc",
-      "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-06T00:31:20.726Z",
-      "link": "https://www.instagram.com/reel/DglkkVGocwB/",
-      "text_start": "NASA's newest space telescope is about to show its very first pictures, and each",
-      "metrics": {
-        "reactions": 4,
-        "comments": 0,
-        "engagementRate": 2.11,
-        "views": 213,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 41.19,
-        "averageTimeWatched": 12.61,
-        "reach": 190
-      }
-    },
-    {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-06T00:30:24.209Z",
-      "link": "https://www.youtube.com/shorts/rWcFQ8BE5Jw",
-      "text_start": "NASA's newest space telescope is about to show its very first pictures, and each",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 12
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-05T17:32:49.286Z",
-      "link": "https://www.instagram.com/reel/Dgk0jJuCydU/",
-      "text_start": "Archaeologists have found honey in ancient Egyptian tombs that's thousands of ye",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 146,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 20,
-        "averageTimeWatched": 8.82,
-        "reach": 133
-      }
-    },
-    {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-05T17:30:45.811Z",
-      "link": "https://www.youtube.com/shorts/5srCABm7r1w",
-      "text_start": "Archaeologists have found honey in ancient Egyptian tombs that's thousands of ye",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-05T00:32:15.920Z",
-      "link": "https://www.instagram.com/reel/Dgi_xQGKfIh/",
-      "text_start": "Three hearts, blue blood, and one of them stops beating when it swims. The octop",
-      "metrics": {
-        "reactions": 2,
-        "comments": 0,
-        "engagementRate": 1.23,
-        "views": 168,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 18.6,
-        "averageTimeWatched": 6.85,
-        "reach": 162
-      }
-    },
-    {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-05T00:30:11.458Z",
-      "link": "https://www.youtube.com/shorts/WGFj60AplRA",
-      "text_start": "Three hearts, blue blood, and one of them stops beating when it swims. The octop",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 33.33,
-        "views": 3
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-04T17:31:29.191Z",
-      "link": "https://www.instagram.com/reel/DgiPr1lPXSp/",
-      "text_start": "On the night of December 13 to 14, you could see over 100 shooting stars an hour",
-      "metrics": {
-        "reactions": 7,
-        "comments": 0,
-        "engagementRate": 4.3,
-        "views": 200,
-        "shares": 0,
-        "saves": 1,
-        "totalTimeWatched": 21.72,
-        "averageTimeWatched": 6.75,
-        "reach": 186
-      }
-    },
-    {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-04T17:30:34.174Z",
-      "link": "https://www.youtube.com/shorts/nfYPgEVWde8",
-      "text_start": "On the night of December 13 to 14, you could see over 100 shooting stars an hour",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 20,
-        "views": 5
       }
     }
   ]

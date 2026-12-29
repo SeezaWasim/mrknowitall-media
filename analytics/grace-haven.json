@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-24T19:14:41+00:00",
+  "updated": "2026-12-28T22:57:44+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -18,14 +18,14 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 12,
+  "scheduled_posts": 15,
   "posts": [
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
-      "sentAt": "2026-12-24T18:14:15.002Z",
-      "link": "https://www.instagram.com/p/DhV0MfxG3_6/",
-      "text_start": "Just in for Christmas ✨\n\n• O Holy Night (from $14.99)\n• Glory in the Quiet (from",
+      "sentAt": "2026-12-28T18:19:35.154Z",
+      "link": "https://www.instagram.com/p/DhgHzr1ic68/",
+      "text_start": "Just in for New Year ✨\n\n• Thus Far (from $24.99)\n• Made New (from $24.99)\n• Stil",
       "metrics": {
         "reactions": 1,
         "comments": 0,
@@ -40,18 +40,268 @@
     {
       "service": "tiktok",
       "channelId": "6b15abf45ead0a865d36571d",
-      "sentAt": "2026-12-24T18:06:10.869Z",
-      "link": "https://tiktok.com/@the.grace.haven.gi/video/7722933132923587853",
-      "text_start": "Just in for Christmas ✨\n\n• O Holy Night (from $14.99)\n• Glory in the Quiet (from",
+      "sentAt": "2026-12-28T18:08:13.586Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724417831386860814",
+      "text_start": "Just in for New Year ✨\n\n• Thus Far (from $24.99)\n• Made New (from $24.99)\n• Stil",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 1,
         "shares": 0,
         "reach": 0,
         "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "averageTimeWatched": 0.94
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-28T18:06:03.290Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122123113353543429",
+      "text_start": "Just in for New Year ✨\n\n• Thus Far (from $24.99)\n• Made New (from $24.99)\n• Stil",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-28T01:07:46.622Z",
+      "link": "https://www.instagram.com/p/DheSN9nEclO/",
+      "text_start": "Rooted in Grace ✨\nCushion Cover\n\nMade to order, from $29.99. A thoughtful gift f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 8,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 2
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-28T01:04:02.790Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724154099972738334",
+      "text_start": "Rooted in Grace ✨\nCushion Cover\n\nMade to order, from $29.99. A thoughtful gift f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 33,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.6,
+        "averageTimeWatched": 1.04
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-28T01:03:18.874Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122122934283543429",
+      "text_start": "Rooted in Grace ✨\nCushion Cover\n\nMade to order, from $29.99. A thoughtful gift f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-27T01:06:46.391Z",
+      "link": "https://www.instagram.com/p/DhbtSrajZvl/",
+      "text_start": "A Cord of Three Strands ✨\nChristian Couple Mug\n\nMade to order, from $16.99. A th",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-27T01:03:54.493Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7723782940173389070",
+      "text_start": "A Cord of Three Strands ✨\nChristian Couple Mug\n\nMade to order, from $16.99. A th",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 9,
+        "shares": 0,
+        "reach": 8,
+        "totalTimeWatched": 0.23,
+        "averageTimeWatched": 1.6
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-27T01:02:51.850Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122122703859543429",
+      "text_start": "A Cord of Three Strands ✨\nChristian Couple Mug\n\nMade to order, from $16.99. A th",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-26T01:05:40.120Z",
+      "link": "https://www.instagram.com/p/DhZIa-6lCVH/",
+      "text_start": "Near to the Brokenhearted ✨\nKintsugi Heart Sympathy Mug\n\nMade to order, from $16",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 25,
+        "views": 6,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 4
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-26T01:03:48.332Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7723411866503875853?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Near to the Brokenhearted ✨ Kintsugi Heart Sympathy Mug Made to order, from $16.",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 13,
+        "shares": 0,
+        "reach": 12,
+        "totalTimeWatched": 0.53,
+        "averageTimeWatched": 2.52
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-26T01:02:48.964Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122122494015543429",
+      "text_start": "Near to the Brokenhearted ✨\nKintsugi Heart Sympathy Mug\n\nMade to order, from $16",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-25T01:06:04.483Z",
+      "link": "https://www.instagram.com/p/DhWjoaZDgSL/",
+      "text_start": "O Holy Night ✨\nAccent Coffee Mug\n\nMade to order, from $14.99. A thoughtful gift ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 9,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 3
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-25T01:04:48.272Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7723040792104799501?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "O Holy Night ✨ Accent Coffee Mug Made to order, from $14.99. A thoughtful gift f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 71,
+        "shares": 0,
+        "reach": 71,
+        "totalTimeWatched": 1.72,
+        "averageTimeWatched": 1.37
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-25T01:03:00.484Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122122255281543429",
+      "text_start": "O Holy Night ✨\nAccent Coffee Mug\n\nMade to order, from $14.99. A thoughtful gift ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-24T18:14:15.002Z",
+      "link": "https://www.instagram.com/p/DhV0MfxG3_6/",
+      "text_start": "Just in for Christmas ✨\n\n• O Holy Night (from $14.99)\n• Glory in the Quiet (from",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 20,
+        "views": 14,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 5
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-24T18:06:10.869Z",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7722933132923587853?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Just in for Christmas ✨ • O Holy Night (from $14.99) • Glory in the Quiet (from ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 21,
+        "shares": 0,
+        "reach": 19,
+        "totalTimeWatched": 0.45,
+        "averageTimeWatched": 1.27
       }
     },
     {
@@ -80,28 +330,28 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1,
+        "views": 3,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 1
+        "reach": 2
       }
     },
     {
       "service": "tiktok",
       "channelId": "6b15abf45ead0a865d36571d",
       "sentAt": "2026-12-24T01:05:03.644Z",
-      "link": "https://tiktok.com/@the.grace.haven.gi/video/7722669827046903053",
-      "text_start": "Serve the Lord with Gladness ✨\nChurch Volunteer Tote Bag\n\nMade to order, from $1",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7722669827046903053?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Serve the Lord with Gladness ✨ Church Volunteer Tote Bag Made to order, from $19",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 10,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "reach": 9,
+        "totalTimeWatched": 1.6,
+        "averageTimeWatched": 8.8
       }
     },
     {
@@ -129,27 +379,27 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 50,
-        "views": 6,
+        "engagementRate": 33.33,
+        "views": 7,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 2
+        "reach": 3
       }
     },
     {
       "service": "tiktok",
       "channelId": "6b15abf45ead0a865d36571d",
       "sentAt": "2026-12-23T01:05:04.166Z",
-      "link": "https://tiktok.com/@the.grace.haven.gi/video/7722298757332684045",
-      "text_start": "Christ Our Joy ✨\nGraphic Sweatshirt\n\nMade to order, from $34.99. A thoughtful gi",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7722298757332684045?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Christ Our Joy ✨ Graphic Sweatshirt Made to order, from $34.99. A thoughtful gif",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 6,
         "shares": 0,
-        "reach": 0,
+        "reach": 5,
         "totalTimeWatched": 0.18,
         "averageTimeWatched": 1.88
       }
@@ -199,7 +449,7 @@
         "engagementRate": 2.17,
         "views": 46,
         "shares": 0,
-        "reach": 41,
+        "reach": 44,
         "totalTimeWatched": 1.75,
         "averageTimeWatched": 2.24
       }
@@ -263,11 +513,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 10,
+        "views": 11,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 3
+        "reach": 4
       }
     },
     {
@@ -382,8 +632,8 @@
         "views": 30,
         "shares": 0,
         "reach": 28,
-        "totalTimeWatched": 0.65,
-        "averageTimeWatched": 1.23
+        "totalTimeWatched": 0.6,
+        "averageTimeWatched": 1.13
       }
     },
     {
@@ -432,8 +682,8 @@
         "views": 3,
         "shares": 0,
         "reach": 2,
-        "totalTimeWatched": 0.03,
-        "averageTimeWatched": 0.78
+        "totalTimeWatched": 0.02,
+        "averageTimeWatched": 0.33
       }
     },
     {
@@ -482,8 +732,8 @@
         "views": 20,
         "shares": 0,
         "reach": 19,
-        "totalTimeWatched": 0.32,
-        "averageTimeWatched": 0.99
+        "totalTimeWatched": 0.3,
+        "averageTimeWatched": 0.9
       }
     },
     {
@@ -629,11 +879,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 18,
+        "views": 19,
         "shares": 0,
-        "reach": 13,
+        "reach": 14,
         "totalTimeWatched": 0.35,
-        "averageTimeWatched": 1.11
+        "averageTimeWatched": 1.05
       }
     },
     {
@@ -862,11 +1112,11 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 2.27,
-        "views": 44,
+        "engagementRate": 2.22,
+        "views": 45,
         "shares": 0,
-        "reach": 43,
-        "totalTimeWatched": 1.35,
+        "reach": 44,
+        "totalTimeWatched": 1.37,
         "averageTimeWatched": 0.95
       }
     },
@@ -1048,13 +1298,13 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 28.57,
+        "engagementRate": 25,
         "views": 14,
         "shares": 0,
         "saves": 0,
         "totalTimeWatched": 0.88,
         "averageTimeWatched": 5.28,
-        "reach": 7
+        "reach": 8
       }
     },
     {
@@ -1149,12 +1399,12 @@
       "metrics": {
         "reactions": 14,
         "comments": 0,
-        "engagementRate": 190.91,
-        "views": 22,
+        "engagementRate": 175,
+        "views": 23,
         "shares": 1,
         "saves": 0,
         "follows": 0,
-        "reach": 11
+        "reach": 12
       }
     },
     {
@@ -1166,12 +1416,12 @@
       "metrics": {
         "reactions": 14,
         "comments": 0,
-        "engagementRate": 142.86,
-        "views": 24,
+        "engagementRate": 133.33,
+        "views": 26,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 14
+        "reach": 15
       }
     },
     {
@@ -1183,12 +1433,12 @@
       "metrics": {
         "reactions": 14,
         "comments": 0,
-        "engagementRate": 117.65,
-        "views": 26,
+        "engagementRate": 111.11,
+        "views": 28,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 17
+        "reach": 18
       }
     },
     {

@@ -1,12 +1,32 @@
 {
-  "updated": "2026-12-24T19:13:58+00:00",
+  "updated": "2026-12-28T22:57:38+00:00",
   "profiles": {
     "youtube-ember-and-snowfall": {
       "url": "https://www.youtube.com/@EmberandSnowfall/videos",
       "followers": null,
-      "videos_listed": 7,
-      "views_listed": 29,
+      "videos_listed": 11,
+      "views_listed": 36,
       "videos": [
+        {
+          "title": "Cozy Winter Snowy Window ❄️ Calm Music & Snowy Ambience",
+          "views": 7,
+          "url": "https://www.youtube.com/watch?v=ipx5R3erlsA"
+        },
+        {
+          "title": "Cozy Christmas Night Ambience 🌙 Christmas Tree & Soft Christmas Music",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=iFY7lvu7BL0"
+        },
+        {
+          "title": "Christmas Fireplace for Studying & Focus 🎄 Cozy Ambience",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=DPwXc3kxaYw"
+        },
+        {
+          "title": "Cozy Christmas Fireplace Ambience 🎄 Relaxing Christmas Music",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=y3jdHZIGMUE"
+        },
         {
           "title": "Cozy Christmas Night Ambience 🌙 Christmas Tree & Soft Christmas Music",
           "views": 0,
@@ -47,9 +67,29 @@
     "youtube-mr-know-it-all": {
       "url": "https://www.youtube.com/@Mr.KnowItAll-j2x/shorts",
       "followers": null,
-      "videos_listed": 23,
+      "videos_listed": 27,
       "views_listed": 0,
       "videos": [
+        {
+          "title": "The Pringles Can Designer's Ashes Were Buried in One 🥔 #Shorts",
+          "views": null,
+          "url": "https://www.youtube.com/shorts/ydvZXPx4Ao4"
+        },
+        {
+          "title": "Bamboo Can Grow Almost a Meter in One Day 🎋 #Shorts",
+          "views": null,
+          "url": "https://www.youtube.com/shorts/EqrUHXBti7o"
+        },
+        {
+          "title": "Scientists Found a New Mammal in Colorado Lighter Than a Dime 🔍 #Shorts",
+          "views": null,
+          "url": "https://www.youtube.com/shorts/6t3I1cVQo3I"
+        },
+        {
+          "title": "Flamingos Are Pink Because of What They Eat 🦩 #Shorts",
+          "views": null,
+          "url": "https://www.youtube.com/shorts/vUfIyJFiZKk"
+        },
         {
           "title": "This Whole Forest Is One Single Tree 🌳 #Shorts",
           "views": null,
