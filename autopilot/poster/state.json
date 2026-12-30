@@ -444,7 +444,8 @@
         "youtube": "6b2cf6c0b187c1e57cb56b0b",
         "instagram": "6b2cf6c1a67e7d5caa87ccfe"
       },
-      "layout": "full"
+      "layout": "full",
+      "cleaned": true
     },
     {
       "slot": "2026-12-28T17:30:00.000Z",
@@ -559,6 +560,28 @@
         "instagram": "6b3397ecfca14a42e2e3f4ac"
       },
       "layout": "full"
+    },
+    {
+      "slot": "2027-01-02T17:30:00.000Z",
+      "pack": "20261222-05-pluto-one-lap",
+      "repo_path": "v/20261222-05-pluto-one-lap.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261222-05-pluto-one-lap.mp4",
+      "post_ids": {
+        "tiktok": "6b34e42f2d966fc1e38e4443",
+        "instagram": "6b34e4316fcef7f14ce9a051"
+      },
+      "layout": "split"
+    },
+    {
+      "slot": "2027-01-03T00:30:00.000Z",
+      "pack": "20261226-00-heinz-ketchup-older-than-statue-of-liberty",
+      "repo_path": "v/20261226-00-heinz-ketchup-older-than-statue-of-liberty.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261226-00-heinz-ketchup-older-than-statue-of-liberty.mp4",
+      "post_ids": {
+        "tiktok": "6b34e6262d966fc1e38fb17e",
+        "instagram": "6b34e6266fcef7f14ceb0888"
+      },
+      "layout": "split"
     }
   ],
   "tries": {
@@ -566,5 +589,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-29T21:53:18.989385+00:00"
+  "last_sync": "2026-12-30T10:52:06.686317+00:00"
 }

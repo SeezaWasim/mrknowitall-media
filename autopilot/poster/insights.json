@@ -1,12 +1,57 @@
 {
-  "updated": "2026-12-29T21:53:18.987983+00:00",
+  "updated": "2026-12-30T10:52:06.684165+00:00",
   "posts": [
+    {
+      "pack": "20261220-03-lighter-older-than-match",
+      "service": "instagram",
+      "sentAt": "2026-12-30T00:34:07.247Z",
+      "link": "https://www.instagram.com/reel/DhjX1ZRvFjW/",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 30,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 3.81,
+        "averageTimeWatched": 8.17,
+        "reach": 29
+      },
+      "text_start": "The lighter was invented a few years before the match \ud83d\udd25 Sounds backwards, but it"
+    },
+    {
+      "pack": "20261220-03-lighter-older-than-match",
+      "service": "tiktok",
+      "sentAt": "2026-12-30T00:32:24.493Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7724888251944668422",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "The lighter was invented a few years before the match \ud83d\udd25 Sounds backwards, but it"
+    },
     {
       "pack": "20261220-02-fax-older-than-telephone",
       "service": "instagram",
       "sentAt": "2026-12-29T17:43:53.556Z",
       "link": "https://www.instagram.com/reel/Dhiok-CBgTv/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 10,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.69,
+        "averageTimeWatched": 6.88,
+        "reach": 6
+      },
       "text_start": "The fax machine was invented more than thirty years before the telephone \ud83d\udce0 Histo"
     },
     {
@@ -34,13 +79,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 9.09,
-        "views": 18,
+        "engagementRate": 8.33,
+        "views": 19,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 1.57,
-        "averageTimeWatched": 8.57,
-        "reach": 11
+        "totalTimeWatched": 1.62,
+        "averageTimeWatched": 8.09,
+        "reach": 12
       },
       "text_start": "Harvard was already teaching students before calculus even existed \ud83c\udf93 Your hardes"
     },
@@ -70,12 +115,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 25,
+        "views": 33,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 4.64,
-        "averageTimeWatched": 13.92,
-        "reach": 20
+        "totalTimeWatched": 5,
+        "averageTimeWatched": 10.71,
+        "reach": 28
       },
       "text_start": "T. rex lived closer in time to you than to Stegosaurus \ud83e\udd96 The dinosaur age was wa"
     },
@@ -1614,41 +1659,6 @@
         "averageTimeWatched": 3.96
       },
       "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma"
-    },
-    {
-      "pack": "20261203-01-closest-black-hole",
-      "service": "tiktok",
-      "sentAt": "2026-12-06T17:31:16.899Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716244662087961874?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metrics": {
-        "reactions": 4,
-        "comments": 0,
-        "engagementRate": 5.71,
-        "views": 70,
-        "shares": 0,
-        "reach": 70,
-        "totalTimeWatched": 5.07,
-        "averageTimeWatched": 2.81
-      },
-      "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u"
-    },
-    {
-      "pack": "20261205-00-ship-of-theseus",
-      "service": "instagram",
-      "sentAt": "2026-12-07T17:32:54.723Z",
-      "link": "https://www.instagram.com/reel/Dgp-NXfCNPR/",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 0.81,
-        "views": 161,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 30.18,
-        "averageTimeWatched": 14.37,
-        "reach": 124
-      },
-      "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe"
     }
   ]
 }
