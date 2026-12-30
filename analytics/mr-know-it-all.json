@@ -1,6 +1,6 @@
 {
   "account": "mr-know-it-all",
-  "updated": "2026-12-29T20:26:46+00:00",
+  "updated": "2026-12-30T20:06:47+00:00",
   "channels": [
     {
       "id": "6b157dda5ead0a865d338808",
@@ -18,31 +18,101 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 17,
+  "scheduled_posts": 16,
   "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-30T17:47:12.336Z",
+      "link": "https://www.instagram.com/reel/DhlNfSIumZU/",
+      "text_start": "People were drinking Coca-Cola before the Eiffel Tower even existed 🥤 One starte",
+      "metrics": {}
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-30T17:34:57.625Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7725151646472244500?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "People were drinking Coca-Cola before the Eiffel Tower even existed 🥤 One starte",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 100,
+        "views": 1,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-30T00:34:07.247Z",
+      "link": "https://www.instagram.com/reel/DhjX1ZRvFjW/",
+      "text_start": "The lighter was invented a few years before the match 🔥 Sounds backwards, but it",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 37,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 4.21,
+        "averageTimeWatched": 7.44,
+        "reach": 35
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-30T00:32:24.493Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724888251944668422?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "The lighter was invented a few years before the match 🔥 Sounds backwards, but it",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.43,
+        "views": 70,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 5.78,
+        "averageTimeWatched": 3.18
+      }
+    },
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
       "sentAt": "2026-12-29T17:43:53.556Z",
       "link": "https://www.instagram.com/reel/Dhiok-CBgTv/",
       "text_start": "The fax machine was invented more than thirty years before the telephone 📠 Histo",
-      "metrics": {}
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 10,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.69,
+        "averageTimeWatched": 6.88,
+        "reach": 6
+      }
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-29T17:34:43.960Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724780515445804308",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724780515445804308?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "The fax machine was invented more than thirty years before the telephone 📠 Histo",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 1.52,
+        "views": 66,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 5.37,
+        "averageTimeWatched": 3.43
       }
     },
     {
@@ -54,20 +124,20 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 9.09,
-        "views": 18,
+        "engagementRate": 8.33,
+        "views": 19,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 1.57,
-        "averageTimeWatched": 8.57,
-        "reach": 11
+        "totalTimeWatched": 1.62,
+        "averageTimeWatched": 8.09,
+        "reach": 12
       }
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-29T00:31:48.651Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724516871612976402",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724516871612976402?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Harvard was already teaching students before calculus even existed 🎓 Your hardes",
       "metrics": {
         "reactions": 0,
@@ -90,19 +160,19 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 25,
+        "views": 33,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 4.64,
-        "averageTimeWatched": 13.92,
-        "reach": 20
+        "totalTimeWatched": 5,
+        "averageTimeWatched": 10.71,
+        "reach": 28
       }
     },
     {
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-28T17:34:01.329Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724409253737417991",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724409253737417991?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "T. rex lived closer in time to you than to Stegosaurus 🦖 The dinosaur age was wa",
       "metrics": {
         "reactions": 0,
@@ -110,7 +180,7 @@
         "engagementRate": 0,
         "views": 50,
         "shares": 0,
-        "reach": 0,
+        "reach": 44,
         "totalTimeWatched": 4.98,
         "averageTimeWatched": 3.49
       }
@@ -137,7 +207,7 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-28T00:31:47.026Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724145844580060468",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724145844580060468?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam",
       "metrics": {
         "reactions": 0,
@@ -145,7 +215,7 @@
         "engagementRate": 0,
         "views": 66,
         "shares": 0,
-        "reach": 0,
+        "reach": 66,
         "totalTimeWatched": 8.43,
         "averageTimeWatched": 5.27
       }
@@ -185,7 +255,7 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-27T17:33:38.133Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724037875544673557",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724037875544673557?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Koala fingerprints look so much like human ones that they're hard to tell apart ",
       "metrics": {
         "reactions": 0,
@@ -193,7 +263,7 @@
         "engagementRate": 0,
         "views": 63,
         "shares": 0,
-        "reach": 59,
+        "reach": 63,
         "totalTimeWatched": 5.7,
         "averageTimeWatched": 3.68
       }
@@ -220,7 +290,7 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-27T00:31:46.607Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7723774797703810325",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723774797703810325?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Some bamboo can grow about 90 cm in a single day 🎋 You could almost watch it hap",
       "metrics": {
         "reactions": 0,
@@ -268,7 +338,7 @@
       "service": "tiktok",
       "channelId": "6b157dda5ead0a865d338808",
       "sentAt": "2026-12-26T17:32:45.713Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7723666753372392756",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723666753372392756?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Sharks were here before trees, and maybe before Saturn even had its rings 🦈 Spac",
       "metrics": {
         "reactions": 1,
@@ -276,7 +346,7 @@
         "engagementRate": 1.43,
         "views": 70,
         "shares": 0,
-        "reach": 68,
+        "reach": 70,
         "totalTimeWatched": 4.93,
         "averageTimeWatched": 3.26
       }
@@ -692,8 +762,8 @@
         "views": 80,
         "shares": 0,
         "reach": 80,
-        "totalTimeWatched": 3.52,
-        "averageTimeWatched": 2.18
+        "totalTimeWatched": 2.95,
+        "averageTimeWatched": 1.59
       }
     },
     {
@@ -727,8 +797,8 @@
         "views": 79,
         "shares": 0,
         "reach": 79,
-        "totalTimeWatched": 10.1,
-        "averageTimeWatched": 5.57
+        "totalTimeWatched": 7.22,
+        "averageTimeWatched": 3.97
       }
     },
     {
@@ -775,8 +845,8 @@
         "views": 83,
         "shares": 0,
         "reach": 83,
-        "totalTimeWatched": 10.47,
-        "averageTimeWatched": 5.32
+        "totalTimeWatched": 7.27,
+        "averageTimeWatched": 3.69
       }
     },
     {
@@ -1309,7 +1379,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 3
       }
     },
     {
@@ -1598,75 +1668,6 @@
         "comments": 0,
         "engagementRate": 0,
         "views": 4
-      }
-    },
-    {
-      "service": "tiktok",
-      "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-07T17:33:05.750Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716616048702786822?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe",
-      "metrics": {
-        "reactions": 3,
-        "comments": 0,
-        "engagementRate": 6.98,
-        "views": 43,
-        "shares": 0,
-        "reach": 43,
-        "totalTimeWatched": 2.05,
-        "averageTimeWatched": 1.92
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-07T17:32:54.723Z",
-      "link": "https://www.instagram.com/reel/Dgp-NXfCNPR/",
-      "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 0.81,
-        "views": 161,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 30.18,
-        "averageTimeWatched": 14.37,
-        "reach": 124
-      }
-    },
-    {
-      "service": "tiktok",
-      "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-07T00:33:56.170Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716352985764203782?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 2.86,
-        "views": 35,
-        "shares": 0,
-        "reach": 35,
-        "totalTimeWatched": 3.23,
-        "averageTimeWatched": 3.96
-      }
-    },
-    {
-      "service": "tiktok",
-      "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-06T17:31:16.899Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716244662087961874?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "text_start": "The closest black hole ever found doesn't glow, doesn't eat, and was invisible u",
-      "metrics": {
-        "reactions": 4,
-        "comments": 0,
-        "engagementRate": 5.71,
-        "views": 70,
-        "shares": 0,
-        "reach": 70,
-        "totalTimeWatched": 5.07,
-        "averageTimeWatched": 2.81
       }
     }
   ]

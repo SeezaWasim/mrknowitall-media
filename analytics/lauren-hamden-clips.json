@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-29T20:26:45+00:00",
+  "updated": "2026-12-30T20:06:45+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -56,7 +56,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 2
+        "views": 3
       }
     },
     {
@@ -129,8 +129,8 @@
         "views": 104,
         "shares": 0,
         "reach": 97,
-        "totalTimeWatched": 13.12,
-        "averageTimeWatched": 7.57
+        "totalTimeWatched": 13.08,
+        "averageTimeWatched": 7.55
       }
     },
     {
@@ -160,8 +160,8 @@
       "metrics": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 2.22,
-        "views": 90,
+        "engagementRate": 2.17,
+        "views": 92,
         "shares": 0,
         "reach": 88,
         "totalTimeWatched": 10.15,
@@ -198,9 +198,9 @@
         "engagementRate": 0.98,
         "views": 102,
         "shares": 0,
-        "reach": 98,
-        "totalTimeWatched": 18.53,
-        "averageTimeWatched": 10.49
+        "reach": 99,
+        "totalTimeWatched": 18.55,
+        "averageTimeWatched": 10.4
       }
     },
     {
@@ -235,7 +235,7 @@
         "shares": 0,
         "reach": 116,
         "totalTimeWatched": 15.4,
-        "averageTimeWatched": 6.95
+        "averageTimeWatched": 6.9
       }
     },
     {
@@ -335,7 +335,7 @@
         "shares": 0,
         "reach": 95,
         "totalTimeWatched": 10.35,
-        "averageTimeWatched": 5.8
+        "averageTimeWatched": 5.75
       }
     },
     {
@@ -387,7 +387,7 @@
         "shares": 0,
         "reach": 71,
         "totalTimeWatched": 8.73,
-        "averageTimeWatched": 6.16
+        "averageTimeWatched": 6.09
       }
     },
     {
@@ -452,7 +452,7 @@
         "shares": 0,
         "reach": 87,
         "totalTimeWatched": 13.22,
-        "averageTimeWatched": 7.08
+        "averageTimeWatched": 7.02
       }
     },
     {
@@ -582,8 +582,8 @@
         "views": 209,
         "shares": 0,
         "reach": 187,
-        "totalTimeWatched": 33.82,
-        "averageTimeWatched": 9.18
+        "totalTimeWatched": 33.9,
+        "averageTimeWatched": 9.16
       }
     },
     {
@@ -627,11 +627,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 98,
+        "views": 99,
         "shares": 0,
         "reach": 91,
-        "totalTimeWatched": 12.67,
-        "averageTimeWatched": 7.68
+        "totalTimeWatched": 12.68,
+        "averageTimeWatched": 7.61
       }
     },
     {
@@ -763,7 +763,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 96,
+        "views": 97,
         "shares": 0,
         "reach": 82,
         "totalTimeWatched": 10.57,
@@ -859,11 +859,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 102,
+        "views": 103,
         "shares": 0,
         "reach": 85,
         "totalTimeWatched": 15.88,
-        "averageTimeWatched": 8.66
+        "averageTimeWatched": 8.59
       }
     },
     {

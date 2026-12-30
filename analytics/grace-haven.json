@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-29T20:26:47+00:00",
+  "updated": "2026-12-30T20:06:48+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -20,6 +20,56 @@
   ],
   "scheduled_posts": 15,
   "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-30T01:10:09.895Z",
+      "link": "https://www.instagram.com/p/Dhjb91VHVIW/",
+      "text_start": "Faith for the Next Step ✨\nSage Printed Cover Journal\n\nMade to order, from $21.99",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 8,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-30T01:05:25.874Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724896405667532045",
+      "text_start": "Faith for the Next Step ✨\nSage Printed Cover Journal\n\nMade to order, from $21.99",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 7.69,
+        "views": 13,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.23,
+        "averageTimeWatched": 1.17
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-30T01:03:39.401Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122123496771543429",
+      "text_start": "Faith for the Next Step ✨\nSage Printed Cover Journal\n\nMade to order, from $21.99",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
@@ -47,11 +97,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 5,
+        "views": 12,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0.13,
-        "averageTimeWatched": 1.66
+        "reach": 10,
+        "totalTimeWatched": 0.22,
+        "averageTimeWatched": 1.07
       }
     },
     {
@@ -79,12 +129,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 50,
-        "views": 7,
+        "engagementRate": 33.33,
+        "views": 8,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 2
+        "reach": 3
       }
     },
     {
@@ -97,11 +147,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 19,
+        "views": 21,
         "shares": 0,
-        "reach": 2,
-        "totalTimeWatched": 0.27,
-        "averageTimeWatched": 0.83
+        "reach": 17,
+        "totalTimeWatched": 0.35,
+        "averageTimeWatched": 0.96
       }
     },
     {
@@ -149,7 +199,7 @@
         "engagementRate": 0,
         "views": 42,
         "shares": 0,
-        "reach": 38,
+        "reach": 40,
         "totalTimeWatched": 0.85,
         "averageTimeWatched": 1.11
       }
@@ -429,12 +479,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 33.33,
-        "views": 7,
+        "engagementRate": 25,
+        "views": 8,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 3
+        "reach": 4
       }
     },
     {
@@ -479,12 +529,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 33.33,
-        "views": 11,
+        "engagementRate": 25,
+        "views": 12,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 3
+        "reach": 4
       }
     },
     {
@@ -779,7 +829,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 20,
+        "views": 21,
         "shares": 0,
         "reach": 19,
         "totalTimeWatched": 0.3,
