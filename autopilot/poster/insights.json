@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-30T10:52:06.684165+00:00",
+  "updated": "2026-12-30T21:29:39.307139+00:00",
   "posts": [
+    {
+      "pack": "20261222-00-coke-older-than-eiffel-tower",
+      "service": "instagram",
+      "sentAt": "2026-12-30T17:47:12.336Z",
+      "link": "https://www.instagram.com/reel/DhlNfSIumZU/",
+      "metrics": {},
+      "text_start": "People were drinking Coca-Cola before the Eiffel Tower even existed \ud83e\udd64 One starte"
+    },
+    {
+      "pack": "20261222-00-coke-older-than-eiffel-tower",
+      "service": "tiktok",
+      "sentAt": "2026-12-30T17:34:57.625Z",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7725151646472244500?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 100,
+        "views": 1,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "People were drinking Coca-Cola before the Eiffel Tower even existed \ud83e\udd64 One starte"
+    },
     {
       "pack": "20261220-03-lighter-older-than-match",
       "service": "instagram",
@@ -10,12 +35,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 30,
+        "views": 37,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 3.81,
-        "averageTimeWatched": 8.17,
-        "reach": 29
+        "totalTimeWatched": 4.21,
+        "averageTimeWatched": 7.44,
+        "reach": 35
       },
       "text_start": "The lighter was invented a few years before the match \ud83d\udd25 Sounds backwards, but it"
     },
@@ -23,16 +48,16 @@
       "pack": "20261220-03-lighter-older-than-match",
       "service": "tiktok",
       "sentAt": "2026-12-30T00:32:24.493Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724888251944668422",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724888251944668422?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 1.43,
+        "views": 70,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 5.78,
+        "averageTimeWatched": 3.18
       },
       "text_start": "The lighter was invented a few years before the match \ud83d\udd25 Sounds backwards, but it"
     },
@@ -58,16 +83,16 @@
       "pack": "20261220-02-fax-older-than-telephone",
       "service": "tiktok",
       "sentAt": "2026-12-29T17:34:43.960Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724780515445804308",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724780515445804308?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 1.52,
+        "views": 66,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 5.37,
+        "averageTimeWatched": 3.43
       },
       "text_start": "The fax machine was invented more than thirty years before the telephone \ud83d\udce0 Histo"
     },
@@ -93,7 +118,7 @@
       "pack": "20261220-01-harvard-older-than-calculus",
       "service": "tiktok",
       "sentAt": "2026-12-29T00:31:48.651Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724516871612976402",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724516871612976402?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -128,14 +153,14 @@
       "pack": "20261220-00-trex-closer-to-us",
       "service": "tiktok",
       "sentAt": "2026-12-28T17:34:01.329Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724409253737417991",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724409253737417991?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 50,
         "shares": 0,
-        "reach": 0,
+        "reach": 44,
         "totalTimeWatched": 4.98,
         "averageTimeWatched": 3.49
       },
@@ -176,14 +201,14 @@
       "pack": "20261216-15z-pringles-inventor-buried-in-can",
       "service": "tiktok",
       "sentAt": "2026-12-28T00:31:47.026Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724145844580060468",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724145844580060468?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 66,
         "shares": 0,
-        "reach": 0,
+        "reach": 66,
         "totalTimeWatched": 8.43,
         "averageTimeWatched": 5.27
       },
@@ -211,14 +236,14 @@
       "pack": "20261216-15-koala-fingerprints",
       "service": "tiktok",
       "sentAt": "2026-12-27T17:33:38.133Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7724037875544673557",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7724037875544673557?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 63,
         "shares": 0,
-        "reach": 59,
+        "reach": 63,
         "totalTimeWatched": 5.7,
         "averageTimeWatched": 3.68
       },
@@ -259,7 +284,7 @@
       "pack": "20261216-14-bamboo-grows-fast",
       "service": "tiktok",
       "sentAt": "2026-12-27T00:31:46.607Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7723774797703810325",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723774797703810325?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -276,14 +301,14 @@
       "pack": "20261216-13z-sharks-older-than-saturns-rings",
       "service": "tiktok",
       "sentAt": "2026-12-26T17:32:45.713Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7723666753372392756",
+      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7723666753372392756?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "metrics": {
         "reactions": 1,
         "comments": 0,
         "engagementRate": 1.43,
         "views": 70,
         "shares": 0,
-        "reach": 68,
+        "reach": 70,
         "totalTimeWatched": 4.93,
         "averageTimeWatched": 3.26
       },
@@ -717,8 +742,8 @@
         "views": 80,
         "shares": 0,
         "reach": 80,
-        "totalTimeWatched": 3.52,
-        "averageTimeWatched": 2.18
+        "totalTimeWatched": 2.95,
+        "averageTimeWatched": 1.59
       },
       "text_start": "A newborn baby has around 300 bones, but an adult has only 206 \ud83d\udc76 So where do the"
     },
@@ -752,8 +777,8 @@
         "views": 79,
         "shares": 0,
         "reach": 79,
-        "totalTimeWatched": 10.1,
-        "averageTimeWatched": 5.57
+        "totalTimeWatched": 7.22,
+        "averageTimeWatched": 3.97
       },
       "text_start": "A board with just 64 squares beats the entire universe \u265f\ufe0f The numbers are wild. "
     },
@@ -800,8 +825,8 @@
         "views": 83,
         "shares": 0,
         "reach": 83,
-        "totalTimeWatched": 10.47,
-        "averageTimeWatched": 5.32
+        "totalTimeWatched": 7.27,
+        "averageTimeWatched": 3.69
       },
       "text_start": "The closest full moon since 2018 is almost here \ud83c\udf15 Look up on December 23. \ud83d\udcac Will"
     },
@@ -1317,7 +1342,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 3
       },
       "text_start": "Bananas are officially berries, and strawberries are not \ud83c\udf53 Science just ruined f"
     },
@@ -1625,40 +1650,6 @@
         "averageTimeWatched": 2.35
       },
       "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you"
-    },
-    {
-      "pack": "20261205-00-ship-of-theseus",
-      "service": "tiktok",
-      "sentAt": "2026-12-07T17:33:05.750Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716616048702786822?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metrics": {
-        "reactions": 3,
-        "comments": 0,
-        "engagementRate": 6.98,
-        "views": 43,
-        "shares": 0,
-        "reach": 43,
-        "totalTimeWatched": 2.05,
-        "averageTimeWatched": 1.92
-      },
-      "text_start": "Replace every plank of a ship, one by one. Is it still the same ship? Philosophe"
-    },
-    {
-      "pack": "20261203-02-trees-vs-stars",
-      "service": "tiktok",
-      "sentAt": "2026-12-07T00:33:56.170Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716352985764203782?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 2.86,
-        "views": 35,
-        "shares": 0,
-        "reach": 35,
-        "totalTimeWatched": 3.23,
-        "averageTimeWatched": 3.96
-      },
-      "text_start": "Our galaxy has up to 400 billion stars. Earth has about 3 trillion trees. The ma"
     }
   ]
 }
