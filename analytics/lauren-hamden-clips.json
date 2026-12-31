@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-30T20:06:45+00:00",
+  "updated": "2026-12-31T20:11:53+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -312,13 +312,13 @@
       "metrics": {
         "reactions": 10,
         "comments": 0,
-        "engagementRate": 8.06,
-        "views": 133,
+        "engagementRate": 8,
+        "views": 134,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 18.73,
-        "averageTimeWatched": 8.71,
-        "reach": 124
+        "totalTimeWatched": 18.82,
+        "averageTimeWatched": 8.69,
+        "reach": 125
       }
     },
     {
@@ -579,11 +579,11 @@
         "reactions": 1,
         "comments": 0,
         "engagementRate": 0.48,
-        "views": 209,
+        "views": 210,
         "shares": 0,
         "reach": 187,
         "totalTimeWatched": 33.9,
-        "averageTimeWatched": 9.16
+        "averageTimeWatched": 9.12
       }
     },
     {
@@ -630,8 +630,8 @@
         "views": 99,
         "shares": 0,
         "reach": 91,
-        "totalTimeWatched": 12.68,
-        "averageTimeWatched": 7.61
+        "totalTimeWatched": 12.72,
+        "averageTimeWatched": 7.48
       }
     },
     {
@@ -859,11 +859,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 103,
+        "views": 104,
         "shares": 0,
         "reach": 85,
         "totalTimeWatched": 15.88,
-        "averageTimeWatched": 8.59
+        "averageTimeWatched": 8.51
       }
     },
     {

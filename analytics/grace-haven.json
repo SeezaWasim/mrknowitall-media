@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-30T20:06:48+00:00",
+  "updated": "2026-12-31T20:11:56+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -18,8 +18,108 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 15,
+  "scheduled_posts": 12,
   "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-31T18:19:08.171Z",
+      "link": "https://www.instagram.com/p/Dhn2Fhdm106/",
+      "text_start": "Just in for New Year ✨\n\n• Abide in Me (from $21.99)\n• Begin Again with Grace (fr",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-31T18:08:45.635Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7725531421103721742",
+      "text_start": "Just in for New Year ✨\n\n• Abide in Me (from $21.99)\n• Begin Again with Grace (fr",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-31T18:07:06.129Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122123997567543429",
+      "text_start": "Just in for New Year ✨\n\n• Abide in Me (from $21.99)\n• Begin Again with Grace (fr",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2026-12-31T01:09:58.525Z",
+      "link": "https://www.instagram.com/p/DhmAwBkm3DN/",
+      "text_start": "Courage with Grace ✨\nSage Mist Tough Phone Case\n\nMade to order, from $32.99. A t",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2026-12-31T01:05:32.776Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7725267476312886541",
+      "text_start": "Courage with Grace ✨\nSage Mist Tough Phone Case\n\nMade to order, from $32.99. A t",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 7,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.13,
+        "averageTimeWatched": 1.24
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2026-12-31T01:03:48.486Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122123805549543429",
+      "text_start": "Courage with Grace ✨\nSage Mist Tough Phone Case\n\nMade to order, from $32.99. A t",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
@@ -41,17 +141,17 @@
       "service": "tiktok",
       "channelId": "6b15abf45ead0a865d36571d",
       "sentAt": "2026-12-30T01:05:25.874Z",
-      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724896405667532045",
-      "text_start": "Faith for the Next Step ✨\nSage Printed Cover Journal\n\nMade to order, from $21.99",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7724896405667532045?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Faith for the Next Step ✨ Sage Printed Cover Journal Made to order, from $21.99.",
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 7.69,
-        "views": 13,
+        "engagementRate": 7.14,
+        "views": 14,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.23,
-        "averageTimeWatched": 1.17
+        "totalTimeWatched": 0.25,
+        "averageTimeWatched": 1.16
       }
     },
     {
@@ -91,8 +191,8 @@
       "service": "tiktok",
       "channelId": "6b15abf45ead0a865d36571d",
       "sentAt": "2026-12-29T01:04:22.572Z",
-      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724525247768104223",
-      "text_start": "Thus Far ✨\nEbenezer Answered-Prayer Journal\n\nMade to order, from $24.99. A thoug",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7724525247768104223?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Thus Far ✨ Ebenezer Answered-Prayer Journal Made to order, from $24.99. A though",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -141,8 +241,8 @@
       "service": "tiktok",
       "channelId": "6b15abf45ead0a865d36571d",
       "sentAt": "2026-12-28T18:08:13.586Z",
-      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724417831386860814",
-      "text_start": "Just in for New Year ✨\n\n• Thus Far (from $24.99)\n• Made New (from $24.99)\n• Stil",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7724417831386860814?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Just in for New Year ✨ • Thus Far (from $24.99) • Made New (from $24.99) • Still",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -164,8 +264,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 1,
+        "reach": 1,
         "shares": 0,
         "clicks": 0
       }
@@ -191,8 +291,8 @@
       "service": "tiktok",
       "channelId": "6b15abf45ead0a865d36571d",
       "sentAt": "2026-12-28T01:04:02.790Z",
-      "link": "https://tiktok.com/@the.grace.haven.gi/video/7724154099972738334",
-      "text_start": "Rooted in Grace ✨\nCushion Cover\n\nMade to order, from $29.99. A thoughtful gift f",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7724154099972738334?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Rooted in Grace ✨ Cushion Cover Made to order, from $29.99. A thoughtful gift fo",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -241,8 +341,8 @@
       "service": "tiktok",
       "channelId": "6b15abf45ead0a865d36571d",
       "sentAt": "2026-12-27T01:03:54.493Z",
-      "link": "https://tiktok.com/@the.grace.haven.gi/video/7723782940173389070",
-      "text_start": "A Cord of Three Strands ✨\nChristian Couple Mug\n\nMade to order, from $16.99. A th",
+      "link": "https://www.tiktok.com/@the.grace.haven.gi/video/7723782940173389070?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "A Cord of Three Strands ✨ Christian Couple Mug Made to order, from $16.99. A tho",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -550,8 +650,8 @@
         "views": 46,
         "shares": 0,
         "reach": 44,
-        "totalTimeWatched": 1.75,
-        "averageTimeWatched": 2.24
+        "totalTimeWatched": 1.7,
+        "averageTimeWatched": 2.17
       }
     },
     {
@@ -1012,7 +1112,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 14,
+        "views": 15,
         "shares": 0,
         "reach": 11,
         "totalTimeWatched": 0.38,
@@ -1212,8 +1312,8 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 2.22,
-        "views": 45,
+        "engagementRate": 2.17,
+        "views": 46,
         "shares": 0,
         "reach": 45,
         "totalTimeWatched": 1.37,

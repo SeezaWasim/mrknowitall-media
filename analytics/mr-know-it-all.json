@@ -1,6 +1,6 @@
 {
   "account": "mr-know-it-all",
-  "updated": "2026-12-30T20:06:47+00:00",
+  "updated": "2026-12-31T20:11:54+00:00",
   "channels": [
     {
       "id": "6b157dda5ead0a865d338808",
@@ -18,15 +18,85 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 16,
+  "scheduled_posts": 15,
   "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-31T17:37:54.044Z",
+      "link": "https://www.instagram.com/reel/Dhnxz2HIda1/",
+      "text_start": "The can was invented almost fifty years before the can opener 🥫 So how did peopl",
+      "metrics": {}
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-31T17:34:35.971Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7725522669088640277",
+      "text_start": "The can was invented almost fifty years before the can opener 🥫 So how did peopl",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "channelId": "6b101aa88541f09ecb1c5bb5",
+      "sentAt": "2026-12-31T00:33:20.668Z",
+      "link": "https://www.instagram.com/reel/Dhl8qGsBjed/",
+      "text_start": "Disney was making cartoons before anyone could buy a loaf of sliced bread 🍞 So w",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.24,
+        "averageTimeWatched": 14.3,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b157dda5ead0a865d338808",
+      "sentAt": "2026-12-31T00:32:19.431Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7725259274603089172",
+      "text_start": "Disney was making cartoons before anyone could buy a loaf of sliced bread 🍞 So w",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 72,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 6.42,
+        "averageTimeWatched": 3.5
+      }
+    },
     {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
       "sentAt": "2026-12-30T17:47:12.336Z",
       "link": "https://www.instagram.com/reel/DhlNfSIumZU/",
       "text_start": "People were drinking Coca-Cola before the Eiffel Tower even existed 🥤 One starte",
-      "metrics": {}
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 78,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 7.04,
+        "averageTimeWatched": 5.95,
+        "reach": 71
+      }
     },
     {
       "service": "tiktok",
@@ -37,12 +107,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 100,
-        "views": 1,
+        "engagementRate": 1.49,
+        "views": 67,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 5.33,
+        "averageTimeWatched": 3.12
       }
     },
     {
@@ -55,12 +125,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 37,
+        "views": 40,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 4.21,
-        "averageTimeWatched": 7.44,
-        "reach": 35
+        "totalTimeWatched": 4.42,
+        "averageTimeWatched": 7.17,
+        "reach": 39
       }
     },
     {
@@ -110,7 +180,7 @@
         "engagementRate": 1.52,
         "views": 66,
         "shares": 0,
-        "reach": 0,
+        "reach": 62,
         "totalTimeWatched": 5.37,
         "averageTimeWatched": 3.43
       }
@@ -145,7 +215,7 @@
         "engagementRate": 0,
         "views": 67,
         "shares": 0,
-        "reach": 0,
+        "reach": 67,
         "totalTimeWatched": 6.65,
         "averageTimeWatched": 3.74
       }
@@ -180,7 +250,7 @@
         "engagementRate": 0,
         "views": 50,
         "shares": 0,
-        "reach": 44,
+        "reach": 50,
         "totalTimeWatched": 4.98,
         "averageTimeWatched": 3.49
       }
@@ -714,8 +784,8 @@
         "views": 39,
         "shares": 0,
         "reach": 39,
-        "totalTimeWatched": 4.62,
-        "averageTimeWatched": 5.04
+        "totalTimeWatched": 3.18,
+        "averageTimeWatched": 3.47
       }
     },
     {
@@ -1575,23 +1645,6 @@
       }
     },
     {
-      "service": "tiktok",
-      "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-08T17:33:48.882Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716987297803062549?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "text_start": "Mercury is the closest planet to the Sun, but one of the hardest places to reach",
-      "metrics": {
-        "reactions": 4,
-        "comments": 0,
-        "engagementRate": 3.2,
-        "views": 125,
-        "shares": 0,
-        "reach": 125,
-        "totalTimeWatched": 15.1,
-        "averageTimeWatched": 4.92
-      }
-    },
-    {
       "service": "instagram",
       "channelId": "6b101aa88541f09ecb1c5bb5",
       "sentAt": "2026-12-08T17:33:33.455Z",
@@ -1620,54 +1673,6 @@
         "comments": 0,
         "engagementRate": 0,
         "views": 0
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b101aa88541f09ecb1c5bb5",
-      "sentAt": "2026-12-08T00:31:44.383Z",
-      "link": "https://www.instagram.com/reel/DgquKk4o-pN/",
-      "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 69,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 5.4,
-        "averageTimeWatched": 4.76,
-        "reach": 67
-      }
-    },
-    {
-      "service": "tiktok",
-      "channelId": "6b157dda5ead0a865d338808",
-      "sentAt": "2026-12-08T00:31:26.675Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716724020804193557?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 1.14,
-        "views": 88,
-        "shares": 0,
-        "reach": 88,
-        "totalTimeWatched": 5.52,
-        "averageTimeWatched": 2.35
-      }
-    },
-    {
-      "service": "youtube",
-      "channelId": "6b101bce8541f09ecb1c6993",
-      "sentAt": "2026-12-08T00:30:28.641Z",
-      "link": "https://www.youtube.com/shorts/BPE1-fdCunw",
-      "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 4
       }
     }
   ]
