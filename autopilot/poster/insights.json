@@ -1,12 +1,57 @@
 {
-  "updated": "2026-12-30T21:29:39.307139+00:00",
+  "updated": "2026-12-31T11:07:04.200853+00:00",
   "posts": [
+    {
+      "pack": "20261222-01-disney-older-than-sliced-bread",
+      "service": "instagram",
+      "sentAt": "2026-12-31T00:33:20.668Z",
+      "link": "https://www.instagram.com/reel/Dhl8qGsBjed/",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 5,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.24,
+        "averageTimeWatched": 14.3,
+        "reach": 1
+      },
+      "text_start": "Disney was making cartoons before anyone could buy a loaf of sliced bread \ud83c\udf5e So w"
+    },
+    {
+      "pack": "20261222-01-disney-older-than-sliced-bread",
+      "service": "tiktok",
+      "sentAt": "2026-12-31T00:32:19.431Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7725259274603089172",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "Disney was making cartoons before anyone could buy a loaf of sliced bread \ud83c\udf5e So w"
+    },
     {
       "pack": "20261222-00-coke-older-than-eiffel-tower",
       "service": "instagram",
       "sentAt": "2026-12-30T17:47:12.336Z",
       "link": "https://www.instagram.com/reel/DhlNfSIumZU/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 38,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 3.28,
+        "averageTimeWatched": 5.63,
+        "reach": 35
+      },
       "text_start": "People were drinking Coca-Cola before the Eiffel Tower even existed \ud83e\udd64 One starte"
     },
     {
@@ -35,12 +80,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 37,
+        "views": 40,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 4.21,
-        "averageTimeWatched": 7.44,
-        "reach": 35
+        "totalTimeWatched": 4.42,
+        "averageTimeWatched": 7.17,
+        "reach": 39
       },
       "text_start": "The lighter was invented a few years before the match \ud83d\udd25 Sounds backwards, but it"
     },
@@ -1618,36 +1663,6 @@
         "totalTimeWatched": 5.4,
         "averageTimeWatched": 4.76,
         "reach": 67
-      },
-      "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you"
-    },
-    {
-      "pack": "20261205-01-one-percent-better",
-      "service": "youtube",
-      "sentAt": "2026-12-08T00:30:28.641Z",
-      "link": "https://www.youtube.com/shorts/BPE1-fdCunw",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 4
-      },
-      "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you"
-    },
-    {
-      "pack": "20261205-01-one-percent-better",
-      "service": "tiktok",
-      "sentAt": "2026-12-08T00:31:26.675Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7716724020804193557?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 1.14,
-        "views": 88,
-        "shares": 0,
-        "reach": 88,
-        "totalTimeWatched": 5.52,
-        "averageTimeWatched": 2.35
       },
       "text_start": "Getting 1% better every day doesn't make you 365% better in a year. It makes you"
     }

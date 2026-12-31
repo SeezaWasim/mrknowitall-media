@@ -469,7 +469,8 @@
         "youtube": "6b2e4b8e3b7750b7ea836c8a",
         "instagram": "6b2e4b8e6a8dfd2bf7bc0ec9"
       },
-      "layout": "full"
+      "layout": "full",
+      "cleaned": true
     },
     {
       "slot": "2026-12-29T17:30:00.000Z",
@@ -583,6 +584,28 @@
         "instagram": "6b34e6266fcef7f14ceb0888"
       },
       "layout": "split"
+    },
+    {
+      "slot": "2027-01-03T17:30:00.000Z",
+      "pack": "20261226-01-turtles-older-than-flowers",
+      "repo_path": "v/20261226-01-turtles-older-than-flowers.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261226-01-turtles-older-than-flowers.mp4",
+      "post_ids": {
+        "tiktok": "6b36396c0ddb17bb3e6125eb",
+        "instagram": "6b36396d6fcef7f14c7dcd25"
+      },
+      "layout": "split"
+    },
+    {
+      "slot": "2027-01-04T00:30:00.000Z",
+      "pack": "20261226-02-lego-older-than-golden-gate-bridge",
+      "repo_path": "v/20261226-02-lego-older-than-golden-gate-bridge.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261226-02-lego-older-than-golden-gate-bridge.mp4",
+      "post_ids": {
+        "tiktok": "6b363b360ddb17bb3e6208f2",
+        "instagram": "6b363b375871fb99d5d1cbc1"
+      },
+      "layout": "split"
     }
   ],
   "tries": {
@@ -590,5 +613,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-30T21:29:39.308823+00:00"
+  "last_sync": "2026-12-31T11:07:04.202166+00:00"
 }
