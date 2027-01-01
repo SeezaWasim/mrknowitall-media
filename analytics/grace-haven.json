@@ -1,6 +1,6 @@
 {
   "account": "grace-haven",
-  "updated": "2026-12-31T20:11:56+00:00",
+  "updated": "2027-01-01T20:27:46+00:00",
   "channels": [
     {
       "id": "6b15ac655ead0a865d366275",
@@ -18,8 +18,58 @@
       "service": "instagram"
     }
   ],
-  "scheduled_posts": 12,
+  "scheduled_posts": 15,
   "posts": [
+    {
+      "service": "instagram",
+      "channelId": "6b15ab905ead0a865d364d32",
+      "sentAt": "2027-01-01T01:08:34.256Z",
+      "link": "https://www.instagram.com/p/DholVZikY-z/",
+      "text_start": "Trust the Unseen ✨\nTough Phone Case\n\nMade to order, from $24.99. A thoughtful gi",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 100,
+        "views": 2,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "channelId": "6b15abf45ead0a865d36571d",
+      "sentAt": "2027-01-01T01:05:33.480Z",
+      "link": "https://tiktok.com/@the.grace.haven.gi/video/7725638646706998542",
+      "text_start": "Trust the Unseen ✨\nTough Phone Case\n\nMade to order, from $24.99. A thoughtful gi",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 2,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.02,
+        "averageTimeWatched": 0.88
+      }
+    },
+    {
+      "service": "facebook",
+      "channelId": "6b15ac655ead0a865d366275",
+      "sentAt": "2027-01-01T01:03:53.190Z",
+      "link": "https://www.facebook.com/122117057739543429/posts/122124062571543429",
+      "text_start": "Trust the Unseen ✨\nTough Phone Case\n\nMade to order, from $24.99. A thoughtful gi",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 1,
+        "reach": 1,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
     {
       "service": "instagram",
       "channelId": "6b15ab905ead0a865d364d32",
@@ -30,11 +80,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 3,
         "shares": 0,
         "saves": 0,
         "follows": 0,
-        "reach": 0
+        "reach": 1
       }
     },
     {
@@ -44,14 +94,14 @@
       "link": "https://tiktok.com/@the.grace.haven.gi/video/7725531421103721742",
       "text_start": "Just in for New Year ✨\n\n• Abide in Me (from $21.99)\n• Begin Again with Grace (fr",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 8.33,
+        "views": 12,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 0.27,
+        "averageTimeWatched": 1.25
       }
     },
     {
@@ -97,11 +147,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 7,
+        "views": 18,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.13,
-        "averageTimeWatched": 1.24
+        "totalTimeWatched": 0.32,
+        "averageTimeWatched": 1.1
       }
     },
     {
@@ -149,7 +199,7 @@
         "engagementRate": 7.14,
         "views": 14,
         "shares": 0,
-        "reach": 0,
+        "reach": 14,
         "totalTimeWatched": 0.25,
         "averageTimeWatched": 1.16
       }
@@ -601,7 +651,7 @@
         "shares": 0,
         "reach": 5,
         "totalTimeWatched": 0.18,
-        "averageTimeWatched": 1.88
+        "averageTimeWatched": 1.83
       }
     },
     {
@@ -932,7 +982,7 @@
         "views": 21,
         "shares": 0,
         "reach": 19,
-        "totalTimeWatched": 0.3,
+        "totalTimeWatched": 0.32,
         "averageTimeWatched": 0.9
       }
     },
@@ -1315,9 +1365,9 @@
         "engagementRate": 2.17,
         "views": 46,
         "shares": 0,
-        "reach": 45,
+        "reach": 46,
         "totalTimeWatched": 1.37,
-        "averageTimeWatched": 0.94
+        "averageTimeWatched": 0.93
       }
     },
     {
@@ -1334,24 +1384,6 @@
         "reach": 20,
         "shares": 0,
         "clicks": 0
-      }
-    },
-    {
-      "service": "instagram",
-      "channelId": "6b15ab905ead0a865d364d32",
-      "sentAt": "2026-12-02T18:33:32.000Z",
-      "link": "https://www.instagram.com/reel/DgdNOU5qcmq/",
-      "text_start": "“For the science teacher\n\nTwo illustrated flasks, a green printed wrap and a lit",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 8.33,
-        "views": 12,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 0.49,
-        "averageTimeWatched": 2.11,
-        "reach": 12
       }
     },
     {

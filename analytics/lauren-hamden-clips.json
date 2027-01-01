@@ -1,6 +1,6 @@
 {
   "account": "lauren-hamden-clips",
-  "updated": "2026-12-31T20:11:53+00:00",
+  "updated": "2027-01-01T20:27:44+00:00",
   "channels": [
     {
       "id": "6b1304598541f09ecb47434e",
@@ -163,9 +163,9 @@
         "engagementRate": 2.17,
         "views": 92,
         "shares": 0,
-        "reach": 88,
-        "totalTimeWatched": 10.15,
-        "averageTimeWatched": 6.34
+        "reach": 89,
+        "totalTimeWatched": 10.25,
+        "averageTimeWatched": 6.28
       }
     },
     {
@@ -212,13 +212,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.83,
-        "views": 139,
+        "engagementRate": 0.82,
+        "views": 140,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 14.66,
-        "averageTimeWatched": 7.21,
-        "reach": 121
+        "totalTimeWatched": 14.68,
+        "averageTimeWatched": 7.16,
+        "reach": 122
       }
     },
     {
@@ -578,12 +578,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.48,
-        "views": 210,
+        "engagementRate": 0.47,
+        "views": 212,
         "shares": 0,
         "reach": 187,
-        "totalTimeWatched": 33.9,
-        "averageTimeWatched": 9.12
+        "totalTimeWatched": 33.93,
+        "averageTimeWatched": 9.09
       }
     },
     {
@@ -631,7 +631,7 @@
         "shares": 0,
         "reach": 91,
         "totalTimeWatched": 12.72,
-        "averageTimeWatched": 7.48
+        "averageTimeWatched": 7.41
       }
     },
     {
@@ -766,8 +766,8 @@
         "views": 97,
         "shares": 0,
         "reach": 82,
-        "totalTimeWatched": 10.57,
-        "averageTimeWatched": 6.22
+        "totalTimeWatched": 10.6,
+        "averageTimeWatched": 6.17
       }
     },
     {
@@ -862,8 +862,8 @@
         "views": 104,
         "shares": 0,
         "reach": 85,
-        "totalTimeWatched": 15.88,
-        "averageTimeWatched": 8.51
+        "totalTimeWatched": 15.95,
+        "averageTimeWatched": 8.47
       }
     },
     {
