@@ -1,29 +1,19 @@
 {
-  "updated": "2027-01-01T11:14:15.382784+00:00",
+  "updated": "2027-01-01T21:45:12.273429+00:00",
   "posts": [
     {
-      "pack": "20261222-02z-quadrantids-meteor-shower-jan-3",
+      "pack": "20261222-03-horseshoe-crabs-older-than-dinosaurs",
       "service": "instagram",
-      "sentAt": "2027-01-01T00:32:48.850Z",
-      "link": "https://www.instagram.com/reel/DhohXhntgpW/",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 76,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 6.87,
-        "averageTimeWatched": 6.55,
-        "reach": 62
-      },
-      "text_start": "The Quadrantids peak on the night of January 3 into 4, and the strong part only "
+      "sentAt": "2027-01-01T17:36:45.740Z",
+      "link": "https://www.instagram.com/reel/DhqWO2NzbhP/",
+      "metrics": {},
+      "text_start": "Horseshoe crabs were here about 200 million years before the first dinosaurs, an"
     },
     {
-      "pack": "20261222-02z-quadrantids-meteor-shower-jan-3",
+      "pack": "20261222-03-horseshoe-crabs-older-than-dinosaurs",
       "service": "tiktok",
-      "sentAt": "2027-01-01T00:31:57.511Z",
-      "link": "https://tiktok.com/@mr.knowitall_45/video/7725630289136880916",
+      "sentAt": "2027-01-01T17:33:53.849Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7725893589657455873",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -33,6 +23,41 @@
         "reach": 0,
         "totalTimeWatched": 0,
         "averageTimeWatched": 0
+      },
+      "text_start": "Horseshoe crabs were here about 200 million years before the first dinosaurs, an"
+    },
+    {
+      "pack": "20261222-02z-quadrantids-meteor-shower-jan-3",
+      "service": "instagram",
+      "sentAt": "2027-01-01T00:32:48.850Z",
+      "link": "https://www.instagram.com/reel/DhohXhntgpW/",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 107,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 9.65,
+        "averageTimeWatched": 6.16,
+        "reach": 92
+      },
+      "text_start": "The Quadrantids peak on the night of January 3 into 4, and the strong part only "
+    },
+    {
+      "pack": "20261222-02z-quadrantids-meteor-shower-jan-3",
+      "service": "tiktok",
+      "sentAt": "2027-01-01T00:31:57.511Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7725630289136880916",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 3.23,
+        "views": 62,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 7.88,
+        "averageTimeWatched": 4.55
       },
       "text_start": "The Quadrantids peak on the night of January 3 into 4, and the strong part only "
     },
@@ -44,13 +69,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.98,
+        "engagementRate": 0.97,
         "views": 114,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 9.19,
+        "totalTimeWatched": 9.27,
         "averageTimeWatched": 5.3,
-        "reach": 102
+        "reach": 103
       },
       "text_start": "The can was invented almost fifty years before the can opener \ud83e\udd6b So how did peopl"
     },
@@ -63,11 +88,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 67,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 4.92,
+        "averageTimeWatched": 3.02
       },
       "text_start": "The can was invented almost fifty years before the can opener \ud83e\udd6b So how did peopl"
     },
@@ -101,8 +126,8 @@
         "views": 72,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 6.42,
-        "averageTimeWatched": 3.5
+        "totalTimeWatched": 6.5,
+        "averageTimeWatched": 3.52
       },
       "text_start": "Disney was making cartoons before anyone could buy a loaf of sliced bread \ud83c\udf5e So w"
     },
@@ -135,9 +160,9 @@
         "engagementRate": 1.49,
         "views": 67,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 5.33,
-        "averageTimeWatched": 3.12
+        "reach": 64,
+        "totalTimeWatched": 5.37,
+        "averageTimeWatched": 3.1
       },
       "text_start": "People were drinking Coca-Cola before the Eiffel Tower even existed \ud83e\udd64 One starte"
     },
@@ -170,9 +195,9 @@
         "engagementRate": 1.43,
         "views": 70,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 5.78,
-        "averageTimeWatched": 3.18
+        "reach": 70,
+        "totalTimeWatched": 5.8,
+        "averageTimeWatched": 3.17
       },
       "text_start": "The lighter was invented a few years before the match \ud83d\udd25 Sounds backwards, but it"
     },
@@ -205,7 +230,7 @@
         "engagementRate": 1.52,
         "views": 66,
         "shares": 0,
-        "reach": 62,
+        "reach": 66,
         "totalTimeWatched": 5.37,
         "averageTimeWatched": 3.43
       },
@@ -739,8 +764,8 @@
         "views": 175,
         "shares": 0,
         "reach": 175,
-        "totalTimeWatched": 23.67,
-        "averageTimeWatched": 5.62
+        "totalTimeWatched": 16.08,
+        "averageTimeWatched": 3.8
       },
       "text_start": "Sound moves more than four times faster through water than through air \ud83c\udf0a Whales "
     },
@@ -774,8 +799,8 @@
         "views": 73,
         "shares": 0,
         "reach": 73,
-        "totalTimeWatched": 6.05,
-        "averageTimeWatched": 3.6
+        "totalTimeWatched": 4.32,
+        "averageTimeWatched": 2.56
       },
       "text_start": "Sloths can hold their breath longer than dolphins \ud83e\udda5 The slowest animal is a secr"
     },
@@ -1637,36 +1662,6 @@
         "totalTimeWatched": 15.67,
         "averageTimeWatched": 7.71,
         "reach": 120
-      },
-      "text_start": "There's an animal that poops actual cubes, and scientists finally figured out ho"
-    },
-    {
-      "pack": "20261205-03-wombat-cube-poop",
-      "service": "youtube",
-      "sentAt": "2026-12-09T00:30:49.581Z",
-      "link": "https://www.youtube.com/shorts/fXoTUiYp8-U",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 2
-      },
-      "text_start": "There's an animal that poops actual cubes, and scientists finally figured out ho"
-    },
-    {
-      "pack": "20261205-03-wombat-cube-poop",
-      "service": "tiktok",
-      "sentAt": "2026-12-09T00:32:31.866Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7717095224987733300?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 36,
-        "shares": 0,
-        "reach": 36,
-        "totalTimeWatched": 2.27,
-        "averageTimeWatched": 1.66
       },
       "text_start": "There's an animal that poops actual cubes, and scientists finally figured out ho"
     }
