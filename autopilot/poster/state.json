@@ -494,7 +494,8 @@
         "youtube": "6b2f959e73b72b98a4104f2f",
         "instagram": "6b2f959e20526577bbbc7083"
       },
-      "layout": "full"
+      "layout": "full",
+      "cleaned": true
     },
     {
       "slot": "2026-12-30T17:30:00.000Z",
@@ -607,6 +608,28 @@
         "instagram": "6b363b375871fb99d5d1cbc1"
       },
       "layout": "split"
+    },
+    {
+      "slot": "2027-01-04T17:30:00.000Z",
+      "pack": "20261228-00-oreo-copied-hydrox",
+      "repo_path": "v/20261228-00-oreo-copied-hydrox.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261228-00-oreo-copied-hydrox.mp4",
+      "post_ids": {
+        "tiktok": "6b378cf97dc5efb2732e376f",
+        "instagram": "6b378cf985d68a419c28d2db"
+      },
+      "layout": "split"
+    },
+    {
+      "slot": "2027-01-05T00:30:00.000Z",
+      "pack": "20261228-01-jeans-older-than-telephone",
+      "repo_path": "v/20261228-01-jeans-older-than-telephone.mp4",
+      "url": "https://seezawasim.github.io/mrknowitall-media/v/20261228-01-jeans-older-than-telephone.mp4",
+      "post_ids": {
+        "tiktok": "6b378f5a392b2fb2d3a7c24f",
+        "instagram": "6b378f5b5871fb99d5604ad5"
+      },
+      "layout": "split"
     }
   ],
   "tries": {
@@ -614,5 +637,5 @@
     "20261203-02-trees-vs-stars": 1,
     "20261207-02-sharks-older-than-trees": 2
   },
-  "last_sync": "2026-12-31T21:28:09.519691+00:00"
+  "last_sync": "2027-01-01T11:14:15.384916+00:00"
 }

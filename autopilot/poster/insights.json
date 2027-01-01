@@ -1,12 +1,57 @@
 {
-  "updated": "2026-12-31T21:28:09.517786+00:00",
+  "updated": "2027-01-01T11:14:15.382784+00:00",
   "posts": [
+    {
+      "pack": "20261222-02z-quadrantids-meteor-shower-jan-3",
+      "service": "instagram",
+      "sentAt": "2027-01-01T00:32:48.850Z",
+      "link": "https://www.instagram.com/reel/DhohXhntgpW/",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 76,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 6.87,
+        "averageTimeWatched": 6.55,
+        "reach": 62
+      },
+      "text_start": "The Quadrantids peak on the night of January 3 into 4, and the strong part only "
+    },
+    {
+      "pack": "20261222-02z-quadrantids-meteor-shower-jan-3",
+      "service": "tiktok",
+      "sentAt": "2027-01-01T00:31:57.511Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7725630289136880916",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "The Quadrantids peak on the night of January 3 into 4, and the strong part only "
+    },
     {
       "pack": "20261222-02-cans-before-can-openers",
       "service": "instagram",
       "sentAt": "2026-12-31T17:37:54.044Z",
       "link": "https://www.instagram.com/reel/Dhnxz2HIda1/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.98,
+        "views": 114,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 9.19,
+        "averageTimeWatched": 5.3,
+        "reach": 102
+      },
       "text_start": "The can was invented almost fifty years before the can opener \ud83e\udd6b So how did peopl"
     },
     {
@@ -35,12 +80,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 5,
+        "views": 9,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 0.24,
-        "averageTimeWatched": 14.3,
-        "reach": 1
+        "totalTimeWatched": 0.4,
+        "averageTimeWatched": 4.76,
+        "reach": 6
       },
       "text_start": "Disney was making cartoons before anyone could buy a loaf of sliced bread \ud83c\udf5e So w"
     },
@@ -70,12 +115,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 78,
+        "views": 123,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 7.04,
-        "averageTimeWatched": 5.95,
-        "reach": 71
+        "totalTimeWatched": 11.38,
+        "averageTimeWatched": 6.32,
+        "reach": 106
       },
       "text_start": "People were drinking Coca-Cola before the Eiffel Tower even existed \ud83e\udd64 One starte"
     },
@@ -105,12 +150,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 40,
+        "views": 41,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 4.42,
-        "averageTimeWatched": 7.17,
-        "reach": 39
+        "totalTimeWatched": 4.44,
+        "averageTimeWatched": 6.83,
+        "reach": 40
       },
       "text_start": "The lighter was invented a few years before the match \ud83d\udd25 Sounds backwards, but it"
     },
@@ -140,12 +185,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 10,
+        "views": 11,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 0.69,
-        "averageTimeWatched": 6.88,
-        "reach": 6
+        "totalTimeWatched": 0.71,
+        "averageTimeWatched": 6.11,
+        "reach": 7
       },
       "text_start": "The fax machine was invented more than thirty years before the telephone \ud83d\udce0 Histo"
     },
@@ -174,13 +219,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 8.33,
-        "views": 19,
+        "engagementRate": 7.69,
+        "views": 20,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 1.62,
-        "averageTimeWatched": 8.09,
-        "reach": 12
+        "totalTimeWatched": 1.65,
+        "averageTimeWatched": 7.59,
+        "reach": 13
       },
       "text_start": "Harvard was already teaching students before calculus even existed \ud83c\udf93 Your hardes"
     },
@@ -210,12 +255,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 33,
+        "views": 34,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 5,
-        "averageTimeWatched": 10.71,
-        "reach": 28
+        "totalTimeWatched": 5.13,
+        "averageTimeWatched": 10.62,
+        "reach": 29
       },
       "text_start": "T. rex lived closer in time to you than to Stegosaurus \ud83e\udd96 The dinosaur age was wa"
     },
@@ -244,13 +289,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.99,
+        "engagementRate": 0.98,
         "views": 111,
         "shares": 0,
         "saves": 0,
         "totalTimeWatched": 11.33,
         "averageTimeWatched": 6.73,
-        "reach": 101
+        "reach": 102
       },
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
     },
@@ -263,7 +308,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 3
+        "views": 7
       },
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
     },
@@ -909,12 +954,12 @@
         "reactions": 5,
         "comments": 0,
         "engagementRate": 0.62,
-        "views": 893,
+        "views": 894,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 538.99,
-        "averageTimeWatched": 39.92,
-        "reach": 804
+        "totalTimeWatched": 539.13,
+        "averageTimeWatched": 39.89,
+        "reach": 805
       },
       "text_start": "Nintendo was around before Ford made a single car \ud83c\udfae And it began with playing ca"
     },
@@ -1215,12 +1260,12 @@
         "reactions": 4,
         "comments": 0,
         "engagementRate": 1.54,
-        "views": 283,
+        "views": 285,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 38.65,
-        "averageTimeWatched": 8.85,
-        "reach": 259
+        "totalTimeWatched": 38.75,
+        "averageTimeWatched": 8.84,
+        "reach": 260
       },
       "text_start": "One sugar cube of this star would weigh about a billion tons \u2b50 And the whole sta"
     },
@@ -1455,11 +1500,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 552,
+        "views": 553,
         "shares": 0,
         "saves": 0,
         "totalTimeWatched": 56.6,
-        "averageTimeWatched": 6.49,
+        "averageTimeWatched": 6.48,
         "reach": 511
       },
       "text_start": "Sharks were swimming in the ocean before the first tree ever grew \ud83e\udd88 That's not a"
@@ -1624,37 +1669,6 @@
         "averageTimeWatched": 1.66
       },
       "text_start": "There's an animal that poops actual cubes, and scientists finally figured out ho"
-    },
-    {
-      "pack": "20261205-02-bepicolombo-mercury",
-      "service": "instagram",
-      "sentAt": "2026-12-08T17:33:33.455Z",
-      "link": "https://www.instagram.com/reel/DgsjGUjKMxK/",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 118,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 12.34,
-        "averageTimeWatched": 6.67,
-        "reach": 108
-      },
-      "text_start": "Mercury is the closest planet to the Sun, but one of the hardest places to reach"
-    },
-    {
-      "pack": "20261205-02-bepicolombo-mercury",
-      "service": "youtube",
-      "sentAt": "2026-12-08T17:31:41.722Z",
-      "link": "https://www.youtube.com/shorts/KWojO24w764",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "text_start": "Mercury is the closest planet to the Sun, but one of the hardest places to reach"
     }
   ]
 }
