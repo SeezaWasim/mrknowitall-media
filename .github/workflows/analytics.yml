@@ -28,7 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -q requests yt-dlp
+      - run: pip install -q requests "yt-dlp[default,curl-cffi]"
       - name: Collect analytics
         env:
           COZY_BUFFER_API_KEY: ${{ secrets.COZY_BUFFER_API_KEY }}
