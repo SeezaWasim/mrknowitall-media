@@ -1,12 +1,57 @@
 {
-  "updated": "2027-01-01T21:45:12.273429+00:00",
+  "updated": "2027-01-02T10:32:45.838564+00:00",
   "posts": [
+    {
+      "pack": "20261222-04-tiffany-older-than-italy",
+      "service": "instagram",
+      "sentAt": "2027-01-02T00:33:25.820Z",
+      "link": "https://www.instagram.com/reel/DhrGQcFIseQ/",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 16,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.88,
+        "averageTimeWatched": 3.31,
+        "reach": 16
+      },
+      "text_start": "Tiffany & Co. was open for business before Italy was even a country \ud83d\udc8d Rome is an"
+    },
+    {
+      "pack": "20261222-04-tiffany-older-than-italy",
+      "service": "tiktok",
+      "sentAt": "2027-01-02T00:32:05.850Z",
+      "link": "https://tiktok.com/@mr.knowitall_45/video/7726001318858362120",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      },
+      "text_start": "Tiffany & Co. was open for business before Italy was even a country \ud83d\udc8d Rome is an"
+    },
     {
       "pack": "20261222-03-horseshoe-crabs-older-than-dinosaurs",
       "service": "instagram",
       "sentAt": "2027-01-01T17:36:45.740Z",
       "link": "https://www.instagram.com/reel/DhqWO2NzbhP/",
-      "metrics": {},
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 25,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 1.8,
+        "averageTimeWatched": 4.5,
+        "reach": 25
+      },
       "text_start": "Horseshoe crabs were here about 200 million years before the first dinosaurs, an"
     },
     {
@@ -35,12 +80,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 107,
+        "views": 116,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 9.65,
-        "averageTimeWatched": 6.16,
-        "reach": 92
+        "totalTimeWatched": 9.88,
+        "averageTimeWatched": 5.87,
+        "reach": 99
       },
       "text_start": "The Quadrantids peak on the night of January 3 into 4, and the strong part only "
     },
@@ -69,13 +114,13 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.97,
-        "views": 114,
+        "engagementRate": 0.93,
+        "views": 118,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 9.27,
-        "averageTimeWatched": 5.3,
-        "reach": 103
+        "totalTimeWatched": 9.98,
+        "averageTimeWatched": 5.5,
+        "reach": 107
       },
       "text_start": "The can was invented almost fifty years before the can opener \ud83e\udd6b So how did peopl"
     },
@@ -333,7 +378,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 7
+        "views": 8
       },
       "text_start": "The chemist who designed the Pringles can asked to be buried in one, and his fam"
     },
@@ -1629,41 +1674,6 @@
         "views": 2
       },
       "text_start": "This tiny animal can dry out completely and then come back to life \ud83e\udd2f Scientists "
-    },
-    {
-      "pack": "20261207-00-tardigrade-survival",
-      "service": "tiktok",
-      "sentAt": "2026-12-10T00:32:03.317Z",
-      "link": "https://www.tiktok.com/@mr.knowitall_45/video/7717466174740647220?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 44,
-        "shares": 0,
-        "reach": 44,
-        "totalTimeWatched": 2.08,
-        "averageTimeWatched": 1.79
-      },
-      "text_start": "This tiny animal can dry out completely and then come back to life \ud83e\udd2f Scientists "
-    },
-    {
-      "pack": "20261205-03-wombat-cube-poop",
-      "service": "instagram",
-      "sentAt": "2026-12-09T00:32:24.871Z",
-      "link": "https://www.instagram.com/reel/DgtTBcPJLCF/",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 132,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 15.67,
-        "averageTimeWatched": 7.71,
-        "reach": 120
-      },
-      "text_start": "There's an animal that poops actual cubes, and scientists finally figured out ho"
     }
   ]
 }

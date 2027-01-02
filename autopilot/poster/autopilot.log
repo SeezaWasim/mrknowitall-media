@@ -401,3 +401,24 @@
 2027-01-01 21:45:15  Cleaned 1 old video(s) from GitHub.
 2027-01-01 21:45:16  Open slots: 0 | topic packs waiting: 10
 2027-01-01 21:45:16  Nothing to do - upcoming slots are already booked.
+2027-01-02 10:32:45  Insights saved for 100 sent post(s).
+2027-01-02 10:32:48  Cleaned 1 old video(s) from GitHub.
+2027-01-02 10:32:49  Open slots: 2 | topic packs waiting: 10
+2027-01-02 10:32:49  Slot Tue Jan 05 11:30 AM CT <- 20261228-02-notre-dame-older-than-machu-picchu: Notre-Dame Is Older Than Machu Picchu ⛰️ #Shorts
+2027-01-02 10:32:49     making video (split screen, 5-15 min)...
+2027-01-02 10:36:38     making the YouTube cut...
+2027-01-02 10:37:38     uploading to GitHub (10.9 MB)...
+2027-01-02 10:39:23     public at https://seezawasim.github.io/mrknowitall-media/v/20261228-02-notre-dame-older-than-machu-picchu.mp4
+2027-01-02 10:41:19     YouTube cut public at https://seezawasim.github.io/mrknowitall-media/v/20261228-02-notre-dame-older-than-machu-picchu.yt.mp4
+2027-01-02 10:41:20     scheduled on tiktok for Tue Jan 05 11:30 AM CT (post 6b38d4507dc5efb273bf4d2b)
+2027-01-02 10:41:21     Buffer refused the first comment (Buffer refused the post (InvalidInputError): Invalid post: First comment requires a paid plan. Please upgrade to use this feature.) - posting without it
+2027-01-02 10:41:21     scheduled on instagram for Tue Jan 05 11:30 AM CT (post 6b38d45185d68a419cb9d95e)
+2027-01-02 10:41:21  Slot Tue Jan 05 06:30 PM CT <- 20261228-03-roller-coasters-older-than-cars: Roller Coasters Are Older Than Cars 🎢 #Shorts
+2027-01-02 10:41:21     making video (split screen, 5-15 min)...
+2027-01-02 10:44:55     making the YouTube cut...
+2027-01-02 10:46:01     uploading to GitHub (14.1 MB)...
+2027-01-02 10:48:47     public at https://seezawasim.github.io/mrknowitall-media/v/20261228-03-roller-coasters-older-than-cars.mp4
+2027-01-02 10:51:04     YouTube cut public at https://seezawasim.github.io/mrknowitall-media/v/20261228-03-roller-coasters-older-than-cars.yt.mp4
+2027-01-02 10:51:06     scheduled on tiktok for Tue Jan 05 06:30 PM CT (post 6b38d6997dc5efb273c04198)
+2027-01-02 10:51:06     youtube post failed: Buffer refused the post (InvalidInputError): Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2027-01-02 10:51:06     scheduled on instagram for Tue Jan 05 06:30 PM CT (post 6b38d69a5871fb99d5f01e3d)
